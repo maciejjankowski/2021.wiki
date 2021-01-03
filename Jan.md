@@ -1,5 +1,6 @@
 worth checking:
 
+* [notes on technology ELI DOURADO](https://elidourado.com/blog/notes-on-technology-2020s/)
 
 * [hand pose tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models/tree/master/handpose) [AI]
 * [How Not to Teach Recursion](https://parentheticallyspeaking.org/articles/how-not-to-teach-recursion/)
