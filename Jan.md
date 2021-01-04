@@ -1,5 +1,6 @@
 worth checking:
 
+* [Features](https://anvil.works/features) [[consulting]]
 * [Build internal tools, remarkably fast](https://retool.com/) [[consulting]]
 * [skulpt/skulpt](https://github.com/skulpt/skulpt) [[consulting]]
 * [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) [[consulting]]
