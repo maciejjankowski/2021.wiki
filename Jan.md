@@ -1,5 +1,6 @@
 worth checking:
 
+* [Look Up Unknown Phone Numbers using Facebook Reset Password or WhatsApp](https://bytexd.com/look-up-unknown-phone-numbers/)
 * [Features](https://anvil.works/features) [[consulting]]
 * [Build internal tools, remarkably fast](https://retool.com/) [[consulting]]
 * [skulpt/skulpt](https://github.com/skulpt/skulpt) [[consulting]]
