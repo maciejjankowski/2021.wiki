@@ -1,5 +1,6 @@
 worth checking:
 
+* [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) [[consulting]]
 * [Stop building your admin panelJust ship it](https://www.forestadmin.com/) [[consulting]]
 * [Hackable no-code tool](https://abstra.app/) [[consulting]]
 * [Visualize your product| data in one place](https://chartbrew.com/) [[consulting]]
