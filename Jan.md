@@ -1,9 +1,9 @@
 worth checking:
 
-* [Hackable no-code tool](https://abstra.app/) [[consulting]
+* [Hackable no-code tool](https://abstra.app/) [[consulting]]
 * [Visualize your product| data in one place](https://chartbrew.com/) [[consulting]]
 * [apache/incubator-superset](https://github.com/apache/incubator-superset) [[consulting]]
 * [notes on technology ELI DOURADO](https://elidourado.com/blog/notes-on-technology-2020s/)
 
-* [hand pose tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models/tree/master/handpose) [AI]
+* [hand pose tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models/tree/master/handpose) [[AI]]
 * [How Not to Teach Recursion](https://parentheticallyspeaking.org/articles/how-not-to-teach-recursion/)
