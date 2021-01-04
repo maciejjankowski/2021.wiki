@@ -1,5 +1,6 @@
 worth checking:
 
+* [apache/incubator-superset](https://github.com/apache/incubator-superset) [[consulting]]
 * [notes on technology ELI DOURADO](https://elidourado.com/blog/notes-on-technology-2020s/)
 
 * [hand pose tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models/tree/master/handpose) [AI]
