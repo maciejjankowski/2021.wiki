@@ -1,5 +1,6 @@
 worth checking:
 
+* [Security cheat sheets](https://pragmaticwebsecurity.com/cheatsheets.html) [[oauth]]
 * [Promote Your Product or Crowdfunding Project on Gadget Flow](https://thegadgetflow.com/submit/#gf-plans-anchor) [[marketing]]
 * [Look Up Unknown Phone Numbers using Facebook Reset Password or WhatsApp](https://bytexd.com/look-up-unknown-phone-numbers/)
 * [Features](https://anvil.works/features) [[consulting]]
