@@ -1,5 +1,6 @@
 worth checking:
 
+* [big O notation explained](https://thatcomputerscientist.com/big-o-notation-explained-as-easily-as-possible) [[learning]] [[learn  to code]]
 * [VIDEO IP (NewTek NDI)](https://discourse.processing.org/t/video-ip-newtek-ndi/16037)
 * gif creation tool [GIF animation speed changer](https://ezgif.com/speed/ezgif-2-d2a3f9692b3f.gif) 
 * [Security cheat sheets](https://pragmaticwebsecurity.com/cheatsheets.html) [[oauth]]
