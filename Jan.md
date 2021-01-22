@@ -1,5 +1,6 @@
 worth checking:
 
+* [Careers at Replit](https://repl.it/site/careers)
 * [104,808 free open source icons](https://iconduck.com/)
 * [big O notation explained](https://thatcomputerscientist.com/big-o-notation-explained-as-easily-as-possible) [[learning]] [[Learn to Code]]
 * [VIDEO IP (NewTek NDI)](https://discourse.processing.org/t/video-ip-newtek-ndi/16037)
