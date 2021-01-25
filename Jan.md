@@ -1,5 +1,6 @@
 worth checking:
 
+* [Learn JS visually](https://www.amazon.com/Learn-JavaScript-VISUALLY-Interactive-Exercises-ebook/dp/B00LDZ7824) [[learning]]
 * [JavaScript the right way](https://jstherightway.org/) [[learning]]
 * [Careers at Replit](https://repl.it/site/careers)
 * [104,808 free open source icons](https://iconduck.com/)
