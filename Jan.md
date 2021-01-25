@@ -1,5 +1,6 @@
 worth checking:
 
+* [JS visual explanations hex13/javascript-visual-explanations](https://github.com/hex13/javascript-visual-explanations) [[learning]]
 * [Learn JS visually](https://www.amazon.com/Learn-JavaScript-VISUALLY-Interactive-Exercises-ebook/dp/B00LDZ7824) [[learning]]
 * [JavaScript the right way](https://jstherightway.org/) [[learning]]
 * [Careers at Replit](https://repl.it/site/careers)
