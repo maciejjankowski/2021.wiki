@@ -1,5 +1,6 @@
 worth checking:
 
+* [Django Roles, Groups and Permissions Introduction](https://medium.com/djangotube/django-roles-groups-and-permissions-introduction-a54d1070544) [[django]]
 * [dfunckt/django-rules](https://github.com/dfunckt/django-rules) [[django]]
 * [django-guardian/django-guardian](https://github.com/django-guardian/django-guardian) [[django]]
 * [How to Implement Multiple User Types with Django](https://simpleisbetterthancomplex.com/tutorial/2018/01/18/how-to-implement-multiple-user-types-with-django.html) [[django]] [[permissions]]
