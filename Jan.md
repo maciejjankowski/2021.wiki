@@ -1,5 +1,6 @@
 worth checking:
 
+* [Shopping Cart](https://www.crowdsupply.com/cart) [[buy]]
 * [JS visual explanations hex13/javascript-visual-explanations](https://github.com/hex13/javascript-visual-explanations) [[learning]]
 * [Learn JS visually](https://www.amazon.com/Learn-JavaScript-VISUALLY-Interactive-Exercises-ebook/dp/B00LDZ7824) [[learning]]
 * [JavaScript the right way](https://jstherightway.org/) [[learning]]
