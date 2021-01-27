@@ -1,5 +1,6 @@
 worth checking:
 
+* [django-guardian/django-guardian](https://github.com/django-guardian/django-guardian) [[django]]
 * [How to Implement Multiple User Types with Django](https://simpleisbetterthancomplex.com/tutorial/2018/01/18/how-to-implement-multiple-user-types-with-django.html) [[django]] [[permissions]]
 * [Shopping Cart](https://www.crowdsupply.com/cart) [[buy]]
 * [JS visual explanations hex13/javascript-visual-explanations](https://github.com/hex13/javascript-visual-explanations) [[learning]]
