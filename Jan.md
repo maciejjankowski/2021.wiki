@@ -1,5 +1,6 @@
 worth checking:
 
+* [dfunckt/django-rules](https://github.com/dfunckt/django-rules) [[django]]
 * [django-guardian/django-guardian](https://github.com/django-guardian/django-guardian) [[django]]
 * [How to Implement Multiple User Types with Django](https://simpleisbetterthancomplex.com/tutorial/2018/01/18/how-to-implement-multiple-user-types-with-django.html) [[django]] [[permissions]]
 * [Shopping Cart](https://www.crowdsupply.com/cart) [[buy]]
