@@ -1,5 +1,6 @@
 worth checking:
 
+* [Dmitri-Sintsov/django-organizations-permissions](https://github.com/Dmitri-Sintsov/django-organizations-permissions/blob/master/org_permissions/auth_backends.py) [[django]]
 * [Getting started](https://django-organizations.readthedocs.io/en/latest/getting_started.html) [[django]]
 * [Django Roles, Groups and Permissions Introduction](https://medium.com/djangotube/django-roles-groups-and-permissions-introduction-a54d1070544) [[django]]
 * [dfunckt/django-rules](https://github.com/dfunckt/django-rules) [[django]]
