@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Top 100+ Developer Tools 2020](https://stackshare.io/posts/top-developer-tools-2020)
 * [Graphviz - Graph Visualization Software](http://www.graphviz.org/)
 * [Dmitri-Sintsov/django-organizations-sample](https://github.com/Dmitri-Sintsov/django-organizations-sample) [[django]]
 * [Dmitri-Sintsov/django-organizations-permissions](https://github.com/Dmitri-Sintsov/django-organizations-permissions/blob/master/org_permissions/auth_backends.py) [[django]]
