@@ -1,5 +1,6 @@
 worth checking:
 
+* [Graphviz - Graph Visualization Software](http://www.graphviz.org/)
 * [Dmitri-Sintsov/django-organizations-sample](https://github.com/Dmitri-Sintsov/django-organizations-sample) [[django]]
 * [Dmitri-Sintsov/django-organizations-permissions](https://github.com/Dmitri-Sintsov/django-organizations-permissions/blob/master/org_permissions/auth_backends.py) [[django]]
 * [Getting started](https://django-organizations.readthedocs.io/en/latest/getting_started.html) [[django]]
