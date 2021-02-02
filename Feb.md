@@ -1,5 +1,6 @@
 worth checking:
 
+* [Aplikacja do szybkiego wystawiania produktów na allegro](https://zleca.pl/zlecenie/aplikacja-do-szybkiego-wystawiania-produktow-na-allegro-1617209808)
 * [Wykonawca](https://zleca.pl/konto/wykonawca)
 * [The documentation system](https://documentation.divio.com/)
 * [APPLE SILICON M1AS-A-SERVICE](https://www.scaleway.com/en/hello-m1/)
