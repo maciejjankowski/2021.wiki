@@ -1,5 +1,6 @@
 worth checking:
 
+* [Argo Workflows v3.0](https://blog.argoproj.io/argo-workflows-v3-0-4d0b69f15a6e)
 * [Software Development Outsourcing: Our Story](https://ascendixtech.com/software-development-outsourcing-our-story/)
 * [instant audio conferencing Mornin](https://mornin.fm/)
 * [7 bite-sized tips for reliable web automation and scraping selectors](https://medium.com/brick-by-brick/7-bite-sized-tips-for-reliable-web-automation-and-scraping-selectors-2612bc4de2a1)
