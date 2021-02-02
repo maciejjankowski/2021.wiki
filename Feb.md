@@ -1,5 +1,6 @@
 worth checking:
 
+* [instant audio conferencing Mornin](https://mornin.fm/)
 * [7 bite-sized tips for reliable web automation and scraping selectors](https://medium.com/brick-by-brick/7-bite-sized-tips-for-reliable-web-automation-and-scraping-selectors-2612bc4de2a1)
 * [Ask HN: Is the dev community too toxic toward aspiring developers? | Hacker News](https://news.ycombinator.com/item?id=26003259)
 * [7 behaviours to avoid as asoftware architect](https://www.danielwatts.info/post/7-behaviours-to-avoid-software-architect/)
