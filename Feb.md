@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Is the dev community too toxic toward aspiring developers? | Hacker News](https://news.ycombinator.com/item?id=26003259)
 * [7 behaviours to avoid as asoftware architect](https://www.danielwatts.info/post/7-behaviours-to-avoid-software-architect/)
 * [The Focus to Say No](https://fs.blog/2011/09/steve-jobs-saying-no/)
 * [Designing the Ideal Bootstrapped Business – Jason Cohen, Founder, WP Engine – MicroConf 2013](https://www.youtube.com/watch?v=otbnC2zE2rw)
