@@ -1,5 +1,6 @@
 worth checking:
 
+* [Quick Start¶](https://argoproj.github.io/argo/quick-start/)
 * [Argo Workflows v3.0](https://blog.argoproj.io/argo-workflows-v3-0-4d0b69f15a6e)
 * [Software Development Outsourcing: Our Story](https://ascendixtech.com/software-development-outsourcing-our-story/)
 * [instant audio conferencing Mornin](https://mornin.fm/)
