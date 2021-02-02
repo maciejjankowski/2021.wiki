@@ -1,5 +1,6 @@
 worth checking:
 
+* [APPLE SILICON M1AS-A-SERVICE](https://www.scaleway.com/en/hello-m1/)
 * [Design Freedom for Teams](https://penpot.app/)
 * [Kubernetes vs. Docker](https://azure.microsoft.com/en-us/topic/kubernetes-vs-docker/)
 * [Quick Start¶](https://argoproj.github.io/argo/quick-start/)
