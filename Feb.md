@@ -1,5 +1,6 @@
 worth checking:
 
+* [Prezentacja](https://www.facebook.com/groups/1778129425801951/user/100014945400849/)[[konkurencja]]
 * [devmentor.pl](https://www.facebook.com/devmentorpl/)[[konkurencja]]
 * [Korepetycje z programowania w JavaScript](https://devmentor.pl/js-korepetycje/) [[konkurencja]]
 * [Launch HN: Zaraz (YC W20) – Use third-party tools without slowing your website | Hacker News](https://news.ycombinator.com/item?id=26002657)
