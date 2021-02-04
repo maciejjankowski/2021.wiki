@@ -1,5 +1,6 @@
 worth checking:
 
+* [A tool to create slides easily for you  hiroppy/fusuma](https://github.com/hiroppy/fusuma)
 * [AIRPLAY  PI FD-/RPiPlay](https://github.com/FD-/RPiPlay) [[pi]]
 * [Collection of Human Interface and Software Design Guides  About / Blog /](http://www.geofcrowl.com/blog/articles/2020/2/17/collection-higs/)
 * [Prezentacja](https://www.facebook.com/groups/1778129425801951/user/100014945400849/)[[konkurencja]]
