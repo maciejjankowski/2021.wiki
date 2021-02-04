@@ -1,5 +1,6 @@
 worth checking:
 
+* [Collection of Human Interface and Software Design Guides  About / Blog /](http://www.geofcrowl.com/blog/articles/2020/2/17/collection-higs/)
 * [Prezentacja](https://www.facebook.com/groups/1778129425801951/user/100014945400849/)[[konkurencja]]
 * [devmentor.pl](https://www.facebook.com/devmentorpl/)[[konkurencja]]
 * [Korepetycje z programowania w JavaScript](https://devmentor.pl/js-korepetycje/) [[konkurencja]]
