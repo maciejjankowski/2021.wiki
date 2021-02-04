@@ -1,5 +1,6 @@
 worth checking:
 
+* [DVD scanning microscope Welcome to](https://www.gaudi.ch/GaudiLabs/?page_id=652)
 * [Computer Graphics from Scratch](https://gabrielgambetta.com/computer-graphics-from-scratch/)
 * [free music AUDIAK](https://www.audiak.com/)
 * [GNSS Jamming and Spoofing, aka Galileo's Authentication Algorithm Part 3](https://berthub.eu/articles/posts/galileos-authentication-algorithm-part-3/)
