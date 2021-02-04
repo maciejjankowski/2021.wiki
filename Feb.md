@@ -1,5 +1,6 @@
 worth checking:
 
+* [GNSS Jamming and Spoofing, aka Galileo's Authentication Algorithm Part 3](https://berthub.eu/articles/posts/galileos-authentication-algorithm-part-3/)
 * [A tool to create slides easily for you  hiroppy/fusuma](https://github.com/hiroppy/fusuma)
 * [AIRPLAY  PI FD-/RPiPlay](https://github.com/FD-/RPiPlay) [[pi]]
 * [Collection of Human Interface and Software Design Guides  About / Blog /](http://www.geofcrowl.com/blog/articles/2020/2/17/collection-higs/)
