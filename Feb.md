@@ -1,5 +1,6 @@
 worth checking:
 
+* [Computer Graphics from Scratch](https://gabrielgambetta.com/computer-graphics-from-scratch/)
 * [free music AUDIAK](https://www.audiak.com/)
 * [GNSS Jamming and Spoofing, aka Galileo's Authentication Algorithm Part 3](https://berthub.eu/articles/posts/galileos-authentication-algorithm-part-3/)
 * [A tool to create slides easily for you  hiroppy/fusuma](https://github.com/hiroppy/fusuma)
