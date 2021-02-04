@@ -1,5 +1,6 @@
 worth checking:
 
+* [Korepetycje z programowania w JavaScript](https://devmentor.pl/js-korepetycje/) [[konkurencja]]
 * [Launch HN: Zaraz (YC W20) – Use third-party tools without slowing your website | Hacker News](https://news.ycombinator.com/item?id=26002657)
 * [Aplikacja do szybkiego wystawiania produktów na allegro](https://zleca.pl/zlecenie/aplikacja-do-szybkiego-wystawiania-produktow-na-allegro-1617209808)
 * [Wykonawca](https://zleca.pl/konto/wykonawca)
