@@ -1,5 +1,6 @@
 worth checking:
 
+* [Directory of Pragmatic Programmer Books on Medium](https://medium.com/pragmatic-programmers)
 * [you dont really need virtualenv Frost's Blog](https://frostming.com/2021/01-22/introducing-pdm/)
 * [DVD scanning microscope Welcome to](https://www.gaudi.ch/GaudiLabs/?page_id=652)
 * [Computer Graphics from Scratch](https://gabrielgambetta.com/computer-graphics-from-scratch/)
