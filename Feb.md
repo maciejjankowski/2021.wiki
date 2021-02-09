@@ -1,5 +1,6 @@
 worth checking:
 
+* [100 Page Python Intro](https://learnbyexample.github.io/100_page_python_intro/introduction.html)
 * [How To Create Views for Django Web Development](https://www.digitalocean.com/community/tutorials/how-to-create-views-for-django-web-development)
 * [Digitakt modified with internal battery](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600)
 * [fastapi - flask alternative for building APIs tiangolo/full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql)
