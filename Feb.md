@@ -1,5 +1,6 @@
 worth checking:
 
+* [How To Create Views for Django Web Development](https://www.digitalocean.com/community/tutorials/how-to-create-views-for-django-web-development)
 * [Digitakt modified with internal battery](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600)
 * [fastapi - flask alternative for building APIs tiangolo/full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql)
 * [Presentation trickery: Online glassboard (like Lightboard) but using just free software](http://blogs.lobsterpot.com.au/2021/01/30/presentation-trickery-online-glassboard-like-lightboard-but-using-just-free-software/)
