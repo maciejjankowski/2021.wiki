@@ -1,5 +1,6 @@
 worth checking:
 
+* [Presentation trickery: Online glassboard (like Lightboard) but using just free software](http://blogs.lobsterpot.com.au/2021/01/30/presentation-trickery-online-glassboard-like-lightboard-but-using-just-free-software/)
 * [Directory of Pragmatic Programmer Books on Medium](https://medium.com/pragmatic-programmers)
 * [you dont really need virtualenv Frost's Blog](https://frostming.com/2021/01-22/introducing-pdm/)
 * [DVD scanning microscope Welcome to](https://www.gaudi.ch/GaudiLabs/?page_id=652)
