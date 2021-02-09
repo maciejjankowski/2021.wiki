@@ -1,5 +1,6 @@
 worth checking:
 
+* [fastapi - flask alternative for building APIs tiangolo/full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql)
 * [Presentation trickery: Online glassboard (like Lightboard) but using just free software](http://blogs.lobsterpot.com.au/2021/01/30/presentation-trickery-online-glassboard-like-lightboard-but-using-just-free-software/)
 * [Directory of Pragmatic Programmer Books on Medium](https://medium.com/pragmatic-programmers)
 * [you dont really need virtualenv Frost's Blog](https://frostming.com/2021/01-22/introducing-pdm/)
