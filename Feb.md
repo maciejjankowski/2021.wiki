@@ -1,5 +1,6 @@
 worth checking:
 
+* [Strona główna - SZKOŁA SECURITY](https://szkolasecurity.pl/)
 * [szurek](https://www.youtube.com/channel/UCP16m86ciUUlU8UZvlpw0TQ) [[security]]
 * [Darmowe szkolenia security (i nie tylko).](https://opensecurity.pl/darmowe-szkolenia-z-bezpieczenstwa/)[[security]]
 * [100 Page Python Intro](https://learnbyexample.github.io/100_page_python_intro/introduction.html)
