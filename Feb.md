@@ -1,6 +1,6 @@
 worth checking:
 
-* [EmbeddedStories Platform](https://alvin5.com/)
+* [EmbeddedStories Platform](https://alvin5.com/) [[consulting]]
 * [Strona główna - SZKOŁA SECURITY](https://szkolasecurity.pl/)
 * [szurek](https://www.youtube.com/channel/UCP16m86ciUUlU8UZvlpw0TQ) [[security]]
 * [Darmowe szkolenia security (i nie tylko).](https://opensecurity.pl/darmowe-szkolenia-z-bezpieczenstwa/)[[security]]
