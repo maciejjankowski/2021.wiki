@@ -1,5 +1,6 @@
 worth checking:
 
+* [Do You Write Code With Your Mouse?](https://themouseless.dev/)
 * [Web Scraping 101 with Python](https://www.scrapingbee.com/blog/web-scraping-101-with-python/)
 * [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/)
 * [code combat coding game Kithgard Dungeon8/42](https://codecombat.com/play/dungeon)
