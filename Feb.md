@@ -1,5 +1,6 @@
 worth checking:
 
+* [3d custom keyboard JesusFreke/lalboard](https://github.com/JesusFreke/lalboard)
 * [Do You Write Code With Your Mouse?](https://themouseless.dev/)
 * [Web Scraping 101 with Python](https://www.scrapingbee.com/blog/web-scraping-101-with-python/)
 * [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/)
