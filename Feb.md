@@ -1,5 +1,6 @@
 worth checking:
 
+* [rot.js Homepage](http://ondras.github.io/rot.js/hp/) [[game engine]]
 * [relentlessly optimized: Mini Blog Post 22: The world is full of wasted motion](https://www.neelnanda.io/blog/mini-blog-post-22-the-8020-rule) [[read]]
 * [EmbeddedStories Platform](https://alvin5.com/) [[consulting]]
 * [Strona główna - SZKOŁA SECURITY](https://szkolasecurity.pl/)
