@@ -1,5 +1,6 @@
 worth checking:
 
+* [Web Scraping 101 with Python](https://www.scrapingbee.com/blog/web-scraping-101-with-python/)
 * [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/)
 * [code combat coding game Kithgard Dungeon8/42](https://codecombat.com/play/dungeon)
 * [rot.js Homepage](http://ondras.github.io/rot.js/hp/) [[game engine]]
