@@ -1,5 +1,6 @@
 worth checking:
 
+* [Critical Security Flaw Found in WhatsApp Desktop Platform Allowing Cybercriminals Read From The File System Access](https://www.perimeterx.com/tech-blog/2020/whatsapp-fs-read-vuln-disclosure/)
 * [3d custom keyboard JesusFreke/lalboard](https://github.com/JesusFreke/lalboard)
 * [Do You Write Code With Your Mouse?](https://themouseless.dev/)
 * [Web Scraping 101 with Python](https://www.scrapingbee.com/blog/web-scraping-101-with-python/)
