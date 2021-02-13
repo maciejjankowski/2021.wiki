@@ -1,5 +1,6 @@
 worth checking:
 
+* [Want to Reduce Brain Fog And Improve Clear Thinking? Give up These Things Immediately](https://thriveglobal.in/stories/want-to-reduce-brain-fog-and-improve-clear-thinking-give-up-these-things-immediately/)
 * [Tell HN: A case of negative SEO I caught on my service and how I dealt with it | Hacker News](https://news.ycombinator.com/item?id=26105890)
 * [pip cache](https://pip.pypa.io/en/stable/reference/pip_cache/) [[python]]
 * [Critical Security Flaw Found in WhatsApp Desktop Platform Allowing Cybercriminals Read From The File System Access](https://www.perimeterx.com/tech-blog/2020/whatsapp-fs-read-vuln-disclosure/)
