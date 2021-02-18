@@ -1,5 +1,6 @@
 worth checking:
 
+* [Write Pythonic Code Like a Seasoned Developer](https://training.talkpython.fm/courses/details/write-pythonic-code-like-a-seasoned-developer) [[education]]
 * [free My Books java, lisp, haskell](https://markwatson.com/books/)
 * [Want to Reduce Brain Fog And Improve Clear Thinking? Give up These Things Immediately](https://thriveglobal.in/stories/want-to-reduce-brain-fog-and-improve-clear-thinking-give-up-these-things-immediately/)
 * [Tell HN: A case of negative SEO I caught on my service and how I dealt with it | Hacker News](https://news.ycombinator.com/item?id=26105890)
