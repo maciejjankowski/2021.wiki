@@ -1,5 +1,6 @@
 worth checking:
 
+* [Flutter Calendar Libraries Comparison](https://medium.com/flutter-community/flutter-calendar-library-comparison-c08d5ba3cc9e) [[flutter]]
 * [Write Pythonic Code Like a Seasoned Developer](https://training.talkpython.fm/courses/details/write-pythonic-code-like-a-seasoned-developer) [[education]]
 * [free My Books java, lisp, haskell](https://markwatson.com/books/)
 * [Want to Reduce Brain Fog And Improve Clear Thinking? Give up These Things Immediately](https://thriveglobal.in/stories/want-to-reduce-brain-fog-and-improve-clear-thinking-give-up-these-things-immediately/)
