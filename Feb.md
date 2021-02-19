@@ -1,5 +1,6 @@
 worth checking:
 
+* [Blogs » Use Vim as a Python IDE](https://spacevim.org/use-vim-as-a-python-ide/)
 * [vuepress static site generator #Getting Started](https://vuepress.vuejs.org/guide/getting-started.html#quick-start)
 * [Ray.so - Create beautiful code](https://ray.so/) [[code screenshots]]
 * [Flutter Calendar Libraries Comparison](https://medium.com/flutter-community/flutter-calendar-library-comparison-c08d5ba3cc9e) [[flutter]]
