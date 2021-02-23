@@ -1,5 +1,6 @@
 worth checking:
 
+* [HACKADAY laser galvos asteroids ](https://hackaday.com/2017/03/08/light-replaces-electrons-for-giant-vector-graphics-asteroids-game/)
 * [Laser Projected Asteroids on the ESP32](https://hackaday.io/project/177729-laser-projected-asteroids-on-the-esp32)
 * [metahuman - human creator unreal engine](https://www.youtube.com/watch?time_continue=74&v=S3F1vZYpH8c&feature=emb_logo)
 * [Blogs » Use Vim as a Python IDE](https://spacevim.org/use-vim-as-a-python-ide/)
