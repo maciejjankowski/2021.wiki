@@ -1,5 +1,6 @@
 worth checking:
 
+* [THE ULTIMATE GUIDE TO CREATING AND RUNNING A KICK ASS WEBINAR](https://suitcaseentrepreneur.com/ultimate-guide-creating-running-kick-ass-webinar/) [[webinar]]
 * [4 Tips For Creating A Successful Paid Webinar-100k Subscribers #48](https://dottotech.com/4-key-tips-for-creating-a-successful-paid-webinar-100k-subscribers-48/) [[webinar]]
 * [How to Pick the Right Webinar Software](https://blog.bigmarker.com/the-keys-to-picking-the-right-webinar-software/) [[webinar]]
 * [building a dark theme A solo journey to 100k](https://draculatheme.com/pro/journey)
