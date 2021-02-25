@@ -1,5 +1,6 @@
 worth checking:
 
+* [Deploying Websites to AWS on Easy Mode  JakePartusch/serverlessui](https://github.com/JakePartusch/serverlessui)
 * [Common Nginx misconfigurations that leave your web server open to attack](https://blog.detectify.com/2020/11/10/common-nginx-misconfigurations/)
 * [Automation Tool toExtract Data From Any Website](https://automatio.co/)
 * [HACKADAY laser galvos asteroids ](https://hackaday.com/2017/03/08/light-replaces-electrons-for-giant-vector-graphics-asteroids-game/)
