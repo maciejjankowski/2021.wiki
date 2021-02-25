@@ -1,5 +1,6 @@
 worth checking:
 
+* [Common Nginx misconfigurations that leave your web server open to attack](https://blog.detectify.com/2020/11/10/common-nginx-misconfigurations/)
 * [Automation Tool toExtract Data From Any Website](https://automatio.co/)
 * [HACKADAY laser galvos asteroids ](https://hackaday.com/2017/03/08/light-replaces-electrons-for-giant-vector-graphics-asteroids-game/)
 * [Laser Projected Asteroids on the ESP32](https://hackaday.io/project/177729-laser-projected-asteroids-on-the-esp32)
