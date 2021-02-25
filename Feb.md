@@ -1,5 +1,6 @@
 worth checking:
 
+* [Alert yourself after a long-running task in terminal petethepig/README.md Secret](https://gist.github.com/petethepig/2d29e8b7e2ebc808bfe760b632608966)
 * [A Simple Way to Reduce Cognitive Bias](https://nautil.us/blog/a-simple-way-to-reduce-cognitive-bias)
 * [Deploying Websites to AWS on Easy Mode  JakePartusch/serverlessui](https://github.com/JakePartusch/serverlessui)
 * [Common Nginx misconfigurations that leave your web server open to attack](https://blog.detectify.com/2020/11/10/common-nginx-misconfigurations/)
