@@ -1,5 +1,6 @@
 worth checking:
 
+* [invalid patent](https://invalidpatent.wordpress.com/2016/08/03/two-approaches-to-concurrent-write-safety-in-django/) [[django]] [[concurrency]]
 * [Create a Paid Webinar](https://help.webinarninja.com/en/articles/569756-create-a-paid-webinar) [[webinar]]
 * [Create income with paid webinars](https://www.webinargeek.com/learn/how-to-organize-paid-webinars) [[webinar]]
 * [Plany i cennik](https://clickmeeting.com/pl/pricing) [[webinar]]
