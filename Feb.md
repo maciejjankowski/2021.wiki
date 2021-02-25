@@ -1,5 +1,6 @@
 worth checking:
 
+* [Create a Paid Webinar](https://help.webinarninja.com/en/articles/569756-create-a-paid-webinar) [[webinar]]
 * [Create income with paid webinars](https://www.webinargeek.com/learn/how-to-organize-paid-webinars) [[webinar]]
 * [Plany i cennik](https://clickmeeting.com/pl/pricing) [[webinar]]
 * [Why Hosting Successful Paid Webinars is a Lot Harder Than You Think](https://medium.com/@BigMarker/why-hosting-successful-paid-webinars-is-harder-than-you-think-536485cdd8e0) [[webinar]]
