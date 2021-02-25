@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Manage Concurrency in Django Models](https://hakibenita.com/how-to-manage-concurrency-in-django-models) [[django]] [[concurrency]]
 * [invalid patent](https://invalidpatent.wordpress.com/2016/08/03/two-approaches-to-concurrent-write-safety-in-django/) [[django]] [[concurrency]]
 * [Create a Paid Webinar](https://help.webinarninja.com/en/articles/569756-create-a-paid-webinar) [[webinar]]
 * [Create income with paid webinars](https://www.webinargeek.com/learn/how-to-organize-paid-webinars) [[webinar]]
