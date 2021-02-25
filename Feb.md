@@ -1,5 +1,6 @@
 worth checking:
 
+* [A Simple Way to Reduce Cognitive Bias](https://nautil.us/blog/a-simple-way-to-reduce-cognitive-bias)
 * [Deploying Websites to AWS on Easy Mode  JakePartusch/serverlessui](https://github.com/JakePartusch/serverlessui)
 * [Common Nginx misconfigurations that leave your web server open to attack](https://blog.detectify.com/2020/11/10/common-nginx-misconfigurations/)
 * [Automation Tool toExtract Data From Any Website](https://automatio.co/)
