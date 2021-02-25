@@ -1,6 +1,6 @@
 worth checking:
 
-
+* [4 Tips For Creating A Successful Paid Webinar-100k Subscribers #48](https://dottotech.com/4-key-tips-for-creating-a-successful-paid-webinar-100k-subscribers-48/) [[webinar]]
 * [How to Pick the Right Webinar Software](https://blog.bigmarker.com/the-keys-to-picking-the-right-webinar-software/) [[webinar]]
 * [building a dark theme A solo journey to 100k](https://draculatheme.com/pro/journey)
 * [Alert yourself after a long-running task in terminal petethepig/README.md Secret](https://gist.github.com/petethepig/2d29e8b7e2ebc808bfe760b632608966)
