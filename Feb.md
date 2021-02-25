@@ -1,5 +1,6 @@
 worth checking:
 
+* [Double-checked locking with Django ORM](https://lukeplant.me.uk/blog/posts/double-checked-locking-with-django-orm/) [[django]] [[concurrency]]
 * [How to Manage Concurrency in Django Models](https://hakibenita.com/how-to-manage-concurrency-in-django-models) [[django]] [[concurrency]]
 * [invalid patent](https://invalidpatent.wordpress.com/2016/08/03/two-approaches-to-concurrent-write-safety-in-django/) [[django]] [[concurrency]]
 * [Create a Paid Webinar](https://help.webinarninja.com/en/articles/569756-create-a-paid-webinar) [[webinar]]
