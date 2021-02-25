@@ -1,5 +1,6 @@
 worth checking:
 
+* [Why Hosting Successful Paid Webinars is a Lot Harder Than You Think](https://medium.com/@BigMarker/why-hosting-successful-paid-webinars-is-harder-than-you-think-536485cdd8e0) [[webinar]]
 * [6 Tips for Running Paid Webinars](https://livestorm.co/blog/6-tips-for-running-paid-webinars/) [[webinar]]
 * [THE ULTIMATE GUIDE TO CREATING AND RUNNING A KICK ASS WEBINAR](https://suitcaseentrepreneur.com/ultimate-guide-creating-running-kick-ass-webinar/) [[webinar]]
 * [4 Tips For Creating A Successful Paid Webinar-100k Subscribers #48](https://dottotech.com/4-key-tips-for-creating-a-successful-paid-webinar-100k-subscribers-48/) [[webinar]]
