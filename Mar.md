@@ -1,5 +1,6 @@
 worth checking:
 
+* [2.9″ ESPaper Lite Kit, WiFi ePaper display](https://thingpulse.com/product/espaper-lite-kit-wifi-epaper-display/) [[epaper]]
 * [ESP8266 reads Google Calendar](https://coertvonk.com/sw/embedded/esp8266-clock-import-events-from-google-calendar-15809)
 * [Getting Date & Time From NTP Server With ESP8266 NodeMCU](https://lastminuteengineers.com/esp8266-ntp-server-date-time-tutorial/)
 * [FastLED Animation Library](http://fastled.io/)
