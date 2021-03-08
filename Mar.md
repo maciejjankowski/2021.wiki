@@ -1,5 +1,6 @@
 worth checking:
 
+* [Animated Engines](http://animatedengines.com/)
 * [Communications of the ACM](https://cacm.acm.org/magazines/2021/3/250713-understanding-deep-learning-still-requires-rethinking-generalization/fulltext) [[AI]]
 * [Brandmark - make your logo in minutes](https://app.brandmark.io/v3/)
 * [inkplate 10, maker display4](https://www.crowdsupply.com/cart) [[buy]]
