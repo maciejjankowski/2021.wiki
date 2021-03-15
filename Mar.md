@@ -1,5 +1,6 @@
 worth checking:
 
+* [airtable alternative](https://baserow.io/pricing) [[alternatives]]
 * [Animated Engines](http://animatedengines.com/)
 * [Communications of the ACM](https://cacm.acm.org/magazines/2021/3/250713-understanding-deep-learning-still-requires-rethinking-generalization/fulltext) [[AI]]
 * [Brandmark - make your logo in minutes](https://app.brandmark.io/v3/)
