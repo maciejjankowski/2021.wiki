@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What do you do to get your kids to programming? | Hacker News](https://news.ycombinator.com/item?id=26457473)
 * [airtable alternative](https://baserow.io/pricing) [[alternatives]]
 * [Animated Engines](http://animatedengines.com/)
 * [Communications of the ACM](https://cacm.acm.org/magazines/2021/3/250713-understanding-deep-learning-still-requires-rethinking-generalization/fulltext) [[AI]]
