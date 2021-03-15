@@ -1,5 +1,6 @@
 worth checking:
 
+* [Learn By Consuming, Building, And Teaching](https://epicreact.dev/podcast/learn-by-consuming-building-and-teaching)
 * [Ask HN: What do you do to get your kids to programming? | Hacker News](https://news.ycombinator.com/item?id=26457473)
 * [airtable alternative](https://baserow.io/pricing) [[alternatives]]
 * [Animated Engines](http://animatedengines.com/)
