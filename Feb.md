@@ -1,4 +1,6 @@
 worth checking:
+
+* https://chartscss.org/
 * [phone interview  super forecasters ](https://blog.interviewing.io/technical-phone-screen-superforecasters/)
 * [Double-checked locking with Django ORM](https://lukeplant.me.uk/blog/posts/double-checked-locking-with-django-orm/) [[django]] [[concurrency]]
 * [How to Manage Concurrency in Django Models](https://hakibenita.com/how-to-manage-concurrency-in-django-models) [[django]] [[concurrency]]
