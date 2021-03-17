@@ -1,5 +1,6 @@
 worth checking:
 
+* [I self-learned to code at 30. And so can you.](https://www.kaapi.team/blog/i-self-learned-to-code-at-30-this-is-how-you-can-too)
 * [code-hike/codehike](https://github.com/code-hike/codehike) [[learn to code]] [[coding]]
 * [The Missing ManualFor Junior To Senior Devs](https://www.learninpublic.org/)
 * [Learn By Consuming, Building, And Teaching](https://epicreact.dev/podcast/learn-by-consuming-building-and-teaching)
