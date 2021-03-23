@@ -1,5 +1,6 @@
 worth checking:
 
+* [Introduction to automated WordPress deployments](https://carlalexander.ca/introduction-automated-wordpress-deployments/) [[wordpress]]
 * [SoftSynth](http://www.softsynth.com/hmsl/) [[music]]
 * [THE INFINITE DRUM MACHINE](https://experiments.withgoogle.com/ai/drum-machine/view/)
 * [Loopy Pipe Network Converts AC to DC](https://physics.aps.org/articles/v14/42)
