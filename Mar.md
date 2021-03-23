@@ -1,5 +1,6 @@
 worth checking:
 
+* [WordPress Deployment Part 1: Preparing WordPress](https://spinupwp.com/wordpress-deployment-workflow-preparing/) [[wordpress]]
 * [Introduction to automated WordPress deployments](https://carlalexander.ca/introduction-automated-wordpress-deployments/) [[wordpress]]
 * [SoftSynth](http://www.softsynth.com/hmsl/) [[music]]
 * [THE INFINITE DRUM MACHINE](https://experiments.withgoogle.com/ai/drum-machine/view/)
