@@ -1,5 +1,6 @@
 worth checking:
 
+* [#Calendars](https://vuetifyjs.com/en/components/calendars/) [[vuejs]]
 * [#V-Calendar](https://vcalendar.io/) [[vuejs]]
 * [WordPress Deployment Part 1: Preparing WordPress](https://spinupwp.com/wordpress-deployment-workflow-preparing/) [[wordpress]]
 * [Introduction to automated WordPress deployments](https://carlalexander.ca/introduction-automated-wordpress-deployments/) [[wordpress]]
