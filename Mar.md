@@ -1,5 +1,6 @@
 worth checking:
 
+* [SoftSynth](http://www.softsynth.com/hmsl/) [[music]]
 * [THE INFINITE DRUM MACHINE](https://experiments.withgoogle.com/ai/drum-machine/view/)
 * [Loopy Pipe Network Converts AC to DC](https://physics.aps.org/articles/v14/42)
 * [bubble no code startup](https://bubble.io/page?name=index&id=learn&tab=tabs-1)
