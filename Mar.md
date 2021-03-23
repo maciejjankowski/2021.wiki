@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to export Django model data into CSV file](https://stackoverflow.com/questions/18685223/how-to-export-django-model-data-into-csv-file/18689442) [[django]]
 * [#Calendars](https://vuetifyjs.com/en/components/calendars/) [[vuejs]]
 * [#V-Calendar](https://vcalendar.io/) [[vuejs]]
 * [WordPress Deployment Part 1: Preparing WordPress](https://spinupwp.com/wordpress-deployment-workflow-preparing/) [[wordpress]]
