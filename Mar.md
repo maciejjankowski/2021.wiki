@@ -1,5 +1,6 @@
 worth checking:
 
+* [shortcodes list of posts WordPress.com](https://wordpress.com/support/display-posts-shortcode/) [[wordpress]]
 * [Creating Excel files with Python and XlsxWriter](https://xlsxwriter.readthedocs.io/index.html) [[python]] [[django]] [[xlsx]]
 * [How to export Django model data into CSV file](https://stackoverflow.com/questions/18685223/how-to-export-django-model-data-into-csv-file/18689442) [[django]]
 * [#Calendars](https://vuetifyjs.com/en/components/calendars/) [[vuejs]]
