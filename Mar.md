@@ -1,5 +1,6 @@
 worth checking:
 
+* [Hidden OAuth attack vectors](https://portswigger.net/research/hidden-oauth-attack-vectors)
 * [Make Online Courses](https://coursemaker.org/)
 * [shortcodes list of posts WordPress.com](https://wordpress.com/support/display-posts-shortcode/) [[wordpress]]
 * [Creating Excel files with Python and XlsxWriter](https://xlsxwriter.readthedocs.io/index.html) [[python]] [[django]] [[xlsx]]
