@@ -1,5 +1,6 @@
 worth checking:
 
+* [developer tools magic](http://www.pathsensitive.com/2021/03/developer-tools-can-be-magic-instead.html)
 * [Hidden OAuth attack vectors](https://portswigger.net/research/hidden-oauth-attack-vectors)
 * [Make Online Courses](https://coursemaker.org/)
 * [shortcodes list of posts WordPress.com](https://wordpress.com/support/display-posts-shortcode/) [[wordpress]]
