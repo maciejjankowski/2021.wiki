@@ -1,5 +1,6 @@
 worth checking:
 
+* [Kame, ESP8266 based quadruped](https://hackaday.io/project/9334-kame-esp8266-based-quadruped)
 * [Buyer’s guide: which electronics and robotics kits should I choose?](https://blog.generationrobots.com/en/buyers-guide-which-electronics-and-robotics-kits-should-i-choose/) [[education]] [[learn to code]]
 * [deriving keys from chords in music Explore & Practice Music.](https://butternotes.com/on-programming/chords-to-scales)
 * [developer tools magic](http://www.pathsensitive.com/2021/03/developer-tools-can-be-magic-instead.html)
