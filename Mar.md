@@ -1,5 +1,6 @@
 worth checking:
 
+* [deriving keys from chords in music Explore & Practice Music.](https://butternotes.com/on-programming/chords-to-scales)
 * [developer tools magic](http://www.pathsensitive.com/2021/03/developer-tools-can-be-magic-instead.html)
 * [Hidden OAuth attack vectors](https://portswigger.net/research/hidden-oauth-attack-vectors)
 * [Make Online Courses](https://coursemaker.org/)
