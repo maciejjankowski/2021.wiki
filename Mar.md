@@ -1,5 +1,6 @@
 worth checking:
 
+* [ARDUINO ROBOT KITS FOR LEARNING STEM](https://www.littlearmrobot.com/) [[robotics]]
 * [Littlebot Budget Basic Programming Robot Kit](https://www.littlearmrobot.com/store/p40/littlebot_budget_basic_kit.html) [[robotics]]
 * [SMARS MODULAR ROBOT](https://cults3d.com/en/3d-model/gadget/smars-modular-robot)
 * [Kame, ESP8266 based quadruped](https://hackaday.io/project/9334-kame-esp8266-based-quadruped)
