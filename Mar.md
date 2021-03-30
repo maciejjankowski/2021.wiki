@@ -1,5 +1,6 @@
 worth checking:
 
+* [OpenBot: an open-source 3D printed robot by Intel](https://www.3dnatives.com/en/openbot-by-intel-080920206/#!)
 * [ARDUINO ROBOT KITS FOR LEARNING STEM](https://www.littlearmrobot.com/) [[robotics]]
 * [Littlebot Budget Basic Programming Robot Kit](https://www.littlearmrobot.com/store/p40/littlebot_budget_basic_kit.html) [[robotics]]
 * [SMARS MODULAR ROBOT](https://cults3d.com/en/3d-model/gadget/smars-modular-robot)
