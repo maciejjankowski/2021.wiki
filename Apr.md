@@ -1,5 +1,6 @@
 worth checking:
 
+* [hi-fi speakers](https://hackaday.com/2021/03/22/a-hi-fi-speaker-from-some-foil-and-magnets/)[[speakers]]
 * [bluetooth sniffing](https://hackaday.com/2021/03/23/a-crash-course-on-sniffing-bluetooth-low-energy/)[[hacking]]
 * [coil winding](https://hackaday.com/2021/03/24/coil-winding-machine-makes-it-easy/)
 * [pctg](https://hackaday.com/2021/03/24/pctg-filament-has-interesting-properties/) [[3dprint]]
