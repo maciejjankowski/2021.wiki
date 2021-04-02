@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Best low-/no-code solution for simple web-based database frontends | Hacker News](https://news.ycombinator.com/item?id=26657803)
 * [denolib/awesome-deno](https://github.com/denolib/awesome-deno)[[deno]]
 * [midi all the things](https://hackaday.com/2021/03/22/midi-all-the-things-hack-chat/) [[midi]] [[music]]
 * [grain synth](https://hackaday.com/2021/03/19/homebrew-grain-synth-has-a-rad-step-sequencer/)[[synthesizer]][[synth]]
