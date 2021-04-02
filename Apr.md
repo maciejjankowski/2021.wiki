@@ -1,5 +1,6 @@
 worth checking:
 
+* [3d prnited speakers ](https://hackaday.com/2021/03/25/speaker-is-fully-3d-printed/) [[speakers]]
 * [ESP32 usb software host](https://hackaday.io/project/178213-esp32-usb-software-host)[[esp]]
 * [Hacking eink price tags](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags) [[eink]]
 * [Every Noise at Once](https://everynoise.com/)
