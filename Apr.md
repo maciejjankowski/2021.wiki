@@ -1,5 +1,6 @@
 worth checking:
 
+* [coil winding](https://hackaday.com/2021/03/24/coil-winding-machine-makes-it-easy/)
 * [pctg](https://hackaday.com/2021/03/24/pctg-filament-has-interesting-properties/) [[3dprint]]
 * [3d prnited speakers ](https://hackaday.com/2021/03/25/speaker-is-fully-3d-printed/) [[speakers]]
 * [ESP32 usb software host](https://hackaday.io/project/178213-esp32-usb-software-host)[[esp]]
