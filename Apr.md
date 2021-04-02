@@ -1,5 +1,6 @@
 worth checking:
 
+* [ESP32 usb software host](https://hackaday.io/project/178213-esp32-usb-software-host)[[esp]]
 * [Hacking eink price tags](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags) [[eink]]
 * [Every Noise at Once](https://everynoise.com/)
 * [Querybook is a Big Data IDE that allows you to discover, create, and share data analyses, queries, and tables. pinterest/querybook](https://github.com/pinterest/querybook)
