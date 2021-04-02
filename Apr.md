@@ -1,5 +1,6 @@
 worth checking:
 
+* [AV artifacts atlas glitches](http://www.avartifactatlas.com/) [[glitch]]
 * [Turning a Small App Into a $20,000/mo Business](https://www.reddit.com/r/Entrepreneur/comments/mhvryf/turning_a_small_app_into_a_20000mo_business/)
 * [Ask HN: Best low-/no-code solution for simple web-based database frontends | Hacker News](https://news.ycombinator.com/item?id=26657803)
 * [denolib/awesome-deno](https://github.com/denolib/awesome-deno)[[deno]]
