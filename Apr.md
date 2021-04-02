@@ -1,5 +1,6 @@
 worth checking:
 
+* [denolib/awesome-deno](https://github.com/denolib/awesome-deno)[[deno]]
 * [midi all the things](https://hackaday.com/2021/03/22/midi-all-the-things-hack-chat/) [[midi]] [[music]]
 * [grain synth](https://hackaday.com/2021/03/19/homebrew-grain-synth-has-a-rad-step-sequencer/)[[synthesizer]][[synth]]
 * [hi-fi speakers](https://hackaday.com/2021/03/22/a-hi-fi-speaker-from-some-foil-and-magnets/)[[speakers]]
