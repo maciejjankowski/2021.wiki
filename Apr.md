@@ -1,5 +1,6 @@
 worth checking:
 
+* [An open-source, hassle-free, self-hostableHeroku & Netlify alternative](https://coollabs.io/coolify)
 * [The Music Notation Project](http://musicnotation.org/)
 * [ANIMATION OF ELECTRIC MACHINES:](http://people.ece.umn.edu/users/riaz/animations/listanimations.html)
 * [Ask HN: Freelancer? Seeking freelancer? (April 2021) | Hacker News](https://news.ycombinator.com/item?id=26661442)
