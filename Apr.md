@@ -1,5 +1,6 @@
 worth checking:
 
+* [ANIMATION OF ELECTRIC MACHINES:](http://people.ece.umn.edu/users/riaz/animations/listanimations.html)
 * [Ask HN: Freelancer? Seeking freelancer? (April 2021) | Hacker News](https://news.ycombinator.com/item?id=26661442)
 * [AV artifacts atlas glitches](http://www.avartifactatlas.com/) [[glitch]]
 * [Turning a Small App Into a $20,000/mo Business](https://www.reddit.com/r/Entrepreneur/comments/mhvryf/turning_a_small_app_into_a_20000mo_business/)
