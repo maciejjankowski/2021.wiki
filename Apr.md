@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Music Notation Project](http://musicnotation.org/)
 * [ANIMATION OF ELECTRIC MACHINES:](http://people.ece.umn.edu/users/riaz/animations/listanimations.html)
 * [Ask HN: Freelancer? Seeking freelancer? (April 2021) | Hacker News](https://news.ycombinator.com/item?id=26661442)
 * [AV artifacts atlas glitches](http://www.avartifactatlas.com/) [[glitch]]
