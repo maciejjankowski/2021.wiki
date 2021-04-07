@@ -1,5 +1,6 @@
 worth checking:
 
+* [React + D3.js](https://wattenberger.com/blog/react-and-d3)
 * [An open-source, hassle-free, self-hostableHeroku & Netlify alternative](https://coollabs.io/coolify)
 * [The Music Notation Project](http://musicnotation.org/)
 * [ANIMATION OF ELECTRIC MACHINES:](http://people.ece.umn.edu/users/riaz/animations/listanimations.html)
