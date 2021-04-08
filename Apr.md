@@ -1,5 +1,6 @@
 worth checking:
 
+* [Theater](file:///Users/mj/Downloads/themeforest-Fwsyx1ZT-theater-concert-art-event-entertainment-theme/DOCS/index.html#!/composer)
 * [IMAGECOLORPICKER.com](https://imagecolorpicker.com/en)
 * [Creates diagrams from textual descriptions!](https://kroki.io/) [[ useful tools]]
 * [🚀Roadmaps, the easy way](https://rmap.io/)
