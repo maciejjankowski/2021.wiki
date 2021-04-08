@@ -1,5 +1,6 @@
 worth checking:
 
+* [IMAGECOLORPICKER.com](https://imagecolorpicker.com/en)
 * [Creates diagrams from textual descriptions!](https://kroki.io/) [[ useful tools]]
 * [🚀Roadmaps, the easy way](https://rmap.io/)
 * [React + D3.js](https://wattenberger.com/blog/react-and-d3)
