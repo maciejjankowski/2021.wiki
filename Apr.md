@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Architecture Behind A One-Person Tech Startup](https://anthonynsimon.com/blog/one-man-saas-architecture/)
 * [Mozzi arduino audio](https://sensorium.github.io/Mozzi/)
 * [IMAGECOLORPICKER.com](https://imagecolorpicker.com/en)
 * [Creates diagrams from textual descriptions!](https://kroki.io/) [[ useful tools]]
