@@ -1,5 +1,6 @@
 worth checking:
 
+* [Cloudflare Pages is now Generally Available](https://blog.cloudflare.com/cloudflare-pages-ga/)
 * [The Architecture Behind A One-Person Tech Startup](https://anthonynsimon.com/blog/one-man-saas-architecture/)
 * [Mozzi arduino audio](https://sensorium.github.io/Mozzi/)
 * [IMAGECOLORPICKER.com](https://imagecolorpicker.com/en)
