@@ -1,5 +1,6 @@
 worth checking:
 
+* [kaboom game library Integrated Environment](https://replit.com/kaboom)
 * [Perell - cooll writing - My Favorite Links](https://perell.com/recommendations/)
 * [Coolest Things I Learned in 2019](https://perell.com/essay/2019-12-11-coolest-things-i-learned-in-2019/)
 * [Cloudflare Pages is now Generally Available](https://blog.cloudflare.com/cloudflare-pages-ga/)
