@@ -1,5 +1,6 @@
 worth checking:
 
+* [Clone Wars - Open source clones of popular sites](https://gourav.io/clone-wars) [[learn to code]]
 * [kaboom game library Integrated Environment](https://replit.com/kaboom)
 * [Perell - cooll writing - My Favorite Links](https://perell.com/recommendations/)
 * [Coolest Things I Learned in 2019](https://perell.com/essay/2019-12-11-coolest-things-i-learned-in-2019/)
