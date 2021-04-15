@@ -1,5 +1,6 @@
 worth checking:
 
+* [How To Write A Song in 6 Simple Steps](https://blog.landr.com/write-song/)
 * [High quality audio makes you sound smarter](https://tips.ariyh.com/p/good-sound-quality-smarter)
 * [The open sourceCalendly alternative.](https://calendso.com/)
 * [Clone Wars - Open source clones of popular sites](https://gourav.io/clone-wars) [[learn to code]]
