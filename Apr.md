@@ -1,5 +1,6 @@
 worth checking:
 
+* [The open sourceCalendly alternative.](https://calendso.com/)
 * [Clone Wars - Open source clones of popular sites](https://gourav.io/clone-wars) [[learn to code]]
 * [kaboom game library Integrated Environment](https://replit.com/kaboom)
 * [Perell - cooll writing - My Favorite Links](https://perell.com/recommendations/)
