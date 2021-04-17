@@ -3,6 +3,7 @@ Welcome to the 2021 wiki!
 
 * [app to fight depression](https://wuju.app/#!/topics/intro)
 * [job is done](https://jobs-done.vercel.app/)
+* [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
 
 [2020](https://github.com/maciejjankowski/2020/wiki)
 
