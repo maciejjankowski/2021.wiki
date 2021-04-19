@@ -1,5 +1,6 @@
 worth checking:
 
+* [this is how alphabets are created Monster (fun fact about me is that when i was a kid id...)](https://idlnmclean.tumblr.com/post/644363337362292736/fun-fact-about-me-is-that-when-i-was-a-kid-id)
 * [TRANSMIT 5 FTP](https://panic.com/transmit/)
 * [record to gif | LICEcap](https://www.cockos.com/licecap/)
 * [Mac config - geerlingguy/dotfiles](https://github.com/geerlingguy/dotfiles/blob/master/.osx) [[mac]] [[osx]]
