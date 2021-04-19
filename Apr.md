@@ -1,5 +1,6 @@
 worth checking:
 
+* [record to gif | LICEcap](https://www.cockos.com/licecap/)
 * [Mac config - geerlingguy/dotfiles](https://github.com/geerlingguy/dotfiles/blob/master/.osx) [[mac]] [[osx]]
 * [How I made $10k in one month from an online vim course](https://www.slip.so/blog/how-I-made-10k-teaching-vim) [[course]] [[must read]]
 * [How I made a profitable Vim course | Hacker News](https://news.ycombinator.com/item?id=26825566) [[course]] [[coding]] [[must read]]
