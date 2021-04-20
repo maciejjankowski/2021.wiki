@@ -1,5 +1,6 @@
 worth checking:
 
+* [Discover The Best Books 📚](https://shepherd.com/)
 * [split flap display](https://scottbez1.github.io/splitflap/) [[hardware]] [[hackaday]]
 * [pi-webcam](https://github.com/geerlingguy/pi-webcam) [[raspberry pi]]
 * [this is how alphabets are created Monster (fun fact about me is that when i was a kid id...)](https://idlnmclean.tumblr.com/post/644363337362292736/fun-fact-about-me-is-that-when-i-was-a-kid-id)
