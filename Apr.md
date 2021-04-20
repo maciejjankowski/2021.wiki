@@ -1,5 +1,6 @@
 worth checking:
 
+* [hacker news undocumented](https://github.com/minimaxir/hacker-news-undocumented)
 * [Discover The Best Books 📚](https://shepherd.com/)
 * [split flap display](https://scottbez1.github.io/splitflap/) [[hardware]] [[hackaday]]
 * [pi-webcam](https://github.com/geerlingguy/pi-webcam) [[raspberry pi]]
