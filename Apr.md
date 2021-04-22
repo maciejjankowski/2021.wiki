@@ -1,5 +1,6 @@
 worth checking:
 
+* [Put macOS on the iPad, you cowards](https://www.theverge.com/2021/4/22/22396449/apple-ipad-pro-macbook-air-macos-2021)
 * [Outsource what you can't automate](https://www.humanlambdas.com/)
 * [The anti-pattern of responsive design](http://john.ankarstrom.se/responsive/)
 * [ankane/pgvector](https://github.com/ankane/pgvector)
