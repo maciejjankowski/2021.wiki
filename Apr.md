@@ -1,5 +1,6 @@
 worth checking:
 
+* [Noise in Creative Coding](https://varun.ca/noise/)
 * [50+ Unique Productized Service Examples (Plus How to Pick Your Best Idea)](https://productizeandscale.com/productized-service-examples-and-ideas/)
 * [How To Crack Your Next Software Developer Job Interview: An Actionable Guide](https://dev.to/sunilc_/how-to-crack-your-next-software-developer-job-interview-an-actionable-guide-4jn2)
 * [Photopea: advanced image editor](https://www.photopea.com/)
