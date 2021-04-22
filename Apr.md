@@ -1,5 +1,6 @@
 worth checking:
 
+* [ankane/pgvector](https://github.com/ankane/pgvector)
 * [Challenges Building an Open-Source E Ink Laptop](https://alexsoto.dev/challenges-building-an-open-source-eink-laptop.html)
 * [Green Vs. Brown Programming Languages](https://earthly.dev/blog/brown-green-language/)
 * [Noise in Creative Coding](https://varun.ca/noise/)
