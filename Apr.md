@@ -1,5 +1,6 @@
 worth checking:
-* [octatrack mind map](https://www.mindmeister.com/de/548891002/octatrack-trigs-411-by-mark-mosher-p-79-of-manual)
+** [Photopea: advanced image editor](https://www.photopea.com/)
+ [octatrack mind map](https://www.mindmeister.com/de/548891002/octatrack-trigs-411-by-mark-mosher-p-79-of-manual)
 * [hacker news undocumented](https://github.com/minimaxir/hacker-news-undocumented)
 * [Discover The Best Books 📚](https://shepherd.com/)
 * [split flap display](https://scottbez1.github.io/splitflap/) [[hardware]] [[hackaday]]
