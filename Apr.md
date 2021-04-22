@@ -1,5 +1,6 @@
 worth checking:
 
+* [Outsource what you can't automate](https://www.humanlambdas.com/)
 * [The anti-pattern of responsive design](http://john.ankarstrom.se/responsive/)
 * [ankane/pgvector](https://github.com/ankane/pgvector)
 * [Challenges Building an Open-Source E Ink Laptop](https://alexsoto.dev/challenges-building-an-open-source-eink-laptop.html)
