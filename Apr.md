@@ -1,8 +1,9 @@
 worth checking:
-** [50+ Unique Productized Service Examples (Plus How to Pick Your Best Idea)](https://productizeandscale.com/productized-service-examples-and-ideas/)
- [How To Crack Your Next Software Developer Job Interview: An Actionable Guide](https://dev.to/sunilc_/how-to-crack-your-next-software-developer-job-interview-an-actionable-guide-4jn2)
+
+* [50+ Unique Productized Service Examples (Plus How to Pick Your Best Idea)](https://productizeandscale.com/productized-service-examples-and-ideas/)
+* [How To Crack Your Next Software Developer Job Interview: An Actionable Guide](https://dev.to/sunilc_/how-to-crack-your-next-software-developer-job-interview-an-actionable-guide-4jn2)
 * [Photopea: advanced image editor](https://www.photopea.com/)
- [octatrack mind map](https://www.mindmeister.com/de/548891002/octatrack-trigs-411-by-mark-mosher-p-79-of-manual)
+* [octatrack mind map](https://www.mindmeister.com/de/548891002/octatrack-trigs-411-by-mark-mosher-p-79-of-manual)
 * [hacker news undocumented](https://github.com/minimaxir/hacker-news-undocumented)
 * [Discover The Best Books 📚](https://shepherd.com/)
 * [split flap display](https://scottbez1.github.io/splitflap/) [[hardware]] [[hackaday]]
