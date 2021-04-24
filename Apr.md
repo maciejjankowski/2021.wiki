@@ -1,5 +1,6 @@
 worth checking:
 
+* [AI cam](https://vizycam.com/)
 * [Ask HN: Maybe I'm just not smart enough? | Hacker News](https://news.ycombinator.com/item?id=26902219)
 * [Put macOS on the iPad, you cowards](https://www.theverge.com/2021/4/22/22396449/apple-ipad-pro-macbook-air-macos-2021)
 * [Outsource what you can't automate](https://www.humanlambdas.com/)
