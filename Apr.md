@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: How do you organize your knowledge? | Hacker News](https://news.ycombinator.com/item?id=26935838)
 * [Use Google like a pro](https://markodenic.com/use-google-like-a-pro/)
 * [Ask HN: What diagrams do you use in software development? | Hacker News](https://news.ycombinator.com/item?id=26940593)
 * [Jupyter Audio Basics](https://musicinformationretrieval.com/ipython_audio.html)
