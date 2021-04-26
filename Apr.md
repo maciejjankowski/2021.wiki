@@ -1,5 +1,6 @@
 worth checking:
 
+* [Use Google like a pro](https://markodenic.com/use-google-like-a-pro/)
 * [Ask HN: What diagrams do you use in software development? | Hacker News](https://news.ycombinator.com/item?id=26940593)
 * [Jupyter Audio Basics](https://musicinformationretrieval.com/ipython_audio.html)
 * [scipy.signal.spectrogram](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.spectrogram.html)
