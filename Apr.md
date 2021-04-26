@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Extract Spectrograms from Audio with Python](https://www.youtube.com/watch?v=3gzI4Z2OFgY)
 * [Play Audio, Read the Files, Create a Spectrogram | Kaggle](https://www.kaggle.com/vbookshelf/play-audio-read-the-files-create-a-spectrogram)
 * [olilarkin/awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp)
 * [AI cam](https://vizycam.com/)
