@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What diagrams do you use in software development? | Hacker News](https://news.ycombinator.com/item?id=26940593)
 * [Jupyter Audio Basics](https://musicinformationretrieval.com/ipython_audio.html)
 * [scipy.signal.spectrogram](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.spectrogram.html)
 * [How to Extract Spectrograms from Audio with Python](https://www.youtube.com/watch?v=3gzI4Z2OFgY)
