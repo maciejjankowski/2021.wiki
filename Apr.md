@@ -1,5 +1,6 @@
 worth checking:
 
+* [Play Audio, Read the Files, Create a Spectrogram | Kaggle](https://www.kaggle.com/vbookshelf/play-audio-read-the-files-create-a-spectrogram)
 * [olilarkin/awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp)
 * [AI cam](https://vizycam.com/)
 * [Ask HN: Maybe I'm just not smart enough? | Hacker News](https://news.ycombinator.com/item?id=26902219)
