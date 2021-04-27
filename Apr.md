@@ -1,5 +1,6 @@
 worth checking:
 
+* [pitching to investors](https://stripe.com/en-gb-be/atlas/guides/pitching) [[startups]]
 * [Interfaces and Protocols](https://glyph.twistedmatrix.com/2021/03/interfaces-and-protocols.html)
 * [Feynman's Nobel Ambition](https://www.asc.ohio-state.edu/kilcup.1/262/feynman.html?repostindays=413)
 * [Ask HN: How do you organize your knowledge? | Hacker News](https://news.ycombinator.com/item?id=26935838)
