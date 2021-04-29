@@ -1,5 +1,6 @@
 worth checking:
 
+* [Mentoring](https://zanetajazdzyk.pl/mentoring/)
 * [FL STUDIO | Making Hip hop & Trap Music (Getting started tutorial)](https://forum.image-line.com/viewtopic.php?p=1599192#p1599192)
 * [pitching to investors](https://stripe.com/en-gb-be/atlas/guides/pitching) [[startups]]
 * [Interfaces and Protocols](https://glyph.twistedmatrix.com/2021/03/interfaces-and-protocols.html)
