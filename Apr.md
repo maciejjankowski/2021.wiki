@@ -1,5 +1,6 @@
 worth checking:
 
+* [Konsultacje](https://zanetajazdzyk.pl/oferta/konsultacje/)
 * [Platforma subskrypcyjna a’la Klub](https://zanetajazdzyk.pl/platforma-subskrypcyjna-klub/)
 * [Mentoring](https://zanetajazdzyk.pl/mentoring/)
 * [FL STUDIO | Making Hip hop & Trap Music (Getting started tutorial)](https://forum.image-line.com/viewtopic.php?p=1599192#p1599192)
