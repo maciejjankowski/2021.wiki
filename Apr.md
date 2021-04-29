@@ -1,5 +1,6 @@
 worth checking:
 
+* [Python – od czego zacząć naukę? Materiały na start!](https://www.nettecode.com/python-czego-zaczac-nauke/)
 * [Konsultacje](https://zanetajazdzyk.pl/oferta/konsultacje/)
 * [Platforma subskrypcyjna a’la Klub](https://zanetajazdzyk.pl/platforma-subskrypcyjna-klub/)
 * [Mentoring](https://zanetajazdzyk.pl/mentoring/)
