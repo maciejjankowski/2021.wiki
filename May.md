@@ -1,5 +1,6 @@
 worth checking:
 
+* [Building video chat into my personal website using WebRTC, Websockets, and Golang on GCP.](https://mattbutterfield.com/blog/2021-05-02-adding-video-chat)
 * [Excalidraw](https://excalidraw.com/)
 * [Efficient video compression for screen sharing?](https://stackoverflow.com/questions/24229407/efficient-video-compression-for-screen-sharing)
 * [15 Free React Templates for Your Next Project](https://dev.to/exwhyzed/15-free-reactjs-templates-for-your-next-project-313m)
