@@ -1,5 +1,6 @@
 worth checking:
 
+* [Putting the fear of AirPlay into Yamaha YAS-207 soundbar](https://wejn.org/2021/04/multi-weekend-project-reversing-yamaha-yas-207-remote-control/)
 * [IPster cheat sheet](https://ipster.io/)
 * [Building video chat into my personal website using WebRTC, Websockets, and Golang on GCP.](https://mattbutterfield.com/blog/2021-05-02-adding-video-chat)
 * [Excalidraw](https://excalidraw.com/)
