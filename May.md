@@ -1,5 +1,6 @@
 worth checking:
 
+* [gesture recognizer $1 Recognizer](http://depts.washington.edu/acelab/proj/dollar/index.html)
 * [DotSwarm: Exploring Slime-Mould-Inspired Shaders / Jonathan Whitaker / Observable](https://observablehq.com/@johnowhitaker/dotswarm-exploring-slime-mould-inspired-shaders)
 * [nextapps-de/winbox](https://github.com/nextapps-de/winbox)
 * [Battle of wits: Antiguans revel in ancient board game](https://www.bbc.com/news/world-latin-america-56814500)
