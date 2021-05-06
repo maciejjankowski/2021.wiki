@@ -1,5 +1,6 @@
 worth checking:
 
+* [Meng Qi Wingie Stereo Resonator](https://www.musicstore.com/pl_PL/PLN/Meng-Qi-Wingie-Stereo-Resonator/art-SYN0007721-000)
 * [HTML Tips](https://markodenic.com/html-tips/)
 * [Pts.js creative graphical coding](https://ptsjs.org/)
 * [gesture recognizer $1 Recognizer](http://depts.washington.edu/acelab/proj/dollar/index.html)
