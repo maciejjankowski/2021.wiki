@@ -1,5 +1,6 @@
 worth checking:
 
+* [HTML Tips](https://markodenic.com/html-tips/)
 * [Pts.js creative graphical coding](https://ptsjs.org/)
 * [gesture recognizer $1 Recognizer](http://depts.washington.edu/acelab/proj/dollar/index.html)
 * [DotSwarm: Exploring Slime-Mould-Inspired Shaders / Jonathan Whitaker / Observable](https://observablehq.com/@johnowhitaker/dotswarm-exploring-slime-mould-inspired-shaders)
