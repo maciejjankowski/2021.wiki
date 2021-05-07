@@ -1,5 +1,6 @@
 worth checking:
 
+* [GLSL & Sound](https://soundshader.github.io/hss/gallery/)
 * [Meng Qi Wingie Stereo Resonator](https://www.musicstore.com/pl_PL/PLN/Meng-Qi-Wingie-Stereo-Resonator/art-SYN0007721-000)
 * [HTML Tips](https://markodenic.com/html-tips/)
 * [Pts.js creative graphical coding](https://ptsjs.org/)
