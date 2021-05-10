@@ -1,5 +1,6 @@
 worth checking:
 
+* [Purchase future cash flow to get wealthy…stop buying more stuff](https://themdpreneur.com/purchase-future-cash-stop-buying-more-stuff/)
 * [The Hacker Classics](https://jsomers.net/hn/)
 * [GLSL & Sound](https://soundshader.github.io/hss/gallery/)
 * [Meng Qi Wingie Stereo Resonator](https://www.musicstore.com/pl_PL/PLN/Meng-Qi-Wingie-Stereo-Resonator/art-SYN0007721-000)
