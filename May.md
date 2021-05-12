@@ -1,5 +1,6 @@
 worth checking:
 
+* [Kobra  visual programming for machine learning](https://kobra.dev/)
 * [feeling great in the morning](https://twitter.com/awilkinson/status/1391415088720928769)
 * [Purchase future cash flow to get wealthy…stop buying more stuff](https://themdpreneur.com/purchase-future-cash-stop-buying-more-stuff/)
 * [The Hacker Classics](https://jsomers.net/hn/)
