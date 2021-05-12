@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Digital nomads, where's the best place in the world to work from? | Hacker News](https://news.ycombinator.com/item?id=27129943)
 * [Demo](https://openvisionapi.com/)
 * [API Blueprint. A powerful high-level API description language for web APIs.](https://apiblueprint.org/)
 * [CSV Importer For Your Web App](https://csvbox.io/)
