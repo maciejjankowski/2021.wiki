@@ -1,5 +1,6 @@
 worth checking:
 
+* [API Blueprint. A powerful high-level API description language for web APIs.](https://apiblueprint.org/)
 * [CSV Importer For Your Web App](https://csvbox.io/)
 * [Writing a Programming Book in 2021](https://jmtirado.net/writing-a-programming-book-in-2021/)
 * [Replit Apps](https://blog.replit.com/apps)
