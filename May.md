@@ -1,5 +1,6 @@
 worth checking:
 
+* [Replit Apps](https://blog.replit.com/apps)
 * [personal website generator _._](https://build.mmm.page/)
 * [Relationship Coach](https://relationshiphero.com/careers?role=coach)
 * [Kobra  visual programming for machine learning](https://kobra.dev/)
