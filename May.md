@@ -1,5 +1,6 @@
 worth checking:
 
+* [Writing a Programming Book in 2021](https://jmtirado.net/writing-a-programming-book-in-2021/)
 * [Replit Apps](https://blog.replit.com/apps)
 * [personal website generator _._](https://build.mmm.page/)
 * [Relationship Coach](https://relationshiphero.com/careers?role=coach)
