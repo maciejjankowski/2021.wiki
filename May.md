@@ -1,5 +1,6 @@
 worth checking:
 
+* [Can You Make Money Blogging? How & How Much?](https://themdpreneur.com/can-you-make-money-blogging-how-how-much/) [[blog]]
 * [Ask HN: Digital nomads, where's the best place in the world to work from? | Hacker News](https://news.ycombinator.com/item?id=27129943)
 * [Demo](https://openvisionapi.com/)
 * [API Blueprint. A powerful high-level API description language for web APIs.](https://apiblueprint.org/)
