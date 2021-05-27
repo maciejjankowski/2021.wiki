@@ -1,5 +1,6 @@
 worth checking:
 
+* [gechologic.comHome of The Awesome Gecho Loopsynth](http://gechologic.com/settings_leaflet)
 * [gecho After the great success of the first iteration, Gecho is back - stronger, faster, slimmer!](http://gechologic.com/shop/)
 * [FlutterFlow 1.0 is here](https://flutterflow.io/launch)
 * [Home Gardening - Introduction](http://www.gardening.cornell.edu/homegardening/)
