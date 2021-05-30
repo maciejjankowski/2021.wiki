@@ -1,5 +1,6 @@
 worth checking:
 
+* [Optimizing Pose Estimation On The Coral Edge TPU](https://towardsdatascience.com/optimizing-pose-estimation-on-the-coral-edge-tpu-d331c63cfed)
 * [google-coral/project-posenet](https://github.com/google-coral/project-posenet)
 * [How to Create an Interactive 3D Character with Three.js](https://tympanus.net/codrops/2019/10/14/how-to-create-an-interactive-3d-character-with-three-js/)
 * [Hacking the Silvercrest (Lidl) Smart Home Gateway](https://paulbanks.org/projects/lidl-zigbee/)
