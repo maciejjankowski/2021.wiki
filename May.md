@@ -1,5 +1,6 @@
 worth checking:
 
+* [Hacking the Silvercrest (Lidl) Smart Home Gateway](https://paulbanks.org/projects/lidl-zigbee/)
 * [gechologic.comHome of The Awesome Gecho Loopsynth](http://gechologic.com/settings_leaflet_explained)
 * [gechologic.comHome of The Awesome Gecho Loopsynth](http://gechologic.com/manual_v2)
 * [gechologic.comHome of The Awesome Gecho Loopsynth](http://gechologic.com/settings_leaflet_explained)
