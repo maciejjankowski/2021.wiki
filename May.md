@@ -1,5 +1,6 @@
 worth checking:
 
+* [google-coral/project-posenet](https://github.com/google-coral/project-posenet)
 * [How to Create an Interactive 3D Character with Three.js](https://tympanus.net/codrops/2019/10/14/how-to-create-an-interactive-3d-character-with-three-js/)
 * [Hacking the Silvercrest (Lidl) Smart Home Gateway](https://paulbanks.org/projects/lidl-zigbee/)
 * [gechologic.comHome of The Awesome Gecho Loopsynth](http://gechologic.com/settings_leaflet_explained)
