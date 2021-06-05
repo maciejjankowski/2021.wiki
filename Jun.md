@@ -1,5 +1,6 @@
 worth checking:
 
+* [Quickly integrate face, hand, and/or pose tracking to your frontend projects in a snap MIDIBlocks/handsfree](https://github.com/midiblocks/handsfree) [[ai]]
 * [ET-Jekyll Theme](https://et-jekyll.netlify.app/) [[css]]
 * [Unicorn django full stack framework](https://www.django-unicorn.com/)
 * [Few-shot learning in practice: GPT-Neo and the 🤗 Accelerated Inference API](https://huggingface.co/blog/few-shot-learning-gpt-neo-and-inference-api) [[AI]]
