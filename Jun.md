@@ -1,5 +1,6 @@
 worth checking:
 
+* [Wire your data with datablocks](https://datablocks.pro/)
 * [VAST SAMPLE LIBRARY](https://www.pianobook.co.uk/latest/) [[music]]
 * [Quickly integrate face, hand, and/or pose tracking to your frontend projects in a snap MIDIBlocks/handsfree](https://github.com/midiblocks/handsfree) [[ai]]
 * [ET-Jekyll Theme](https://et-jekyll.netlify.app/) [[css]]
