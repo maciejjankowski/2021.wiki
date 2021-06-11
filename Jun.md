@@ -1,5 +1,6 @@
 worth checking:
 
+* [Remove your personal information from Google](https://support.google.com/websearch/troubleshooter/3111061?hl=en)
 * [Wire your data with datablocks](https://datablocks.pro/)
 * [VAST SAMPLE LIBRARY](https://www.pianobook.co.uk/latest/) [[music]]
 * [Quickly integrate face, hand, and/or pose tracking to your frontend projects in a snap MIDIBlocks/handsfree](https://github.com/midiblocks/handsfree) [[ai]]
