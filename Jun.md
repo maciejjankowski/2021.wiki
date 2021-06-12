@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Tools you have made for yourself? | Hacker News](https://news.ycombinator.com/item?id=27482397)
 * [Remove your personal information from Google](https://support.google.com/websearch/troubleshooter/3111061?hl=en)
 * [Wire your data with datablocks](https://datablocks.pro/)
 * [VAST SAMPLE LIBRARY](https://www.pianobook.co.uk/latest/) [[music]]
