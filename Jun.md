@@ -1,5 +1,6 @@
 worth checking:
 
+* [logue SDK NTS-1](https://korginc.github.io/logue-sdk/unit-index/)
 * [Audio and video casting system with support for custom applications.  MayaPosch/NymphCast](https://github.com/MayaPosch/NymphCast/)
 * [Ask HN: Tools you have made for yourself? | Hacker News](https://news.ycombinator.com/item?id=27482397)
 * [Remove your personal information from Google](https://support.google.com/websearch/troubleshooter/3111061?hl=en)
