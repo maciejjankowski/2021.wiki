@@ -1,5 +1,6 @@
 worth checking:
 
+* [stripe identity checking](https://stripe.com/en-pl/identity)
 * [Fitness Routines](https://www.routinedb.com/routines)
 * [logue SDK NTS-1](https://korginc.github.io/logue-sdk/unit-index/)
 * [Audio and video casting system with support for custom applications.  MayaPosch/NymphCast](https://github.com/MayaPosch/NymphCast/)
