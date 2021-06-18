@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Become a Bad Developer](https://rafaelquintanilha.com/how-to-become-a-bad-developer)
 * [stripe identity checking](https://stripe.com/en-pl/identity)
 * [Fitness Routines](https://www.routinedb.com/routines)
 * [logue SDK NTS-1](https://korginc.github.io/logue-sdk/unit-index/)
