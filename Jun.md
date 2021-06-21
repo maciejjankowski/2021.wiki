@@ -1,5 +1,6 @@
 worth checking:
 
+* [HifiFace: 3D Shape and Semantic Prior Guided High Fidelity Face Swapping](https://johann.wang/HifiFace/)
 * [Ask HN: Senior engineers, advice for 1 year, 5 year and 10 years of experience | Hacker News](https://news.ycombinator.com/item?id=27577698)
 * [Ask HN: How to learn proper systems programming? | Hacker News](https://news.ycombinator.com/item?id=27577514)
 * [Fine-Tuning Transformers for NLP](https://www.assemblyai.com/blog/fine-tuning-transformers-for-nlp) [[ai]]
