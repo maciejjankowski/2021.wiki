@@ -1,5 +1,6 @@
 worth checking:
 
+* [Fine-Tuning Transformers for NLP](https://www.assemblyai.com/blog/fine-tuning-transformers-for-nlp) [[ai]]
 * [How to Become a Bad Developer](https://rafaelquintanilha.com/how-to-become-a-bad-developer)
 * [stripe identity checking](https://stripe.com/en-pl/identity)
 * [Fitness Routines](https://www.routinedb.com/routines)
