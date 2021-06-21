@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: How to learn proper systems programming? | Hacker News](https://news.ycombinator.com/item?id=27577514)
 * [Fine-Tuning Transformers for NLP](https://www.assemblyai.com/blog/fine-tuning-transformers-for-nlp) [[ai]]
 * [How to Become a Bad Developer](https://rafaelquintanilha.com/how-to-become-a-bad-developer)
 * [stripe identity checking](https://stripe.com/en-pl/identity)
