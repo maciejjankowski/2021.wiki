@@ -1,5 +1,6 @@
 worth checking:
 
+* [How To Write a Programming Book](https://cscalfani.medium.com/how-to-write-a-programming-book-76ab4f8a7071)
 * [MY EXPERIMENTS WITH SPROUTING LEGUMES](https://www.upgrademyfood.com/sprouting-legumes/)
 * [Drop-in audio & video chat for teams • Noor](https://usenoor.com/)
 * [Free Dev Stuff](https://freestuff.dev/)
