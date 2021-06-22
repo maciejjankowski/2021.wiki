@@ -1,5 +1,6 @@
 worth checking:
 
+* [MY EXPERIMENTS WITH SPROUTING LEGUMES](https://www.upgrademyfood.com/sprouting-legumes/)
 * [Drop-in audio & video chat for teams • Noor](https://usenoor.com/)
 * [Free Dev Stuff](https://freestuff.dev/)
 * [USC News](https://news.usc.edu/174170/emily-nix-usc-professors-diy-online-teaching-hack/) [[teaching]] [[todo]]
