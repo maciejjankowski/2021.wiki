@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: 90s programmers, what did you expect the future of tech to look like? | Hacker News](https://news.ycombinator.com/item?id=27585956)
 * [Intuitive Python book](https://pragprog.com/titles/dmpython/intuitive-python/)
 * [How To Write a Programming Book](https://cscalfani.medium.com/how-to-write-a-programming-book-76ab4f8a7071)
 * [MY EXPERIMENTS WITH SPROUTING LEGUMES](https://www.upgrademyfood.com/sprouting-legumes/)
