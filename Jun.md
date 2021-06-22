@@ -1,5 +1,6 @@
 worth checking:
 
+* [Drop-in audio & video chat for teams • Noor](https://usenoor.com/)
 * [Free Dev Stuff](https://freestuff.dev/)
 * [USC News](https://news.usc.edu/174170/emily-nix-usc-professors-diy-online-teaching-hack/) [[teaching]] [[todo]]
 * [HifiFace: 3D Shape and Semantic Prior Guided High Fidelity Face Swapping](https://johann.wang/HifiFace/)
