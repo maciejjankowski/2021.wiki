@@ -1,5 +1,6 @@
 worth checking:
 
+* http://www.dinsync.info/2010/06/how-to-modify-korg-monotron.html
 * https://cdm.link/2019/09/monotron-cv-hack-video/ [[monotron]]
 
 * [django for founders](https://alexkrupp.typepad.com/sensemaking/2021/06/django-for-startup-founders-a-better-software-architecture-for-saas-startups-and-consumer-apps.html)
