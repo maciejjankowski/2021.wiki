@@ -1,6 +1,6 @@
 worth checking:
 
-
+* [Fiverr / m__jankowski_ / Edit Gig](https://www.fiverr.com/users/m__jankowski_/manage_gigs/introduce-you-to-programming/edit) [[todo]]
 * [The Stoic Antidote to Frustration: Marcus Aurelius on How to Keep Your Mental Composure and Emotional Equanimity When People Let You Down](https://www.instapaper.com/read/1404237400) [[read]]
 * [how to get yourself to do things](https://www.raptitude.com/2015/03/how-to-get-yourself-to-do-things/) [[read]]
 * [airbnb Submit your experience](https://www.airbnb.com/experience-hosting/listings/2708579/experience-what-you-will-do-1) [[todo]]
