@@ -1,5 +1,6 @@
 worth checking:
 
+* [Lean into the the pain](http://www.aaronsw.com/weblog/dalio) [[read]]
 * [using three.js how to add texture to .OBJ object [closed]](https://blender.stackexchange.com/questions/64932/using-three-js-how-to-add-texture-to-obj-object/98258)
 * [[SOLVED] How can I set texture to mesh exported from Blender (GLTF)](https://discourse.threejs.org/t/solved-how-can-i-set-texture-to-mesh-exported-from-blender-gltf/7141)
 * [Three.js cube with different texture on each face](https://stackoverflow.com/questions/17418118/three-js-cube-with-different-texture-on-each-face)
