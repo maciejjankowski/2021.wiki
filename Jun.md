@@ -1,5 +1,6 @@
 worth checking:
 
+* [Don’t Write Code for a Startup](https://betterprogramming.pub/dont-write-code-for-a-startup-1eead038c372)
 * [Ask HN: Advanced Python Coding Books | Hacker News](https://news.ycombinator.com/item?id=27675305)
 * [Pygeek's Gigs](https://www.fiverr.com/pygeek) [[todo]] [[copy]]
 * [Fiverr / m__jankowski_ / Edit Gig](https://www.fiverr.com/users/m__jankowski_/manage_gigs/introduce-you-to-programming/edit) [[todo]]
