@@ -1,5 +1,6 @@
 worth checking:
 
+* [using three.js how to add texture to .OBJ object [closed]](https://blender.stackexchange.com/questions/64932/using-three-js-how-to-add-texture-to-obj-object/98258)
 * [[SOLVED] How can I set texture to mesh exported from Blender (GLTF)](https://discourse.threejs.org/t/solved-how-can-i-set-texture-to-mesh-exported-from-blender-gltf/7141)
 * [Three.js cube with different texture on each face](https://stackoverflow.com/questions/17418118/three-js-cube-with-different-texture-on-each-face)
 * [How to dynamically overlay a texture from a GLTF model - Three.js](https://stackoverflow.com/questions/52236033/how-to-dynamically-overlay-a-texture-from-a-gltf-model-three-js)
