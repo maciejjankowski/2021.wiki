@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to make your landing page look more professional](https://www.instapaper.com/text?u=https%3A%2F%2Finonesnap.medium.com%2Funprofessional-landing-pages-how-to-make-your-pages-look-like-a-design-team-was-behind-it-50868ed524fb)
 * [Lean into the the pain](http://www.aaronsw.com/weblog/dalio) [[read]]
 * [using three.js how to add texture to .OBJ object [closed]](https://blender.stackexchange.com/questions/64932/using-three-js-how-to-add-texture-to-obj-object/98258)
 * [[SOLVED] How can I set texture to mesh exported from Blender (GLTF)](https://discourse.threejs.org/t/solved-how-can-i-set-texture-to-mesh-exported-from-blender-gltf/7141)
