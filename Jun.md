@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Fine Art of Combining Harmonics](https://whatmusicreallyis.com/research/harmonicomb/) [[music]]
 * http://www.dinsync.info/2010/06/how-to-modify-korg-monotron.html
 * https://cdm.link/2019/09/monotron-cv-hack-video/ [[monotron]]
 
