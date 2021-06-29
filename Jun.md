@@ -1,5 +1,6 @@
 worth checking:
 
+* [Three.js cube with different texture on each face](https://stackoverflow.com/questions/17418118/three-js-cube-with-different-texture-on-each-face)
 * [How to dynamically overlay a texture from a GLTF model - Three.js](https://stackoverflow.com/questions/52236033/how-to-dynamically-overlay-a-texture-from-a-gltf-model-three-js)
 * [The Fine Art of Combining Harmonics](https://whatmusicreallyis.com/research/harmonicomb/) [[music]]
 * http://www.dinsync.info/2010/06/how-to-modify-korg-monotron.html
