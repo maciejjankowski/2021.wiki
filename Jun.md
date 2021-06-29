@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Advanced Python Coding Books | Hacker News](https://news.ycombinator.com/item?id=27675305)
 * [Pygeek's Gigs](https://www.fiverr.com/pygeek) [[todo]] [[copy]]
 * [Fiverr / m__jankowski_ / Edit Gig](https://www.fiverr.com/users/m__jankowski_/manage_gigs/introduce-you-to-programming/edit) [[todo]]
 * [The Stoic Antidote to Frustration: Marcus Aurelius on How to Keep Your Mental Composure and Emotional Equanimity When People Let You Down](https://www.instapaper.com/read/1404237400) [[read]]
