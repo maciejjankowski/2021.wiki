@@ -1,5 +1,6 @@
 worth checking:
 
+* [schollz/oooooo](https://github.com/schollz/oooooo)
 * [aidenybai/lucia](https://github.com/aidenybai/lucia)
 * [oct16/TimeCat](https://github.com/oct16/TimeCat)
 * [oxesoft/rpi-midi-ble](https://github.com/oxesoft/rpi-midi-ble)
