@@ -1,5 +1,6 @@
 worth checking:
 
+* [code-hike/codehike](https://github.com/code-hike/codehike)
 * [philburk/hmsl](https://github.com/philburk/hmsl)
 * [sandtr0ut/jobdeck](https://github.com/sandtr0ut/jobdeck)
 * [chuabingquan/helmArchived](https://github.com/chuabingquan/helm)
