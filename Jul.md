@@ -1,5 +1,6 @@
 worth checking:
 
+* [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython)
 * [amitmerchant1990/reverieTemplate](https://github.com/amitmerchant1990/reverie)
 * [olilarkin/awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp)
 * [cassiozen/useStateMachine](https://github.com/cassiozen/useStateMachine)
