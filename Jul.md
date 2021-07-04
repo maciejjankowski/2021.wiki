@@ -1,5 +1,6 @@
 worth checking:
 
+* [xerhard/XFM2-resources](https://github.com/xerhard/XFM2-resources)
 * [robinsloan/perfect-edition](https://github.com/robinsloan/perfect-edition)
 * [theblackcat102/edgedict](https://github.com/theblackcat102/edgedict)
 * [schollz/oooooo](https://github.com/schollz/oooooo)
