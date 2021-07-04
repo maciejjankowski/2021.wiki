@@ -1,5 +1,6 @@
 worth checking:
 
+* [ssbc/scuttlebutt-guide](https://github.com/ssbc/scuttlebutt-guide)
 * [xerhard/XFM2-resources](https://github.com/xerhard/XFM2-resources)
 * [robinsloan/perfect-edition](https://github.com/robinsloan/perfect-edition)
 * [theblackcat102/edgedict](https://github.com/theblackcat102/edgedict)
