@@ -1,5 +1,6 @@
 worth checking:
 
+* [carbon-design-system/carbon](https://github.com/carbon-design-system/carbon)
 * [szymonkaliski/diy-monome](https://github.com/szymonkaliski/diy-monome)
 * [ossu/computer-science](https://github.com/ossu/computer-science)
 * [panGenerator/generative-design](https://github.com/panGenerator/generative-design)
