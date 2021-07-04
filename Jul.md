@@ -1,5 +1,6 @@
 worth checking:
 
+* [szymonkaliski/diy-monome](https://github.com/szymonkaliski/diy-monome)
 * [ossu/computer-science](https://github.com/ossu/computer-science)
 * [panGenerator/generative-design](https://github.com/panGenerator/generative-design)
 * [WebPraktikos/universal-resume](https://github.com/WebPraktikos/universal-resume)
