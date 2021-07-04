@@ -1,5 +1,6 @@
 worth checking:
 
+* [robinsloan/perfect-edition](https://github.com/robinsloan/perfect-edition)
 * [theblackcat102/edgedict](https://github.com/theblackcat102/edgedict)
 * [schollz/oooooo](https://github.com/schollz/oooooo)
 * [aidenybai/lucia](https://github.com/aidenybai/lucia)
