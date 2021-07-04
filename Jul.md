@@ -1,5 +1,6 @@
 worth checking:
 
+* [exadel-inc/CompreFace](https://github.com/exadel-inc/CompreFace)
 * [mi-creative/mi-gen](https://github.com/mi-creative/mi-gen)
 * [code-hike/codehike](https://github.com/code-hike/codehike)
 * [philburk/hmsl](https://github.com/philburk/hmsl)
