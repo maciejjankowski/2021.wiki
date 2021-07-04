@@ -1,5 +1,6 @@
 worth checking:
 
+* [webartifex/intro-to-python](https://github.com/webartifex/intro-to-python) [[todo]]
 * [jbranchaud/til](https://github.com/jbranchaud/til)
 * [ssbc/scuttlebutt-guide](https://github.com/ssbc/scuttlebutt-guide)
 * [xerhard/XFM2-resources](https://github.com/xerhard/XFM2-resources)
