@@ -1,5 +1,6 @@
 worth checking:
 
+* [WebPraktikos/universal-resume](https://github.com/WebPraktikos/universal-resume)
 * [penpot/penpot](https://github.com/penpot/penpot)
 * [davatron5000/awesome-standalones](https://github.com/davatron5000/awesome-standalones)
 * [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython)
