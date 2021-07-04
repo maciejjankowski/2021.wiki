@@ -1,5 +1,6 @@
 worth checking:
 
+* [MikeMorenoDSP/LIRA-8](https://github.com/MikeMorenoDSP/LIRA-8)
 * [martinberlin/eink-calendar](https://github.com/martinberlin/eink-calendar)
 * [alicevision/meshroom](https://github.com/alicevision/meshroom)
 * [exadel-inc/CompreFace](https://github.com/exadel-inc/CompreFace)
