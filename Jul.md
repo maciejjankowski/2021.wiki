@@ -1,5 +1,6 @@
 worth checking:
 
+* [martinberlin/eink-calendar](https://github.com/martinberlin/eink-calendar)
 * [alicevision/meshroom](https://github.com/alicevision/meshroom)
 * [exadel-inc/CompreFace](https://github.com/exadel-inc/CompreFace)
 * [mi-creative/mi-gen](https://github.com/mi-creative/mi-gen)
