@@ -1,5 +1,6 @@
 worth checking:
 
+* [chuabingquan/helmArchived](https://github.com/chuabingquan/helm)
 * [webartifex/intro-to-python](https://github.com/webartifex/intro-to-python) [[todo]]
 * [jbranchaud/til](https://github.com/jbranchaud/til)
 * [ssbc/scuttlebutt-guide](https://github.com/ssbc/scuttlebutt-guide)
