@@ -1,5 +1,6 @@
 worth checking:
 
+* [theblackcat102/edgedict](https://github.com/theblackcat102/edgedict)
 * [schollz/oooooo](https://github.com/schollz/oooooo)
 * [aidenybai/lucia](https://github.com/aidenybai/lucia)
 * [oct16/TimeCat](https://github.com/oct16/TimeCat)
