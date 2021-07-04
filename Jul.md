@@ -1,5 +1,6 @@
 worth checking:
 
+* [philburk/hmsl](https://github.com/philburk/hmsl)
 * [sandtr0ut/jobdeck](https://github.com/sandtr0ut/jobdeck)
 * [chuabingquan/helmArchived](https://github.com/chuabingquan/helm)
 * [webartifex/intro-to-python](https://github.com/webartifex/intro-to-python) [[todo]]
