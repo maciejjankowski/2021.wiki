@@ -1,6 +1,6 @@
 worth checking:
 
-* [PAPER A-2](https://webaudioconf2021.com/paper-a-2/)
+* [Build WebAudio And JavaScript Web Application Using JSPatcher: A Web-Based Visual Programming Editor](https://webaudioconf2021.com/paper-a-2/)
 * [OMG, SVG Favicons FTW!](https://austingil.com/svg-favicons/)
 * [Lawrence Jones](https://blog.lawrencejones.dev/working-too-hard/)
 * [MikeMorenoDSP/LIRA-8](https://github.com/MikeMorenoDSP/LIRA-8)
