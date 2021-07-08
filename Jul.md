@@ -1,5 +1,6 @@
 worth checking:
 
+* [OMG, SVG Favicons FTW!](https://austingil.com/svg-favicons/)
 * [Lawrence Jones](https://blog.lawrencejones.dev/working-too-hard/)
 * [MikeMorenoDSP/LIRA-8](https://github.com/MikeMorenoDSP/LIRA-8)
 * [martinberlin/eink-calendar](https://github.com/martinberlin/eink-calendar)
