@@ -1,5 +1,6 @@
 worth checking:
 
+* [MIT OCW FEATURED COURSES](https://ocw.mit.edu/)
 * [Python 3 Module of the Week](https://pymotw.com/3/)
 * [timetrack](https://city-of-bloomington.github.io/timetrack/)
 * [A better business model for video folks.](https://streambus.com/)
