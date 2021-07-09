@@ -1,5 +1,6 @@
 worth checking:
 
+* [write great examples Julia Evans](https://jvns.ca/blog/2021/07/08/writing-great-examples/)
 * [MIT OCW FEATURED COURSES](https://ocw.mit.edu/)
 * [Python 3 Module of the Week](https://pymotw.com/3/)
 * [timetrack](https://city-of-bloomington.github.io/timetrack/)
