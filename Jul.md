@@ -1,5 +1,6 @@
 worth checking:
 
+* [A better business model for video folks.](https://streambus.com/)
 
 * https://news.ycombinator.com/item?id=23057411 self study method 
 * [Build WebAudio And JavaScript Web Application Using JSPatcher: A Web-Based Visual Programming Editor](https://webaudioconf2021.com/paper-a-2/)
