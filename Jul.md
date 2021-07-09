@@ -1,5 +1,7 @@
 worth checking:
 
+
+* https://news.ycombinator.com/item?id=23057411 self study method 
 * [Build WebAudio And JavaScript Web Application Using JSPatcher: A Web-Based Visual Programming Editor](https://webaudioconf2021.com/paper-a-2/)
 * [OMG, SVG Favicons FTW!](https://austingil.com/svg-favicons/)
 * [Lawrence Jones](https://blog.lawrencejones.dev/working-too-hard/)
