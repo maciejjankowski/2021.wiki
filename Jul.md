@@ -1,5 +1,6 @@
 worth checking:
 
+* [Peer Instruction for Computer Science](http://peerinstruction4cs.com/)
 * [Ask HN: Collection of Pitch Decks? | Hacker News](https://news.ycombinator.com/item?id=27782377)
 * [write great examples Julia Evans](https://jvns.ca/blog/2021/07/08/writing-great-examples/)
 * [MIT OCW FEATURED COURSES](https://ocw.mit.edu/)
