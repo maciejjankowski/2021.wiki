@@ -1,5 +1,6 @@
 worth checking:
 
+* [Flipped classroom](https://en.wikipedia.org/wiki/Flipped_classroom)
 * [Teaching other teachers how to teach CS better](https://cacm.acm.org/magazines/2021/5/252164-teaching-other-teachers-how-to-teach-cs-better/fulltext)
 * [Lessons in learningThe Harvard Gazette ](https://news.harvard.edu/gazette/story/2019/09/study-shows-that-students-learn-more-when-taking-part-in-classrooms-that-employ-active-learning-strategies/)
 * [Peer Instruction for Computer Science](http://peerinstruction4cs.com/)
