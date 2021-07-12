@@ -1,5 +1,6 @@
 worth checking:
 
+* [Domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design)
 * [What is the CQRS pattern?](https://docs.microsoft.com/en-us/azure/architecture/patterns/cqrs)
 * [Flipped classroom](https://en.wikipedia.org/wiki/Flipped_classroom)
 * [Teaching other teachers how to teach CS better](https://cacm.acm.org/magazines/2021/5/252164-teaching-other-teachers-how-to-teach-cs-better/fulltext)
