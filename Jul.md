@@ -1,5 +1,6 @@
 worth checking:
 
+* [Lessons in learningThe Harvard Gazette ](https://news.harvard.edu/gazette/story/2019/09/study-shows-that-students-learn-more-when-taking-part-in-classrooms-that-employ-active-learning-strategies/)
 * [Peer Instruction for Computer Science](http://peerinstruction4cs.com/)
 * [Ask HN: Collection of Pitch Decks? | Hacker News](https://news.ycombinator.com/item?id=27782377)
 * [write great examples Julia Evans](https://jvns.ca/blog/2021/07/08/writing-great-examples/)
