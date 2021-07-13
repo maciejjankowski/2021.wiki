@@ -1,5 +1,6 @@
 worth checking:
 
+* [No laughing matter: How jokes in the workplace can make or break an inclusive culture](https://medium.com/psychspeak/no-laughing-matter-how-jokes-in-the-workplace-can-make-or-break-an-inclusive-culture-4e67cbc110d8)
 * [Most Employees Feel Authentic at Work, but It Can Take a While](https://hbr.org/2016/05/most-employees-feel-authentic-at-work-but-it-can-take-a-while)
 * [
       Building a psychologically safe workplace | Amy Edmondson | TEDxHGSE
