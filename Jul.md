@@ -1,5 +1,6 @@
 worth checking:
 
+* [Most Employees Feel Authentic at Work, but It Can Take a While](https://hbr.org/2016/05/most-employees-feel-authentic-at-work-but-it-can-take-a-while)
 * [
       Building a psychologically safe workplace | Amy Edmondson | TEDxHGSE
     ](https://www.youtube.com/watch?v=LhoLuui9gX8)
