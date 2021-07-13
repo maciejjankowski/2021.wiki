@@ -1,5 +1,6 @@
 worth checking:
 
+* [Spotting a cherry-picked paper](https://www.notion.so/Spotting-a-cherry-picked-paper-19a91d062ef8481b964895a7a43c8429)
 * [How to Review Code as a Junior Developer](https://medium.com/pinterest-engineering/how-to-review-code-as-a-junior-developer-10ffb7846958)
 * [Ode to a world-saving idea](https://nonzero.substack.com/p/ode-to-a-world-saving-idea-f4b)
 * [5 ways to…promote inclusion](https://uk.themindgym.com/resources/5-ways-promote-inclusion/)
