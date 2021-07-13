@@ -1,5 +1,6 @@
 worth checking:
 
+* [Software Engineer (SWE)](https://dropbox.github.io/dbx-career-framework/)
 * [Kobo Clara HD becomes an E Ink Linux tablet with the help of postmarketOS](https://liliputing.com/2021/07/kobo-clara-hd-becomes-an-e-ink-linux-tablet-with-the-help-of-postmarketos.html)
 * [Learn csharp in Y minutes](https://learnxinyminutes.com/docs/csharp/)
 * [tiny pico esp32](https://www.tinypico.com/)
