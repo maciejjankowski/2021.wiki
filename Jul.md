@@ -1,5 +1,6 @@
 worth checking:
 
+* [The 10 Must-Read Psychology Books Every Human Being Should Read](https://durmonski.com/reading-lists/must-read-psychology-books/)
 * [Dead Startup Toys](https://deadstartuptoys.com/)
 * [Why Build Toys](https://blog.aaronkharris.com/why-build-toys)
 * [Spotting a cherry-picked paper](https://www.notion.so/Spotting-a-cherry-picked-paper-19a91d062ef8481b964895a7a43c8429)
