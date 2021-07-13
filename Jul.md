@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Review Code as a Junior Developer](https://medium.com/pinterest-engineering/how-to-review-code-as-a-junior-developer-10ffb7846958)
 * [Ode to a world-saving idea](https://nonzero.substack.com/p/ode-to-a-world-saving-idea-f4b)
 * [5 ways to…promote inclusion](https://uk.themindgym.com/resources/5-ways-promote-inclusion/)
 * [No laughing matter: How jokes in the workplace can make or break an inclusive culture](https://medium.com/psychspeak/no-laughing-matter-how-jokes-in-the-workplace-can-make-or-break-an-inclusive-culture-4e67cbc110d8)
