@@ -1,5 +1,6 @@
 worth checking:
 
+* [tiny pico esp32](https://www.tinypico.com/)
 * [mapping perlin noise to angles BIT-101](https://www.bit-101.com/blog/2021/07/mapping-perlin-noise-to-angles/)
 * [The 10 Must-Read Psychology Books Every Human Being Should Read](https://durmonski.com/reading-lists/must-read-psychology-books/)
 * [Dead Startup Toys](https://deadstartuptoys.com/)
