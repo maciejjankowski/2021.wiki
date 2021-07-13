@@ -1,5 +1,6 @@
 worth checking:
 
+null
 * [The Toolbox for teams to build culture, release people's potential
 and work remotely.](https://teamtoolbox.io/en/home-page/)
 * [Color blind or color brave?](https://www.ted.com/talks/mellody_hobson_color_blind_or_color_brave?referrer=playlist-talks_to_help_you_understand_r)
