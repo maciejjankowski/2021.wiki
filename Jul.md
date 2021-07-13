@@ -1,5 +1,6 @@
 worth checking:
 
+* [Five Practices To Build Authentic Relationships At Work](https://www.forbes.com/sites/hennainam/2018/11/05/five-practices-to-build-authentic-relationships-at-work/?sh=7f9a3d74c475)
 null
 * [The Toolbox for teams to build culture, release people's potential
 and work remotely.](https://teamtoolbox.io/en/home-page/)
