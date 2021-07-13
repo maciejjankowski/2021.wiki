@@ -1,5 +1,8 @@
 worth checking:
 
+* [
+      Building a psychologically safe workplace | Amy Edmondson | TEDxHGSE
+    ](https://www.youtube.com/watch?v=LhoLuui9gX8)
 * [Five Practices To Build Authentic Relationships At Work](https://www.forbes.com/sites/hennainam/2018/11/05/five-practices-to-build-authentic-relationships-at-work/?sh=7f9a3d74c475)
 null
 * [The Toolbox for teams to build culture, release people's potential
