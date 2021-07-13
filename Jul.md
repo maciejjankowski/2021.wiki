@@ -1,5 +1,6 @@
 worth checking:
 
+* [Kobo Clara HD becomes an E Ink Linux tablet with the help of postmarketOS](https://liliputing.com/2021/07/kobo-clara-hd-becomes-an-e-ink-linux-tablet-with-the-help-of-postmarketos.html)
 * [Learn csharp in Y minutes](https://learnxinyminutes.com/docs/csharp/)
 * [tiny pico esp32](https://www.tinypico.com/)
 * [mapping perlin noise to angles BIT-101](https://www.bit-101.com/blog/2021/07/mapping-perlin-noise-to-angles/)
