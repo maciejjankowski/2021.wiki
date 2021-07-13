@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to have better political conversations](https://www.ted.com/talks/robb_willer_how_to_have_better_political_conversations)
 * [Domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design)
 * [What is the CQRS pattern?](https://docs.microsoft.com/en-us/azure/architecture/patterns/cqrs)
 * [Flipped classroom](https://en.wikipedia.org/wiki/Flipped_classroom)
