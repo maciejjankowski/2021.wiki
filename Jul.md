@@ -1,5 +1,6 @@
 worth checking:
 
+* [Geppetto is a free and open animation tool to embed WebGL animations in a website.  1.2.0](https://geppetto.js.org/)
 * [Svgbob can create a nice graphical representation of your text diagrams. 
 /
 svgbob](https://github.com/ivanceras/svgbob)
