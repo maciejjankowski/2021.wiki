@@ -1,5 +1,6 @@
 worth checking:
 
+* [Launch HN: Café (YC S21) – Find the best days to go to the office | Hacker News](https://news.ycombinator.com/item?id=27823005)
 * [E63 Lora messenger TrevorAttema
 /
 OTGMessenger](https://github.com/TrevorAttema/OTGMessenger)
