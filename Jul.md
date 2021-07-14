@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 * [Take your first steps with C#](https://docs.microsoft.com/en-us/learn/paths/csharp-first-steps/)
 * [OBS Virtualcam 2.0.5](https://obsproject.com/forum/resources/obs-virtualcam.949/) [[recording]]
 * [Geppetto is a free and open animation tool to embed WebGL animations in a website.  1.2.0](https://geppetto.js.org/)
