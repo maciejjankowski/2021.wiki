@@ -1,5 +1,6 @@
 worth checking:
 
+* [OBS Virtualcam 2.0.5](https://obsproject.com/forum/resources/obs-virtualcam.949/) [[recording]]
 * [Geppetto is a free and open animation tool to embed WebGL animations in a website.  1.2.0](https://geppetto.js.org/)
 * [Svgbob can create a nice graphical representation of your text diagrams. 
 /
