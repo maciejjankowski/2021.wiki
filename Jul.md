@@ -1,5 +1,8 @@
 worth checking:
 
+* [Svgbob can create a nice graphical representation of your text diagrams. 
+/
+svgbob](https://github.com/ivanceras/svgbob)
 * [WebAssembly from Scratch: From FizzBuzz to DooM 
 /
 wasm-fizzbuzz](https://github.com/diekmann/wasm-fizzbuzz)
