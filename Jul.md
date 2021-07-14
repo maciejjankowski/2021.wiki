@@ -1,5 +1,6 @@
 worth checking:
 
+* [HAdware hacking phones](https://hackaday.com/2018/10/18/ask-hackaday-why-arent-we-hacking-cellphones/)
 * [denysdovhan
 /
 wtfjs](https://github.com/denysdovhan/wtfjs) [[learn-to-code]]
