@@ -1,5 +1,8 @@
 worth checking:
 
+* [WebAssembly from Scratch: From FizzBuzz to DooM 
+/
+wasm-fizzbuzz](https://github.com/diekmann/wasm-fizzbuzz)
 * [The art of asking nicely](https://ai-weirdness.ghost.io/the-art-of-asking-nicely/)
 * [Face Maker AI | Massless](https://massless.io/tool/face-maker-ai/)
 * [HAdware hacking phones](https://hackaday.com/2018/10/18/ask-hackaday-why-arent-we-hacking-cellphones/)
