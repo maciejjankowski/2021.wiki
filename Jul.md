@@ -1,5 +1,8 @@
 worth checking:
 
+* [E63 Lora messenger TrevorAttema
+/
+OTGMessenger](https://github.com/TrevorAttema/OTGMessenger)
 * [83% of Developers Suffer From Burnout, Haystack Analytics Study Finds](https://www.usehaystack.io/blog/83-of-developers-suffer-from-burnout-haystack-analytics-study-finds)
 * [Building a Vision of Life Without Work](https://livingafi.com/2015/03/09/building-a-vision-of-life-without-work/)
 * [Use The 'tail' Command To Monitor Everything](https://blog.robertelder.org/intro-to-tail-command/)
