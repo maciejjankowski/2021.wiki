@@ -1,5 +1,7 @@
 worth checking:
 
+
+* [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 * [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 * [Take your first steps with C#](https://docs.microsoft.com/en-us/learn/paths/csharp-first-steps/)
 * [OBS Virtualcam 2.0.5](https://obsproject.com/forum/resources/obs-virtualcam.949/) [[recording]]
