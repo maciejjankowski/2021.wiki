@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ace your exams withthe most efficient way to study](https://zorbi.cards/)
 * [What is SQL?](https://sqlbolt.com/)[[learn-to-code]]
 
 * [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
