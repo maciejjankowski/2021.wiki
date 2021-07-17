@@ -1,5 +1,6 @@
 worth checking:
 
+* [Solar Powered Rotating Strawberry Tower](https://www.instructables.com/Solar-Powered-Rotating-Strawberry-Tower/)
 * [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)
 * [pawl/raspberry-pi-1u-server](https://github.com/pawl/raspberry-pi-1u-server)
 * [Ace your exams withthe most efficient way to study](https://zorbi.cards/)
