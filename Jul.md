@@ -1,5 +1,6 @@
 worth checking:
 
+* [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)
 * [pawl/raspberry-pi-1u-server](https://github.com/pawl/raspberry-pi-1u-server)
 * [Ace your exams withthe most efficient way to study](https://zorbi.cards/)
 * [What is SQL?](https://sqlbolt.com/)[[learn-to-code]]
