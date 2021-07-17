@@ -1,5 +1,6 @@
 worth checking:
 
+* [digital audio for microcontrollers](https://hackaday.com/2021/07/11/digital-audio-for-microcontrollers-doesnt-come-much-simpler-than-a-wart/)[[arduino]]
 * [Solar Powered Rotating Strawberry Tower](https://www.instructables.com/Solar-Powered-Rotating-Strawberry-Tower/)
 * [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)
 * [pawl/raspberry-pi-1u-server](https://github.com/pawl/raspberry-pi-1u-server)
