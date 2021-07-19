@@ -1,5 +1,8 @@
 worth checking:
 
+* [Mobile Verification Toolkit mvt-project
+/
+mvt](https://github.com/mvt-project/mvt)
 * [Spyware can make your phone your enemy. Journalism is your defence](https://www.theguardian.com/world/commentisfree/2021/jul/19/spyware-can-make-your-phone-your-enemy-journalism-is-your-defence)
 * [Huge data leak shatters the lie that the innocent need not fear surveillance](https://www.theguardian.com/news/2021/jul/18/huge-data-leak-shatters-lie-innocent-need-not-fear-surveillance)
 * [digital audio for microcontrollers](https://hackaday.com/2021/07/11/digital-audio-for-microcontrollers-doesnt-come-much-simpler-than-a-wart/)[[arduino]]
