@@ -1,5 +1,6 @@
 worth checking:
 
+* [phone surveilance ](https://twitter.com/billmarczak/status/1416801514685796352)
 * [Mobile Verification Toolkit mvt-project
 /
 mvt](https://github.com/mvt-project/mvt)
