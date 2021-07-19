@@ -1,5 +1,6 @@
 worth checking:
 
+* [Pegasus project: spyware leak suggests lawyers and activists at risk across globe](https://www.theguardian.com/news/2021/jul/19/spyware-leak-suggests-lawyers-and-activists-at-risk-across-globe)
 * [phone surveilance ](https://twitter.com/billmarczak/status/1416801514685796352)
 * [Mobile Verification Toolkit mvt-project
 /
