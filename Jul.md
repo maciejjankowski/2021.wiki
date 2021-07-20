@@ -1,5 +1,6 @@
 worth checking:
 
+* [Chapter 1: Fundamentals of Computing](https://primerlabs.io/chapters/fundamentals-of-computing/)
 * [10 Papers Every Developer Should Read](https://michaelfeathers.silvrback.com/10-papers-every-developer-should-read-at-least-twice)
 * [When Buddhism Goes Bad](https://danlawton.substack.com/p/when-buddhism-goes-bad)
 * [Scaling React Server-Side Rendering](https://arkwright.github.io/scaling-react-server-side-rendering.html)
