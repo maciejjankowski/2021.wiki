@@ -1,5 +1,6 @@
 worth checking:
 
+* [Common Weakness Enumeration](https://cwe.mitre.org/top25/archive/2020/2020_cwe_top25.html)
 * [Get presence](https://docs.microsoft.com/en-us/graph/api/presence-get?view=graph-rest-beta&tabs=http)
  [[teams presence]]
 * [Chapter 1: Fundamentals of Computing](https://primerlabs.io/chapters/fundamentals-of-computing/)
