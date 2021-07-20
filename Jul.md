@@ -1,5 +1,6 @@
 worth checking:
 
+* [Becoming a Software Developer Without a CS Degree](https://www.joshwcomeau.com/career/no-cs-degree-required/)
 * [Magic Mushroom Map](https://www.magicmushroommap.com/map)
 * [Pegasus project: spyware leak suggests lawyers and activists at risk across globe](https://www.theguardian.com/news/2021/jul/19/spyware-leak-suggests-lawyers-and-activists-at-risk-across-globe)
 * [phone surveilance ](https://twitter.com/billmarczak/status/1416801514685796352)
