@@ -1,5 +1,6 @@
 worth checking:
 
+* [10 Papers Every Developer Should Read](https://michaelfeathers.silvrback.com/10-papers-every-developer-should-read-at-least-twice)
 * [When Buddhism Goes Bad](https://danlawton.substack.com/p/when-buddhism-goes-bad)
 * [Scaling React Server-Side Rendering](https://arkwright.github.io/scaling-react-server-side-rendering.html)
 * [Finding your first remote job](https://www.joshwcomeau.com/career/remote-work-pt2/)
