@@ -1,5 +1,6 @@
 worth checking:
 
+* [Scaling React Server-Side Rendering](https://arkwright.github.io/scaling-react-server-side-rendering.html)
 * [Finding your first remote job](https://www.joshwcomeau.com/career/remote-work-pt2/)
 * [Becoming a Software Developer Without a CS Degree](https://www.joshwcomeau.com/career/no-cs-degree-required/)
 * [Magic Mushroom Map](https://www.magicmushroommap.com/map)
