@@ -1,5 +1,7 @@
 worth checking:
 
+* [Get presence](https://docs.microsoft.com/en-us/graph/api/presence-get?view=graph-rest-beta&tabs=http)
+ [[teams presence]]
 * [Chapter 1: Fundamentals of Computing](https://primerlabs.io/chapters/fundamentals-of-computing/)
 * [10 Papers Every Developer Should Read](https://michaelfeathers.silvrback.com/10-papers-every-developer-should-read-at-least-twice)
 * [When Buddhism Goes Bad](https://danlawton.substack.com/p/when-buddhism-goes-bad)
