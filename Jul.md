@@ -1,5 +1,6 @@
 worth checking:
 
+* [software engineering at google](https://abseil.io/resources/swe_at_google.2.pdf)
 * [PnP PowerShell](https://docs.microsoft.com/en-us/powershell/sharepoint/sharepoint-pnp/sharepoint-pnp-cmdlets?view=sharepoint-ps)
 * [Common Weakness Enumeration](https://cwe.mitre.org/top25/archive/2020/2020_cwe_top25.html)
 * [Get presence](https://docs.microsoft.com/en-us/graph/api/presence-get?view=graph-rest-beta&tabs=http)
