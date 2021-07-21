@@ -1,5 +1,6 @@
 worth checking:
 
+* [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
 
 * https://kylegabriel.com/projects/2020/06/automated-hydroponic-system-build.html [[hydroponics]]
 * [Low-code programming for event-driven applications Node-RED](https://nodered.org/)
