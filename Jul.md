@@ -1,5 +1,6 @@
 worth checking:
 
+* [Open Source Alternatives ❤️](https://www.btw.so/open-source-alternatives)
 * [sunflower editor](https://editor.sunflower.industries/?loadExample=basicExample)
  [[code]]
 * [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
