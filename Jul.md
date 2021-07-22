@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to gain more from your reading](https://psyche.co/guides/how-to-gain-more-from-reading-by-taking-it-all-in-more-slowly)
 * [Open Source Alternatives ❤️](https://www.btw.so/open-source-alternatives)
 * [sunflower editor](https://editor.sunflower.industries/?loadExample=basicExample)
  [[code]]
