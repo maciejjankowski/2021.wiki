@@ -1,5 +1,6 @@
 worth checking:
 
+* [Simon Willison’s Weblog](https://simonwillison.net/2021/Jul/17/standing-out/)
 * [How to gain more from your reading](https://psyche.co/guides/how-to-gain-more-from-reading-by-taking-it-all-in-more-slowly)
 * [Open Source Alternatives ❤️](https://www.btw.so/open-source-alternatives)
 * [sunflower editor](https://editor.sunflower.industries/?loadExample=basicExample)
