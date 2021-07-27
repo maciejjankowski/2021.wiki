@@ -1,5 +1,6 @@
 worth checking:
 
+* [Learn coding and data science](https://tinkerstellar.com/)
 * [3d models moving Naval Architecture](https://ciechanow.ski/naval-architecture/) [[awesome]]
 * [standing out as developer - Simon Willison’s Weblog](https://simonwillison.net/2021/Jul/17/standing-out/)
 * [How to gain more from your reading](https://psyche.co/guides/how-to-gain-more-from-reading-by-taking-it-all-in-more-slowly)
