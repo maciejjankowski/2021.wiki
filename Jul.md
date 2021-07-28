@@ -1,5 +1,6 @@
 worth checking:
 
+* [Leading Questions: Definition, Characteristics and Examples](https://www.questionpro.com/blog/leading-questions/)
 * [22 questions to ask a mentor for a great mentorship experience](https://mentorcruise.com/blog/22-questions-ask-mentor-great-mentorship-experienc/)
 * [Mentor-questions](https://blogs.anl.gov/mentoring/wp-content/uploads/sites/32/2016/04/Mentor-questions.pdf)
 * [Top interview questions for programmers](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/programming)
