@@ -1,5 +1,6 @@
 worth checking:
 
+* [getting-sweet-patron-money-on-modern](https://jeff-vogel.blogspot.com/2020/02/getting-sweet-patron-money-on-modern.html)
 * [51 best employee team building games for improving productivity at work](https://desktime.com/blog/best-employee-team-building-activities/)
 * [38 Team Building Games That You Will Actually Enjoy](https://toggl.com/track/team-building-games/)
 * [35 Best Team Building Games for the Office in 2021](https://teambuilding.com/blog/team-building-games)
