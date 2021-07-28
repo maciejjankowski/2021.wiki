@@ -1,5 +1,6 @@
 worth checking:
 
+* [Mentor-questions](https://blogs.anl.gov/mentoring/wp-content/uploads/sites/32/2016/04/Mentor-questions.pdf)
 * [Top interview questions for programmers](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/programming)
 * [Questioning Techniques](https://www.mindtools.com/pages/article/newTMC_88.htm)
 * [How to Create Good Leading Questions](https://ruletheroomtrainthetrainer.com/how-to-create-good-leading-questions/)
