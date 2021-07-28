@@ -1,5 +1,6 @@
 worth checking:
 
+* [coworking for more efficiency](https://guzey.com/co-working/)
 * [How I explain programming](https://blog.frantic.im/all/explain-programming/) [[learn-to-code]] [[learn to code]]
 * [Leading Questions: Definition, Characteristics and Examples](https://www.questionpro.com/blog/leading-questions/)
 * [22 questions to ask a mentor for a great mentorship experience](https://mentorcruise.com/blog/22-questions-ask-mentor-great-mentorship-experienc/)
