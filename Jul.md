@@ -1,6 +1,6 @@
 worth checking:
 
-* [How I explain programming](https://blog.frantic.im/all/explain-programming/) [[learn-to-code]]
+* [How I explain programming](https://blog.frantic.im/all/explain-programming/) [[learn-to-code]] [[learn to code]]
 * [Leading Questions: Definition, Characteristics and Examples](https://www.questionpro.com/blog/leading-questions/)
 * [22 questions to ask a mentor for a great mentorship experience](https://mentorcruise.com/blog/22-questions-ask-mentor-great-mentorship-experienc/)
 * [Mentor-questions](https://blogs.anl.gov/mentoring/wp-content/uploads/sites/32/2016/04/Mentor-questions.pdf)
