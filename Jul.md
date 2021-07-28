@@ -1,5 +1,6 @@
 worth checking:
 
+* [10 Fun 5-Minute Team Building Activities in 2021](https://onsite.fun/blog/5-minute-team-building-activities)
 * [5 Minute Team Building Activities](https://thesmartlad.com/5-minute-team-building-activities/)
 * [5 MINUTE DUNGEON](https://steamcommunity.com/sharedfiles/filedetails/?id=1243924721)
 * [📖 Refined Blog](https://refined.blog/)
