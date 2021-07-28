@@ -1,5 +1,6 @@
 worth checking:
 
+* [Questioning Techniques](https://www.mindtools.com/pages/article/newTMC_88.htm)
 * [How to Create Good Leading Questions](https://ruletheroomtrainthetrainer.com/how-to-create-good-leading-questions/)
 * [getting-sweet-patron-money-on-modern](https://jeff-vogel.blogspot.com/2020/02/getting-sweet-patron-money-on-modern.html)
 * [51 best employee team building games for improving productivity at work](https://desktime.com/blog/best-employee-team-building-activities/)
