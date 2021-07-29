@@ -1,5 +1,6 @@
 worth checking:
 
+* [Drum Synthesis in JavaScript](https://www.nickwritesablog.com/drum-synthesis-in-javascript/)
 * [coworking for more efficiency](https://guzey.com/co-working/)
 * [How I explain programming](https://blog.frantic.im/all/explain-programming/) [[learn-to-code]] [[learn to code]]
 * [Leading Questions: Definition, Characteristics and Examples](https://www.questionpro.com/blog/leading-questions/)
