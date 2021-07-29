@@ -1,5 +1,6 @@
 worth checking:
 
+* [LEGO logic gates and mechanical computing](https://www.randomwraith.com/logic.html)
 * [Drum Synthesis in JavaScript](https://www.nickwritesablog.com/drum-synthesis-in-javascript/)
 * [coworking for more efficiency](https://guzey.com/co-working/)
 * [How I explain programming](https://blog.frantic.im/all/explain-programming/) [[learn-to-code]] [[learn to code]]
