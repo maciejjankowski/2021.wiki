@@ -1,5 +1,8 @@
 worth checking:
 
+* [paper folding css dmotz
+/
+oriDomi](https://github.com/dmotz/oridomi)
 * [Cal Newport on an industrial revolution for office work](https://80000hours.org/podcast/episodes/cal-newport-industrial-revolution-for-office-work/)
 * [So you want to self-publish books and courses on programming](https://css-tricks.com/so-you-want-to-self-publish-books-and-courses-on-programming/) [[publishing]]
 * [P-CNC Plotter Disguised As a Quadruped Robot](https://www.instructables.com/P-CNC-Plotter-Disguised-As-a-Quadruped-Robot/)
