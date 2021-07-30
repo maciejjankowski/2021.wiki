@@ -1,5 +1,7 @@
 worth checking:
 
+* [midi biodata](https://www.tindie.com/products/manueldomke/midi-biodata-sonification-device-v21/)
+ [[midi biodata]] [[music]]
 * [ESP32 TouchDown](https://www.tindie.com/products/dustinwattsnl/esp32-touchdown/?utm_source=hackaday&utm_medium=link&utm_campaign=fromstore)
 * [Customizable keyboard](https://www.tindie.com/products/dekuNukem/duckypad-do-it-all-mechanical-macropad/?utm_source=hackaday&utm_medium=link&utm_campaign=fromstore)
 * [paper folding css dmotz
