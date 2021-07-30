@@ -1,5 +1,6 @@
 worth checking:
 
+* [So you want to self-publish books and courses on programming](https://css-tricks.com/so-you-want-to-self-publish-books-and-courses-on-programming/) [[publishing]]
 * [P-CNC Plotter Disguised As a Quadruped Robot](https://www.instructables.com/P-CNC-Plotter-Disguised-As-a-Quadruped-Robot/)
 * [6 Command Line Tools for Productive Programmers](https://earthly.dev/blog/command-line-tools/)
 * [‎Alon Amit (אלון עמית)‎'s answer to How do you find the positive integer solutions to [math]\frac{x}{y+z}+ \frac{y}{z+x}+\frac{z}{x+y} = 4?[/math] - Quora](https://www.quora.com/How-do-you-find-the-positive-integer-solutions-to-frac-x-y%2Bz-%2B-frac-y-z%2Bx-%2B-frac-z-x%2By-4/answer/Alon-Amit)
