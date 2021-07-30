@@ -1,5 +1,6 @@
 worth checking:
 
+* [Customizable keyboard](https://www.tindie.com/products/dekuNukem/duckypad-do-it-all-mechanical-macropad/?utm_source=hackaday&utm_medium=link&utm_campaign=fromstore)
 * [paper folding css dmotz
 /
 oriDomi](https://github.com/dmotz/oridomi)
