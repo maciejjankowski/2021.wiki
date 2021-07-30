@@ -1,5 +1,6 @@
 worth checking:
 
+* [Some career advice.](https://lethain.com/career-advice/)
 * [midi biodata](https://www.tindie.com/products/manueldomke/midi-biodata-sonification-device-v21/)
  [[midi biodata]] [[music]]
 * [ESP32 TouchDown](https://www.tindie.com/products/dustinwattsnl/esp32-touchdown/?utm_source=hackaday&utm_medium=link&utm_campaign=fromstore)
