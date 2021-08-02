@@ -1,5 +1,6 @@
 worth checking:
 
+* [The best free stock photos & videos shared by talented creators.](https://www.pexels.com/) [[video]]
 * [You should turn off autofill in your password manager](https://marektoth.com/blog/password-managers-autofill/) [[security]]
 
 
