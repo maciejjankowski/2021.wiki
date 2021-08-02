@@ -1,0 +1,5 @@
+worth checking:
+
+
+
+* [Growing Object-Oriented Software, Guided by Tests 1st Edition](https://www.amazon.com/gp/product/0321503627/ref=as_li_tl?ie=UTF8&tag=endoflineblog-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0321503627&linkId=ddfb1e4d66ed48d7afdb4063de0e7b32)
