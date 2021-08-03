@@ -1,5 +1,7 @@
 worth checking:
 
+* [CORS CSRF hacking](https://blog.azuki.vip/csrf/)
+[[security]]
 * [2,725,730 Video effects and stock footage](https://videohive.net/) [[video]]
 * [The internet’s source of freely-usable images.](https://unsplash.com/) [[video]]
 * [The best free stock photos & videos shared by talented creators.](https://www.pexels.com/) [[video]]
