@@ -1,5 +1,6 @@
 worth checking:
 
+
 * [CORS CSRF hacking](https://blog.azuki.vip/csrf/)
 [[security]]
 * [2,725,730 Video effects and stock footage](https://videohive.net/) [[video]]
