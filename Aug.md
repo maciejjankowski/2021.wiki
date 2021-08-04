@@ -1,5 +1,6 @@
 worth checking:
 
+* [How To Build Resilient JavaScript UIs](https://www.smashingmagazine.com/2021/08/build-resilient-javascript-ui/)
 * [keycastr
 /
 keycastr](https://github.com/keycastr/keycastr) [[video]] [[video production]]
