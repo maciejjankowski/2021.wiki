@@ -1,5 +1,6 @@
 worth checking:
 
+* [Want to be a leader? 9 tips, from a young and “unapologetically ambitious” CEO](https://ideas.ted.com/want-to-be-a-leader-someday-leadership-advice-from-vimeo-ceo-anjali-sud/)
 * [3 ways to create a work culture that brings out the best in people](https://ideas.ted.com/3-ways-to-create-work-company-culture-brings-out-best-in-people/)
 * [4 ways to make people feel valued at work, even when you’re not all together](https://ideas.ted.com/4-ways-to-make-people-feel-valued-at-work-hybrid-remote-team/)
 * [korg nts-1](https://www.korg.com/us/products/dj/nts_1/custom_effects.php)
