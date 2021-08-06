@@ -1,5 +1,6 @@
 worth checking:
 
+* [korg nts-1](https://www.korg.com/us/products/dj/nts_1/custom_effects.php)
 * [How To Build Resilient JavaScript UIs](https://www.smashingmagazine.com/2021/08/build-resilient-javascript-ui/)
 * [keycastr
 /
