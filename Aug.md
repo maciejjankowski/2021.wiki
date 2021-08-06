@@ -1,5 +1,6 @@
 worth checking:
 
+* [3 ways to create a work culture that brings out the best in people](https://ideas.ted.com/3-ways-to-create-work-company-culture-brings-out-best-in-people/)
 * [4 ways to make people feel valued at work, even when you’re not all together](https://ideas.ted.com/4-ways-to-make-people-feel-valued-at-work-hybrid-remote-team/)
 * [korg nts-1](https://www.korg.com/us/products/dj/nts_1/custom_effects.php)
 * [How To Build Resilient JavaScript UIs](https://www.smashingmagazine.com/2021/08/build-resilient-javascript-ui/)
