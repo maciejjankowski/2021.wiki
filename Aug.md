@@ -1,5 +1,6 @@
 worth checking:
 
+* [embed this into my picture EURion constellation](https://en.wikipedia.org/wiki/EURion_constellation)[[todo]]
 * [AI search Features](https://horasearch.com/)
 * [EURion constellation](https://en.wikipedia.org/wiki/EURion_constellation)
 * [The Unknown Features of Python's Operator Module](https://martinheinz.dev/blog/54)
