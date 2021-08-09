@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Unknown Features of Python's Operator Module](https://martinheinz.dev/blog/54)
 * [How I take notes in meetings](https://blog.witful.com/how-i-take-notes-in-meetings/)
 * [Want to be a leader? 9 tips, from a young and “unapologetically ambitious” CEO](https://ideas.ted.com/want-to-be-a-leader-someday-leadership-advice-from-vimeo-ceo-anjali-sud/)
 * [3 ways to create a work culture that brings out the best in people](https://ideas.ted.com/3-ways-to-create-work-company-culture-brings-out-best-in-people/)
