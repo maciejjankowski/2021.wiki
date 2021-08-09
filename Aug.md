@@ -1,5 +1,6 @@
 worth checking:
 
+* [AI search Features](https://horasearch.com/)
 * [EURion constellation](https://en.wikipedia.org/wiki/EURion_constellation)
 * [The Unknown Features of Python's Operator Module](https://martinheinz.dev/blog/54)
 * [How I take notes in meetings](https://blog.witful.com/how-i-take-notes-in-meetings/)
