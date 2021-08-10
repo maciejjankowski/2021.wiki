@@ -1,5 +1,6 @@
 worth checking:
 
+* [FIVE MINUTE COMPETITIVE EXERCISES](https://blog.trainerswarehouse.com/five-minute-competive-games)[[teambuilding]]
 * [Training Games](https://thiagi.net/archive/www/games.html)[[teambuilding]]
 * [Spela Beer Game med MA-system](https://www.masystem.se/Ma-system-consulting/Spela-Beer-Game)[[teambuilding]]
 * [The Team Building Directory](https://www.innovativeteambuilding.co.uk/free-team-building-activities/)[[teambuilding]]
