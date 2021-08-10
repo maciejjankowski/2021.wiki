@@ -1,5 +1,6 @@
 worth checking:
 
+* [Gry i symulacje stacjonarne](https://pracowniagier.com/czym-sie-zajmujemy/gry-i-symulacje/gry-stacjonarne/)[[teambuilding]]
 * [FIVE MINUTE COMPETITIVE EXERCISES](https://blog.trainerswarehouse.com/five-minute-competive-games)[[teambuilding]]
 * [Training Games](https://thiagi.net/archive/www/games.html)[[teambuilding]]
 * [Spela Beer Game med MA-system](https://www.masystem.se/Ma-system-consulting/Spela-Beer-Game)[[teambuilding]]
