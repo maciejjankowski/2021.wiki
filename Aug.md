@@ -1,5 +1,6 @@
 worth checking:
 
+
 * [10 Quick and Easy Team Building Activities [Part 1]](https://www.huddle.com/blog/team-building-activities/)[[teambuilding]]
 * [Team Building Activities for the Workplace](https://www.thebalancecareers.com/team-building-workplace-activities-1919238) [[teambuilding]]
 * [A modular embodied agent architecture and platform for building embodied agents facebookresearch
