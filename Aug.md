@@ -1,5 +1,6 @@
 worth checking:
 
+* [russian math learning](https://www.wbur.org/news/2017/04/13/russian-math-school)
 * [How to Hack APIs in 2021](https://labs.detectify.com/2021/08/10/how-to-hack-apis-in-2021/) [[hack]]
 * [Akademia Zespołu](https://mindlab.pl/akademia-zespolu)[[teambuilding]]
 * [Gry i symulacje stacjonarne](https://pracowniagier.com/czym-sie-zajmujemy/gry-i-symulacje/gry-stacjonarne/)[[teambuilding]]
