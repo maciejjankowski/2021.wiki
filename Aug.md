@@ -1,5 +1,6 @@
 worth checking:
 
+* [Team Building Activities for the Workplace](https://www.thebalancecareers.com/team-building-workplace-activities-1919238) [[teambuilding]]
 * [A modular embodied agent architecture and platform for building embodied agents facebookresearch
 /
 droidlet](https://github.com/facebookresearch/droidlet)
