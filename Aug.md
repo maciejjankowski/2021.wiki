@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Team Building Directory](https://www.innovativeteambuilding.co.uk/free-team-building-activities/)[[teambuilding]]
 * [Icebreakers, Warm-up, Review, and Motivator Activities](http://www.nwlink.com/~donclark/leader/icebreak.html)[[teambuilding]]
 
 * [10 Quick and Easy Team Building Activities [Part 1]](https://www.huddle.com/blog/team-building-activities/)[[teambuilding]]
