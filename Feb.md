@@ -79,6 +79,5 @@ worth checking:
 * [My Second Year as a Solo Developer](https://mtlynch.io/solo-developer-year-2/#pursuing-the-right-idea-means-rejecting-the-wrong-ones)
 
 * [HOW TO BE A SORT OF SUCCESSFUL SOFTWARE BLOGGER](https://decks.mtlynch.io/show-and-tell-2020-05/#/)
-worth checking:
 
 ### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]

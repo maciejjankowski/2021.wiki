@@ -16,7 +16,7 @@ worth checking:
 * [15 BEST Keyword Research Tools for SEO [2021 Reviews]](https://backlinko.com/keyword-research-tools) [[blog]]
 * [Can You Make Money Blogging? How & How Much?](https://themdpreneur.com/can-you-make-money-blogging-how-how-much/) [[blog]]
 * [Ask HN: Digital nomads, where's the best place in the world to work from? | Hacker News](https://news.ycombinator.com/item?id=27129943)
-* [Demo](https://openvisionapi.com/)
+* [Demo openvisionapi](https://openvisionapi.com/)
 * [API Blueprint. A powerful high-level API description language for web APIs.](https://apiblueprint.org/)
 * [CSV Importer For Your Web App](https://csvbox.io/)
 * [Writing a Programming Book in 2021](https://jmtirado.net/writing-a-programming-book-in-2021/)
@@ -26,7 +26,7 @@ worth checking:
 * [Kobra  visual programming for machine learning](https://kobra.dev/)
 * [feeling great in the morning](https://twitter.com/awilkinson/status/1391415088720928769)
 * [Purchase future cash flow to get wealthy…stop buying more stuff](https://themdpreneur.com/purchase-future-cash-stop-buying-more-stuff/)
-* [The Hacker Classics](https://jsomers.net/hn/)
+* [The Hacker News Classics](https://jsomers.net/hn/)
 * [GLSL & Sound](https://soundshader.github.io/hss/gallery/)
 * [Meng Qi Wingie Stereo Resonator](https://www.musicstore.com/pl_PL/PLN/Meng-Qi-Wingie-Stereo-Resonator/art-SYN0007721-000)
 * [HTML Tips](https://markodenic.com/html-tips/)
@@ -45,6 +45,5 @@ worth checking:
 * [15 Free React Templates for Your Next Project](https://dev.to/exwhyzed/15-free-reactjs-templates-for-your-next-project-313m)
 * [An Intro to Bedrock for WordPress](https://css-tricks.com/intro-bedrock-wordpress/)
 * [Internal Combustion Engine](https://ciechanow.ski/internal-combustion-engine/)
-worth checking:
 
 ### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]

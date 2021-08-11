@@ -163,6 +163,5 @@ and work remotely.](https://teamtoolbox.io/en/home-page/)
 * [olilarkin/awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp)
 * [cassiozen/useStateMachine](https://github.com/cassiozen/useStateMachine)
 * [dabeaz-course/practical-python](https://github.com/dabeaz-course/practical-python)
-worth checking:
 
 ### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
