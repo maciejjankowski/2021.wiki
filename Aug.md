@@ -1,5 +1,6 @@
 worth checking:
 
+* [Forem Is the New Community Web](https://www.forem.com/)
 * [7 interesting deprecated JavaScript features](https://dev.to/stojakovic99/7-interesting-deprecated-javascript-features-38op)
 * [russian math learning](https://www.wbur.org/news/2017/04/13/russian-math-school)
 * [How to Hack APIs in 2021](https://labs.detectify.com/2021/08/10/how-to-hack-apis-in-2021/) [[hack]]
