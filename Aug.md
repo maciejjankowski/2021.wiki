@@ -1,5 +1,6 @@
 worth checking:
 
+* [Rummy](https://en.wikipedia.org/wiki/Rummy)[[teambuilding]]
 * [Party game](https://en.wikipedia.org/wiki/Party_game)[[teambuilding]]
 * [Forem Is the New Community Web](https://www.forem.com/)
 * [7 interesting deprecated JavaScript features](https://dev.to/stojakovic99/7-interesting-deprecated-javascript-features-38op)
