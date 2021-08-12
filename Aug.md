@@ -1,5 +1,6 @@
 worth checking:
 
+* [TidalCycles](https://en.wikipedia.org/wiki/TidalCycles)
 * [DaveJarvis
 /
 kmcaster](https://github.com/DaveJarvis/kmcaster)
