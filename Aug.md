@@ -1,5 +1,6 @@
 worth checking:
 
+* [Technical phone screen superforecasters](https://blog.interviewing.io/technical-phone-screen-superforecasters/)
 * [TidalCycles](https://en.wikipedia.org/wiki/TidalCycles)
 * [DaveJarvis
 /
