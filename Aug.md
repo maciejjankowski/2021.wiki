@@ -1,5 +1,6 @@
 worth checking:
 
+* [NodeJS security cheat sheet¶](https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html)
 * [Rummy](https://en.wikipedia.org/wiki/Rummy)[[teambuilding]]
 * [Party game](https://en.wikipedia.org/wiki/Party_game)[[teambuilding]]
 * [Forem Is the New Community Web](https://www.forem.com/)
