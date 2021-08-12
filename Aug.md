@@ -6,7 +6,7 @@ worth checking:
 * [TidalCycles](https://en.wikipedia.org/wiki/TidalCycles)
 * [DaveJarvis
 /
-kmcaster](https://github.com/DaveJarvis/kmcaster)
+kmcaster](https://github.com/DaveJarvis/kmcaster) [[vlog]]
 * [Blazing fast cloud developer environments](https://github.com/features/codespaces)
 * [NodeJS security cheat sheet¶](https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html)
 * [Rummy](https://en.wikipedia.org/wiki/Rummy)[[teambuilding]]
