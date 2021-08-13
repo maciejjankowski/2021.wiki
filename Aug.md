@@ -1,5 +1,8 @@
 worth checking:
 
+* [Letscoder
+/
+PlayCover](https://github.com/Letscoder/PlayCover)
 * [ Build Native App Experiences With  No Code
              ](https://www.judo.app/)
 * [Tiny tools and the ephemeral nature of digital art…](http://www.nathalielawhead.com/candybox/tiny-tools-and-the-ephemeral-nature-of-digital-art) [[art]]
