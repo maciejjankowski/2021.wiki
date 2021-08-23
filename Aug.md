@@ -1,5 +1,6 @@
 worth checking:
 
+* [HOW TO DELIVER CONSTRUCTIVE FEEDBACK IN DIFFICULT SITUATIONS](https://productivityhub.org/2019/04/19/how-to-deliver-constructive-feedback-in-difficult-situations/) [[management]]
 * [Letscoder
 /
 PlayCover](https://github.com/Letscoder/PlayCover)
