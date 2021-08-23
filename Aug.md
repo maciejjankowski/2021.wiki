@@ -1,5 +1,8 @@
 worth checking:
 
+* [All my little guides in one place. Linux, Programming, Embedded, Electronics, Aeronautics and Guitar. joaocarvalhoopen
+/
+Guides_Linux-Programming-Electronics-Aeronautics](https://github.com/joaocarvalhoopen/Guides_Linux-Programming-Electronics-Aeronautics)
 * [WHAT’S THE BEST WAY TO LEARN ELECTRONICS?](https://hackaday.com/2017/09/14/whats-the-best-way-to-learn-electronics/)
 * [materials for self learners](https://hackaday.com/2021/08/11/materials-for-self-learners/)
 * [A DIY E-bike Conversion on the Cheap ](https://spectrum.ieee.org/a-diy-e-bike-conversion-on-the-cheap)
