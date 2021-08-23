@@ -1,5 +1,6 @@
 worth checking:
 
+* [materials for self learners](https://hackaday.com/2021/08/11/materials-for-self-learners/)
 * [A DIY E-bike Conversion on the Cheap ](https://spectrum.ieee.org/a-diy-e-bike-conversion-on-the-cheap)
 * [HOW TO DELIVER CONSTRUCTIVE FEEDBACK IN DIFFICULT SITUATIONS](https://productivityhub.org/2019/04/19/how-to-deliver-constructive-feedback-in-difficult-situations/) [[management]]
 * [Letscoder
