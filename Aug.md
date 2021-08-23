@@ -1,5 +1,6 @@
 worth checking:
 
+* [HOW TO MAKE RESIN PRINTS CRYSTAL CLEAR](https://hackaday.com/2021/08/12/how-to-make-resin-prints-crystal-clear/)
 * [All my little guides in one place. Linux, Programming, Embedded, Electronics, Aeronautics and Guitar. joaocarvalhoopen
 /
 Guides_Linux-Programming-Electronics-Aeronautics](https://github.com/joaocarvalhoopen/Guides_Linux-Programming-Electronics-Aeronautics)
