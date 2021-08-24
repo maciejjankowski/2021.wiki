@@ -1,5 +1,6 @@
 worth checking:
 
+* [Do not do in code what can be done in infrastructure](https://rogerjohansson.blog/2017/05/19/do-not-do-in-code-what-can-be-done-in-infrastructure/)
 * [caption call phone hack](https://hackaday.com/2021/08/13/doom-on-a-desk-phone-is-just-the-tip-of-the-iceburg/)
 * [HOW TO MAKE RESIN PRINTS CRYSTAL CLEAR](https://hackaday.com/2021/08/12/how-to-make-resin-prints-crystal-clear/)
 * [All my little guides in one place. Linux, Programming, Embedded, Electronics, Aeronautics and Guitar. joaocarvalhoopen
