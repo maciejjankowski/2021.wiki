@@ -1,5 +1,6 @@
 worth checking:
 
+* [Open, high-quality products for your life](https://ploopy.co/)
 * [The ultimate cloud cat feeder - overview](https://piotr.westfalewicz.com/blog/2020/04/the-ultimate-cloud-cat-feeder-overview/)
 * [Do not do in code what can be done in infrastructure](https://rogerjohansson.blog/2017/05/19/do-not-do-in-code-what-can-be-done-in-infrastructure/)
 * [caption call phone hack](https://hackaday.com/2021/08/13/doom-on-a-desk-phone-is-just-the-tip-of-the-iceburg/)
