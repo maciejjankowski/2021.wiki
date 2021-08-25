@@ -1,5 +1,6 @@
 worth checking:
 
+* [Cognitive Distortions: The Faulty Glasses We All Wear](https://www.theschoolofmomentum.com/post/cognitive-distortions)
 * [Jeff Varasano's NY Pizza Recipe](http://www.varasanos.com/pizzarecipe.htm)
 * [LIQUIDSOAP
 Audio & Video Streaming Language](https://www.liquidsoap.info/)
