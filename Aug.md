@@ -1,5 +1,6 @@
 worth checking:
 
+null
 * [my-journey-as-a-self-taught-programmer](https://blog.octachart.com/my-journey-as-a-self-taught-programmer)
 * [Cognitive Distortions: The Faulty Glasses We All Wear](https://www.theschoolofmomentum.com/post/cognitive-distortions)
 * [Jeff Varasano's NY Pizza Recipe](http://www.varasanos.com/pizzarecipe.htm)
