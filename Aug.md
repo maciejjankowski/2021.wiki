@@ -1,6 +1,8 @@
 worth checking:
 
-null
+
+
+* [Alan Kay's answer to How does one get as close as possible to mastering software engineering? - Quora](https://www.quora.com/How-does-one-get-as-close-as-possible-to-mastering-software-engineering/answer/Alan-Kay-11?share=1)
 * [my-journey-as-a-self-taught-programmer](https://blog.octachart.com/my-journey-as-a-self-taught-programmer)
 * [Cognitive Distortions: The Faulty Glasses We All Wear](https://www.theschoolofmomentum.com/post/cognitive-distortions)
 * [Jeff Varasano's NY Pizza Recipe](http://www.varasanos.com/pizzarecipe.htm)
