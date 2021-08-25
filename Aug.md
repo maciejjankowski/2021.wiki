@@ -1,5 +1,6 @@
 worth checking:
 
+* [Jeff Varasano's NY Pizza Recipe](http://www.varasanos.com/pizzarecipe.htm)
 * [LIQUIDSOAP
 Audio & Video Streaming Language](https://www.liquidsoap.info/)
 * [Open, high-quality products for your life](https://ploopy.co/)
