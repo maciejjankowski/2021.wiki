@@ -1,5 +1,6 @@
 worth checking:
 
+* [Tools for thinking](https://www.juliendesrosiers.com/2021/08/21/tools-for-thinking.php)
 * [My Rust Powered linux.conf.au e-Paper Badge](https://www.wezm.net/technical/2019/01/linux-conf-au-rust-epaper-badge/)
 
 
