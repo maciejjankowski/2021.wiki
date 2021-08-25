@@ -1,5 +1,6 @@
 worth checking:
 
+* [My Rust Powered linux.conf.au e-Paper Badge](https://www.wezm.net/technical/2019/01/linux-conf-au-rust-epaper-badge/)
 
 
 * [Alan Kay's answer to How does one get as close as possible to mastering software engineering? - Quora](https://www.quora.com/How-does-one-get-as-close-as-possible-to-mastering-software-engineering/answer/Alan-Kay-11?share=1)
