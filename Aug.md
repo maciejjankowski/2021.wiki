@@ -2,7 +2,7 @@ worth checking:
 
 * [Tools for thinking](https://www.juliendesrosiers.com/2021/08/21/tools-for-thinking.php)
 * [My Rust Powered linux.conf.au e-Paper Badge](https://www.wezm.net/technical/2019/01/linux-conf-au-rust-epaper-badge/)
-
+* [Tungsten cube](https://thume.ca/2019/03/03/my-tungsten-cube/) [[buy]]
 
 * [Alan Kay's answer to How does one get as close as possible to mastering software engineering? - Quora](https://www.quora.com/How-does-one-get-as-close-as-possible-to-mastering-software-engineering/answer/Alan-Kay-11?share=1)
 * [my-journey-as-a-self-taught-programmer](https://blog.octachart.com/my-journey-as-a-self-taught-programmer)
