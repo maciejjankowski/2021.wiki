@@ -1,5 +1,8 @@
 worth checking:
 
+* [jashandeep-sohi
+/
+webcam-filters](https://github.com/jashandeep-sohi/webcam-filters)
 * [Laugh all you like, says Oliver Burkeman, index cards are pretty cool](https://www.theguardian.com/lifeandstyle%2F2009%2Fmay%2F09%2Fhealth-and-wellbeing)
 * [Tools for thinking](https://www.juliendesrosiers.com/2021/08/21/tools-for-thinking.php)
 * [My Rust Powered linux.conf.au e-Paper Badge](https://www.wezm.net/technical/2019/01/linux-conf-au-rust-epaper-badge/)
