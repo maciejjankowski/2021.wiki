@@ -1,5 +1,6 @@
 worth checking:
 
+* [A Founder’s Exponential Toolset: Wright’s Law, Moore’s Law, & More](https://www.nfx.com/post/exponential-age/)
 * [Exciting New Ways To Be Told That Your Python Code is Bad](https://nickdrozd.github.io/2021/09/02/new-pylint-checks.html)
 * [A Gentle Introduction to Graph Neural Networks](https://distill.pub/2021/gnn-intro/)
 * [Trzeci obóz ego](https://michalguzowski.pl/3ego/)
