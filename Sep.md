@@ -1,5 +1,6 @@
 worth checking:
 
+* [A Gentle Introduction to Graph Neural Networks](https://distill.pub/2021/gnn-intro/)
 * [Trzeci obóz ego](https://michalguzowski.pl/3ego/)
 * [Orion Magazine](https://orionmagazine.org/article/what-slime-knows/)
 * [Cards in the Post](https://www.cardsinthepost.com/postcard#makepostcard)
