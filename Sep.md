@@ -1,5 +1,6 @@
 worth checking:
 
+* [E-Ink Typewriter | Hacker News](https://news.ycombinator.com/item?id=28426741)
 * [Kobo eink typewriter olup
 /
 kobowriter](https://github.com/olup/kobowriter)
