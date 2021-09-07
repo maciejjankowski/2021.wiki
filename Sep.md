@@ -1,5 +1,8 @@
 worth checking:
 
+* [mgdm
+/
+htmlq](https://github.com/mgdm/htmlq)
 * [Course: Master VSCode](https://keycombiner.com/courses/master-vscode/)
 * [E-Ink Typewriter | Hacker News](https://news.ycombinator.com/item?id=28426741)
 * [Kobo eink typewriter olup
