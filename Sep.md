@@ -1,5 +1,8 @@
 worth checking:
 
+* [iperov
+/
+DeepFaceLive](https://github.com/iperov/DeepFaceLive)
 * [PaperTerm Concept](http://www.paperterm.org/notes.html) [[buy]]
 * [jq for html mgdm
 /
