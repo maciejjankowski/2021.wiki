@@ -1,5 +1,6 @@
 worth checking:
 
+* [PaperTerm Concept](http://www.paperterm.org/notes.html) [[buy]]
 * [jq for html mgdm
 /
 htmlq](https://github.com/mgdm/htmlq) [[coding]]
