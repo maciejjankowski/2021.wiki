@@ -1,5 +1,6 @@
 worth checking:
 
+* [Archive.org Serendipity: Search and Stream Selections from the 78rpm Collection](https://www.locserendipity.com/PushPlay.html)
 * [bundle web files into a single image 
 /
 web2img](https://github.com/etherdream/web2img)
