@@ -1,5 +1,8 @@
 worth checking:
 
+* [bundle web files into a single image 
+/
+web2img](https://github.com/etherdream/web2img)
 * [chording keyboard](https://hackaday.com/2013/03/15/asetniop-chorded-typing-with-a-piano-keyboard/)
 * [iperov
 /
