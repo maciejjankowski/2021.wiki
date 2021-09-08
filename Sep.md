@@ -1,5 +1,6 @@
 worth checking:
 
+* [chording keyboard](https://hackaday.com/2013/03/15/asetniop-chorded-typing-with-a-piano-keyboard/)
 * [iperov
 /
 DeepFaceLive](https://github.com/iperov/DeepFaceLive)
