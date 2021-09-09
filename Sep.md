@@ -1,5 +1,7 @@
 worth checking:
 
+* [picoCTF](https://picoctf.org/)
+ [[hacking]]
 * [Archive.org Serendipity: Search and Stream Selections from the 78rpm Collection](https://www.locserendipity.com/PushPlay.html)
 * [bundle web files into a single image 
 /
