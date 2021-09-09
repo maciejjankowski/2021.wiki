@@ -1,5 +1,6 @@
 worth checking:
 
+* [Introduction to OWASP Top 10 2021](https://owasp.org/Top10/) [[security]]
 * [Hiring Evolved](https://gethigher.io/) [[recruiting]]
 * [Show HN: Symbolica – Try our symbolic code executor in the browser | Hacker News](https://news.ycombinator.com/item?id=28443587)
 * [Introducing Pedalboard: Spotify’s Audio Effects Library for Python](https://engineering.atspotify.com/2021/09/07/introducing-pedalboard-spotifys-audio-effects-library-for-python/) [[audio]]
