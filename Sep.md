@@ -1,5 +1,6 @@
 worth checking:
 
+* [Introducing Pedalboard: Spotify’s Audio Effects Library for Python](https://engineering.atspotify.com/2021/09/07/introducing-pedalboard-spotifys-audio-effects-library-for-python/) [[audio]]
 * [picoCTF](https://picoctf.org/)
  [[hacking]]
 * [Archive.org Serendipity: Search and Stream Selections from the 78rpm Collection](https://www.locserendipity.com/PushPlay.html)
