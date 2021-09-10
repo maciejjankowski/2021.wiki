@@ -1,5 +1,6 @@
 worth checking:
 
+* [](https://positivepsychology.com/wp-content/uploads/Your-Miracle-Worksheet.pdf)
 * [Download a Science-Based Swipe File for Impacting Lives With Positive Psychology ](https://tools.positivepsychology.com/17-exercises)
 * [What is Solution-Focused Therapy: 3 Essential Techniques](https://positivepsychology.com/solution-focused-therapy/)
 * [7 Best Solution-Focused Therapy Techniques and Worksheets (+PDF)](https://positivepsychology.com/solution-focused-therapy-techniques-worksheets/)
