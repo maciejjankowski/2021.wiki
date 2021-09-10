@@ -1,5 +1,6 @@
 worth checking:
 
+* [Transfer Files via Sound](https://www.ozzillate.com/)
 * [Introduction to OWASP Top 10 2021](https://owasp.org/Top10/) [[security]]
 * [Hiring Evolved](https://gethigher.io/) [[recruiting]]
 * [Show HN: Symbolica – Try our symbolic code executor in the browser | Hacker News](https://news.ycombinator.com/item?id=28443587)
