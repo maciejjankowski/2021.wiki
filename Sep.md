@@ -1,6 +1,12 @@
 worth checking:
 
-* [](https://positivepsychology.com/wp-content/uploads/Your-Miracle-Worksheet.pdf)
+
+* [a-solution-focused-approach-to-solving-life-problems](http://mindboosts.com/a-solution-focused-approach-to-solving-life-problems/)
+* [Problem vs. Solution Focused Thinking](http://www.planetofsuccess.com/blog/2011/problem-vs-solution-focused-thinking/)
+* [SMART-Goals-Worksheet](https://positivepsychology.com/wp-content/uploads/SMART-Goals-Worksheet.pdf)
+* [Scaling-Questions-Worksheet](https://positivepsychology.com/wp-content/uploads/Scaling-Questions-Worksheet.pdf)
+* [Exceptions-to-the-Problem-Questionnaire](https://positivepsychology.com/wp-content/uploads/Exceptions-to-the-Problem-Questionnaire.pdf)
+* [Your-Miracle-Worksheet](https://positivepsychology.com/wp-content/uploads/Your-Miracle-Worksheet.pdf)
 * [Download a Science-Based Swipe File for Impacting Lives With Positive Psychology ](https://tools.positivepsychology.com/17-exercises)
 * [What is Solution-Focused Therapy: 3 Essential Techniques](https://positivepsychology.com/solution-focused-therapy/)
 * [7 Best Solution-Focused Therapy Techniques and Worksheets (+PDF)](https://positivepsychology.com/solution-focused-therapy-techniques-worksheets/)
