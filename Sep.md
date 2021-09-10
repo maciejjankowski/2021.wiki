@@ -1,5 +1,6 @@
 worth checking:
 
+* [What is Solution-Focused Therapy: 3 Essential Techniques](https://positivepsychology.com/solution-focused-therapy/)
 * [7 Best Solution-Focused Therapy Techniques and Worksheets (+PDF)](https://positivepsychology.com/solution-focused-therapy-techniques-worksheets/)
 * [Transfer Files via Sound](https://www.ozzillate.com/)
 * [Introduction to OWASP Top 10 2021](https://owasp.org/Top10/) [[security]]
