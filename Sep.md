@@ -1,5 +1,6 @@
 worth checking:
 
+* [mits-knitted-keyboard-is-quite-a-flexible-midi-controller](https://hackaday.com/2021/06/30/mits-knitted-keyboard-is-quite-a-flexible-midi-controller/)
 * [Webassembly music synth](https://hackaday.com/2021/05/28/web-assembly-music-synthesis-and-the-beauty-of-math/#more-480172)
 * [
       Czy w wieku 30, 40 lub 50 lat można zacząć pracę w IT?
