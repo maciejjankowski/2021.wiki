@@ -1,5 +1,8 @@
 worth checking:
 
+* [
+      Czy w wieku 30, 40 lub 50 lat można zacząć pracę w IT?
+    ](https://www.youtube.com/watch?v=Bv_Yhpb-EFM)
 * [Robot Fluffbug](https://hackaday.io/project/180025-fluffbug)
 
 * [a-solution-focused-approach-to-solving-life-problems](http://mindboosts.com/a-solution-focused-approach-to-solving-life-problems/)
