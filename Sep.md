@@ -1,5 +1,6 @@
 worth checking:
 
+* [Robot Fluffbug](https://hackaday.io/project/180025-fluffbug)
 
 * [a-solution-focused-approach-to-solving-life-problems](http://mindboosts.com/a-solution-focused-approach-to-solving-life-problems/)
 * [Problem vs. Solution Focused Thinking](http://www.planetofsuccess.com/blog/2011/problem-vs-solution-focused-thinking/)
