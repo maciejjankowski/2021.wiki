@@ -1,5 +1,6 @@
 worth checking:
 
+* [Webassembly music synth](https://hackaday.com/2021/05/28/web-assembly-music-synthesis-and-the-beauty-of-math/#more-480172)
 * [
       Czy w wieku 30, 40 lub 50 lat można zacząć pracę w IT?
     ](https://www.youtube.com/watch?v=Bv_Yhpb-EFM)
