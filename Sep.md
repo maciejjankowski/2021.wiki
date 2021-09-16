@@ -1,5 +1,6 @@
 worth checking:
 
+* [Code Master™](https://www.thinkfun.com/products/code-master/) [[games]] [[coding]]
 
 
 * [CODE: ROVER CONTROL](https://leisuregames.com/products/code-rover-control?variant=29206619521103&currency=GBP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic) [[games]] [[coding]]
