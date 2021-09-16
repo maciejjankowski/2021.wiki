@@ -1,5 +1,6 @@
 worth checking:
 
+* [ROVER CONTROL](https://www.thinkfun.com/learn-coding/rover/)[[games]] [[coding]]
 * [ON THE BRINK](https://www.thinkfun.com/learn-coding/brink/) [[games]] [[coding]]
 * [Hacker - ThinkFun](https://www.thinkfun.com/learn-coding/hacker/) [[games]] [[coding]]
 * [ON THE BRINK](https://www.thinkfun.com/learn-coding/) [[games]] [[coding]]
