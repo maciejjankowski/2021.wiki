@@ -1,5 +1,6 @@
 worth checking:
 
+* [Algorithmic symphonies from one line of code -- how and why?](https://countercomplex.blogspot.com/2011/10/algorithmic-symphonies-from-one-line-of.html) [[music]]
 * [ROVER CONTROL](https://www.thinkfun.com/learn-coding/rover/)[[games]] [[coding]]
 * [ON THE BRINK](https://www.thinkfun.com/learn-coding/brink/) [[games]] [[coding]]
 * [Hacker - ThinkFun](https://www.thinkfun.com/learn-coding/hacker/) [[games]] [[coding]]
