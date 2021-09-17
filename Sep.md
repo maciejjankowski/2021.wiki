@@ -1,5 +1,6 @@
 worth checking:
 
+* [Glitch visuals from very short C programs | Flickr](https://www.flickr.com/photos/kylemcdonald/sets/72157627762378810/)
 * [Algorithmic symphonies from one line of code -- how and why?](https://countercomplex.blogspot.com/2011/10/algorithmic-symphonies-from-one-line-of.html) [[music]]
 * [ROVER CONTROL](https://www.thinkfun.com/learn-coding/rover/)[[games]] [[coding]]
 * [ON THE BRINK](https://www.thinkfun.com/learn-coding/brink/) [[games]] [[coding]]
