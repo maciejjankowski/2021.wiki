@@ -1,5 +1,6 @@
 worth checking:
 
+* [Five Minute Journal - Daily Journal Techniques and Tips](https://briansunter.com/blog/five-minute-journal/)
 * [Ask HN: Neurological Effects of Computer Programming? | Hacker News](https://news.ycombinator.com/item?id=28550319)
 * [Glitch visuals from very short C programs | Flickr](https://www.flickr.com/photos/kylemcdonald/sets/72157627762378810/)
 * [Algorithmic symphonies from one line of code -- how and why?](https://countercomplex.blogspot.com/2011/10/algorithmic-symphonies-from-one-line-of.html) [[music]]
