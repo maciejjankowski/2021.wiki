@@ -1,5 +1,6 @@
 worth checking:
 
+* [MODEP - MOD DUO Emulator for Raspberry Pi](https://blokas.io/modep/)
 * [Five Minute Journal - Daily Journal Techniques and Tips](https://briansunter.com/blog/five-minute-journal/)
 * [Ask HN: Neurological Effects of Computer Programming? | Hacker News](https://news.ycombinator.com/item?id=28550319)
 * [Glitch visuals from very short C programs | Flickr](https://www.flickr.com/photos/kylemcdonald/sets/72157627762378810/)
