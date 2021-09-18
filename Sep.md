@@ -1,5 +1,6 @@
 worth checking:
 
+* [Patchbox OS - Raspberry Pi OS for Audio Projects](https://blokas.io/patchbox-os/)
 * [MODEP - MOD DUO Emulator for Raspberry Pi](https://blokas.io/modep/)
 * [Five Minute Journal - Daily Journal Techniques and Tips](https://briansunter.com/blog/five-minute-journal/)
 * [Ask HN: Neurological Effects of Computer Programming? | Hacker News](https://news.ycombinator.com/item?id=28550319)
