@@ -1,5 +1,9 @@
 worth checking:
 
+* [GavinMendelGleason
+/
+excel_as_code
+Public](https://github.com/GavinMendelGleason/excel_as_code)
 * [writing robots](https://twitter.com/aarondfrancis/status/1438888219471491074) [[plotter]]
 * [Patchbox OS - Raspberry Pi OS for Audio Projects](https://blokas.io/patchbox-os/)
 * [MODEP - MOD DUO Emulator for Raspberry Pi](https://blokas.io/modep/)
