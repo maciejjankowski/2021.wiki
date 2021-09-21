@@ -1,5 +1,6 @@
 worth checking:
 
+* [I started SaaS companies in 2013 and 2021. Here's how things have changed](https://blog.airplane.dev/i-started-a-saas-company-in-2013-and-2021-heres-how-its-changed/)
 * [casio watch_mods N O D E](https://n-o-d-e.net/watch_mods.html)
 * [GavinMendelGleason
 /
