@@ -1,5 +1,6 @@
 worth checking:
 
+* [casio watch_mods N O D E](https://n-o-d-e.net/watch_mods.html)
 * [GavinMendelGleason
 /
 excel_as_code
