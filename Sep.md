@@ -1,9 +1,6 @@
 worth checking:
 
-* [aubio is a library to label music and sounds. aubio
-/
-aubio
-Public](https://github.com/aubio/aubio)
+* [aubio is a library to label music and sounds.](https://github.com/aubio/aubio) [[sound]] [[music]]
 * [Brag Documents](https://jvns.ca/blog/brag-documents/)
 * [AriaMinaei
 /
