@@ -1,5 +1,6 @@
 worth checking:
 
+* [Brag Documents](https://jvns.ca/blog/brag-documents/)
 * [AriaMinaei
 /
 theatre
