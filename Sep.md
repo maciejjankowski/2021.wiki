@@ -1,5 +1,6 @@
 worth checking:
 
+* [writing-shaders-with-signed-distance-functions](https://jvns.ca/blog/2020/03/15/writing-shaders-with-signed-distance-functions/)
 * [teaching-by-filling-in-knowledge-gaps Julia Evans](https://jvns.ca/blog/2021/09/20/teaching-by-filling-in-knowledge-gaps/)
 * [aubio is a library to label music and sounds.](https://github.com/aubio/aubio) [[sound]] [[music]]
 * [Brag Documents](https://jvns.ca/blog/brag-documents/)
