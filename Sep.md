@@ -1,5 +1,6 @@
 worth checking:
 
+* [programming puzzles](https://arxiv.org/abs/2106.05784)
 * [Android on Linux Like Never Before](https://waydro.id/)
 * [writing-shaders-with-signed-distance-functions](https://jvns.ca/blog/2020/03/15/writing-shaders-with-signed-distance-functions/)
 * [teaching-by-filling-in-knowledge-gaps Julia Evans](https://jvns.ca/blog/2021/09/20/teaching-by-filling-in-knowledge-gaps/)
