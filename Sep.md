@@ -1,5 +1,6 @@
 worth checking:
 
+* [Graphic methods for presenting facts](https://archive.org/details/graphicmethodsfo00brinrich/page/2/mode/2up)
 * [programming puzzles](https://arxiv.org/abs/2106.05784)
 * [Android on Linux Like Never Before](https://waydro.id/)
 * [writing-shaders-with-signed-distance-functions](https://jvns.ca/blog/2020/03/15/writing-shaders-with-signed-distance-functions/)
