@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Backfire Effect: Why Facts Don’t Always Change Minds](https://effectiviology.com/backfire-effect-facts-dont-change-minds/)
 * [How to have better political conversations](https://www.ted.com/talks/robb_willer_how_to_have_better_political_conversations#t-0)
 * [Putting a blockchain on Google Sheets nalinbhardwaj
 /
