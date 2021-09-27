@@ -1,5 +1,9 @@
 worth checking:
 
+* [Putting a blockchain on Google Sheets nalinbhardwaj
+/
+shiit-coin
+Public](https://github.com/nalinbhardwaj/shiit-coin)
 * [Shader School stackgl
 /
 shader-school
