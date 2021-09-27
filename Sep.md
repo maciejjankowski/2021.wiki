@@ -1,5 +1,9 @@
 worth checking:
 
+* [Shader School stackgl
+/
+shader-school
+Public](https://github.com/stackgl/shader-school)
 * [Template to quickstart a SAAS business 
 /
 utlimate-saas-js
