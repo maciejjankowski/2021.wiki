@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to have better political conversations](https://www.ted.com/talks/robb_willer_how_to_have_better_political_conversations#t-0)
 * [Putting a blockchain on Google Sheets nalinbhardwaj
 /
 shiit-coin
