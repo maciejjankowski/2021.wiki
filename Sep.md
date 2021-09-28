@@ -1,5 +1,6 @@
 worth checking:
 
+* [How To Write A Killer Developer Remote Job Description (+ Checklist!)](https://arc.dev/blog/remote-developer-job-description-cxe1psag4y)
 * [Want To Have Better Conversations About Racism With Your Parents? Here's How](https://www.npr.org/2020/06/09/873054935/want-to-have-better-conversations-about-racism-with-your-parents-heres-how?t=1599212893087)
 * [The Backfire Effect: Why Facts Don’t Always Change Minds](https://effectiviology.com/backfire-effect-facts-dont-change-minds/)
 * [How to have better political conversations](https://www.ted.com/talks/robb_willer_how_to_have_better_political_conversations#t-0)
