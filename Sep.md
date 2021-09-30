@@ -1,5 +1,9 @@
 worth checking:
 
+* [PlayCover is a project that allows you to sideload iOS apps on macOS (currently arm, Intel support will be tested) iVoider
+/
+PlayCover
+Public](https://github.com/iVoider/PlayCover)
 * [A drum synthesis library in JavaScript with Elementary nick-thompson
 /
 drumsynth
