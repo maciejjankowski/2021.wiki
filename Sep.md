@@ -1,5 +1,6 @@
 worth checking:
 
+* [how-to-set-an-animated-background-in-microsoft-teams-without-third-party-software](https://ryansechrest.com/2021/07/how-to-set-an-animated-background-in-microsoft-teams-without-third-party-software/)
 * [Shader School - An introduction to GLSL shaders that runs in your web browser | Hacker News](https://news.ycombinator.com/item?id=28660024)
 * [How To Write A Killer Developer Remote Job Description (+ Checklist!)](https://arc.dev/blog/remote-developer-job-description-cxe1psag4y)
 * [Want To Have Better Conversations About Racism With Your Parents? Here's How](https://www.npr.org/2020/06/09/873054935/want-to-have-better-conversations-about-racism-with-your-parents-heres-how?t=1599212893087)
