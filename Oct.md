@@ -1,5 +1,9 @@
 worth checking:
 
+* [IBM
+/
+FfDL
+Public](https://github.com/IBM/FfDL)
 * [urban-object-detection maartensukel
 /
 urban-object-detection
