@@ -1,3 +1,5 @@
+[2020](https://github.com/maciejjankowski/2020/wiki)
+
 worth checking:
 
 * [The Top 100+ Developer Tools 2020](https://stackshare.io/posts/top-developer-tools-2020)
