@@ -1,5 +1,6 @@
 worth checking:
 
+* [Real-Time Object Detection using TensorFlow](https://data-flair.training/blogs/object-detection-tensorflow/) [[AI]]
 * [Real-Time Object Detection Using TensorFlow](https://www.mygreatlearning.com/blog/object-detection-using-tensorflow/) [[AI]]
 * [Training Custom Object Detector](https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/training.html) [[AI]]
 * [How to create a TensorFlow 2 model from scratch — A “trashy” example.](https://towardsdatascience.com/creating-a-trashy-model-from-scratch-with-tensorflow-2-an-example-with-an-anomaly-detection-27f0d1d7bd00)
