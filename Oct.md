@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to create a TensorFlow 2 model from scratch — A “trashy” example.](https://towardsdatascience.com/creating-a-trashy-model-from-scratch-with-tensorflow-2-an-example-with-an-anomaly-detection-27f0d1d7bd00)
 * [IBM
 /
 FfDL
