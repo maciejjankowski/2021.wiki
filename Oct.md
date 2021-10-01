@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Train a TensorFlow 2 Object Detection Model](https://blog.roboflow.com/train-a-tensorflow2-object-detection-model/)
 * [Real-Time Object Detection using TensorFlow](https://data-flair.training/blogs/object-detection-tensorflow/) [[AI]]
 * [Real-Time Object Detection Using TensorFlow](https://www.mygreatlearning.com/blog/object-detection-using-tensorflow/) [[AI]]
 * [Training Custom Object Detector](https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/training.html) [[AI]]
