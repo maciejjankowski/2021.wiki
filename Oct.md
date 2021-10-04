@@ -1,5 +1,9 @@
 worth checking:
 
+* [A simple calendar using EPD (E-ink) as display based on STM32 microcontroller zephray
+/
+NekoCal
+Public](https://github.com/zephray/NekoCal)
 * [Neelakurinji123
 /
 kindle-weather-display
