@@ -1,5 +1,6 @@
 worth checking:
 
+* [Real-Time Communications at Scale](https://blog.cloudflare.com/announcing-our-real-time-communications-platform/)
 * [Announcing Cloudflare R2 Storage: Rapid and Reliable Object Storage, minus the egress fees](https://blog.cloudflare.com/introducing-r2-object-storage/)
 * [Cloudflare just disrupted 3 industries in 1 week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5)
 * [Inky Impression (7 colour ePaper/eInk/EPD)](https://shop.pimoroni.com/products/inky-impression) [[buy]]
