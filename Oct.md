@@ -1,5 +1,9 @@
 worth checking:
 
+* [speedyg0nz
+/
+MagInkCal
+Public](https://github.com/speedyg0nz/MagInkCal)
 * [How to Train a TensorFlow 2 Object Detection Model](https://blog.roboflow.com/train-a-tensorflow2-object-detection-model/)
 * [Real-Time Object Detection using TensorFlow](https://data-flair.training/blogs/object-detection-tensorflow/) [[AI]]
 * ! [Real-Time Object Detection Using TensorFlow](https://www.mygreatlearning.com/blog/object-detection-using-tensorflow/) [[AI]]
