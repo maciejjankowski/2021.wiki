@@ -1,5 +1,9 @@
 worth checking:
 
+* [Neelakurinji123
+/
+kindle-weather-display
+Public](https://github.com/Neelakurinji123/kindle-weather-display) [[e-ink]]
 * [PineNote](https://www.pine64.org/pinenote/) [[buy]]
 * [speedyg0nz
 /
