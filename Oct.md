@@ -1,5 +1,6 @@
 worth checking:
 
+* [PineNote](https://www.pine64.org/pinenote/) [[buy]]
 * [speedyg0nz
 /
 MagInkCal
