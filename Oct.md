@@ -1,5 +1,6 @@
 worth checking:
 
+* [Cloudflare just disrupted 3 industries in 1 week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5)
 * [Inky Impression (7 colour ePaper/eInk/EPD)](https://shop.pimoroni.com/products/inky-impression) [[buy]]
 * [Description](https://shop.m5stack.com/products/m5paper-esp32-development-kit-960x540-4-7-eink-display-235-ppi?variant=37595977908396) [[buy]]
 * [A simple calendar using EPD (E-ink) as display based on STM32 microcontroller zephray
