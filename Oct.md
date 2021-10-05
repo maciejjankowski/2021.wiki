@@ -1,5 +1,6 @@
 worth checking:
 
+* [An updated daily front page of The New York Times as artwork on your wall | Hacker News](https://news.ycombinator.com/item?id=25063726) [[e-ink]] expert
 * [Real-Time Communications at Scale](https://blog.cloudflare.com/announcing-our-real-time-communications-platform/)
 * [Announcing Cloudflare R2 Storage: Rapid and Reliable Object Storage, minus the egress fees](https://blog.cloudflare.com/introducing-r2-object-storage/)
 * [Cloudflare just disrupted 3 industries in 1 week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5)
