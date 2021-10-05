@@ -1,5 +1,6 @@
 worth checking:
 
+* [Teach Me Printed Circuit Board x](https://teachmepcb.com/)
 * [GCP as easy as ABC](https://www.rowy.io/)
 * [futurecoder](https://futurecoder.io/)
 * [An updated daily front page of The New York Times as artwork on your wall | Hacker News](https://news.ycombinator.com/item?id=25063726) [[e-ink]] expert
