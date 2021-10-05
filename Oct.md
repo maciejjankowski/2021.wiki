@@ -1,5 +1,6 @@
 worth checking:
 
+* [5 FUN ACTIVITIES THAT RELEASE DOPAMINE](https://realholisticdoc.com/5-fun-activities-that-release-dopamine/) [[dopamine]] [[wellbeing]]
 * [Teach Me Printed Circuit Board x](https://teachmepcb.com/)
 * [GCP as easy as ABC](https://www.rowy.io/)
 * [futurecoder](https://futurecoder.io/)
