@@ -1,5 +1,7 @@
 worth checking:
 
+* [Lucas F. Costa
+Human thoughts about exact sciences](https://lucasfcosta.com/2021/09/20/monte-carlo-forecasts.html)
 * [The most counterintuitive facts in all of mathematics, computer science, and physics](https://axisofordinary.substack.com/p/the-most-counterintuitive-facts-in)
 * [DietPi - features overview](https://dietpi.com/)
 * [33 Ways to Increase Dopamine to Boost Your Productivity](https://helloendless.com/10-ways-to-increase-dopamine-to-boost-your-productivity/) [[dopamine]] [[wellbeing]]
