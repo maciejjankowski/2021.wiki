@@ -1,5 +1,6 @@
 worth checking:
 
+* [DietPi - features overview](https://dietpi.com/)
 * [33 Ways to Increase Dopamine to Boost Your Productivity](https://helloendless.com/10-ways-to-increase-dopamine-to-boost-your-productivity/) [[dopamine]] [[wellbeing]]
 * [5 FUN ACTIVITIES THAT RELEASE DOPAMINE](https://realholisticdoc.com/5-fun-activities-that-release-dopamine/) [[dopamine]] [[wellbeing]]
 * [Teach Me Printed Circuit Board x](https://teachmepcb.com/)
