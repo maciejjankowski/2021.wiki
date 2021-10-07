@@ -1,5 +1,9 @@
 worth checking:
 
+* [Powerful and easy-to-use embedded GUI library with many widgets, advanced visual effects (opacity, antialiasing, animations) and low memory requirements (16K RAM, 64K Flash).
+/
+lvgl
+Public](https://github.com/lvgl/lvgl)
 * [Effective Code Browsing - Part 1](https://noahan.me/posts/effective-code-browsing-part1/)
 * [Preparedness is Power](https://techworkerhandbook.org/)
 * [Gentle Introduction to Realtime Fluid Simulation for Programmers and Technical Artists](https://shahriyarshahrabi.medium.com/gentle-introduction-to-fluid-simulation-for-programmers-and-technical-artists-7c0045c40bac)
