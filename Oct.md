@@ -1,5 +1,6 @@
 worth checking:
 
+* [Gentle Introduction to Realtime Fluid Simulation for Programmers and Technical Artists](https://shahriyarshahrabi.medium.com/gentle-introduction-to-fluid-simulation-for-programmers-and-technical-artists-7c0045c40bac)
 * [Lucas F. Costa
 Human thoughts about exact sciences](https://lucasfcosta.com/2021/09/20/monte-carlo-forecasts.html)
 * [The most counterintuitive facts in all of mathematics, computer science, and physics](https://axisofordinary.substack.com/p/the-most-counterintuitive-facts-in)
