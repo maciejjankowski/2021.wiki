@@ -1,6 +1,9 @@
 worth checking:
 
 
+
+* [An ex-FBI agent's guide to winning people over](https://memod.com/WorkingOnWellness/an-ex-fbi-agent-s-guide-to-winning-people-over-2644)
+
 * [Powerful and easy-to-use embedded GUI library with many widgets, advanced visual effects (opacity, antialiasing, animations) and low memory requirements (16K RAM, 64K Flash).
 /
 lvgl
