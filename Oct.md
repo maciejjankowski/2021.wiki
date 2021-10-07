@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Insane Innovation of TI Calculator Hobbyists](https://www.thirtythreeforty.net/posts/2021/10/ti-calculator-innovation/)
 
 
 * [An ex-FBI agent's guide to winning people over](https://memod.com/WorkingOnWellness/an-ex-fbi-agent-s-guide-to-winning-people-over-2644)
