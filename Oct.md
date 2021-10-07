@@ -1,5 +1,6 @@
 worth checking:
 
+* [Effective Code Browsing - Part 1](https://noahan.me/posts/effective-code-browsing-part1/)
 * [Preparedness is Power](https://techworkerhandbook.org/)
 * [Gentle Introduction to Realtime Fluid Simulation for Programmers and Technical Artists](https://shahriyarshahrabi.medium.com/gentle-introduction-to-fluid-simulation-for-programmers-and-technical-artists-7c0045c40bac)
 * [Lucas F. Costa
