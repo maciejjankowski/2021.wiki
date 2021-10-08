@@ -1,5 +1,6 @@
 worth checking:
 
+* [Hugo themes by star count ](https://hugoranked.com/)
 * [Ildaron
 /
 Laser_control
