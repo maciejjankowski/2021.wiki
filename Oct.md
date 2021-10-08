@@ -1,5 +1,9 @@
 worth checking:
 
+* [Ildaron
+/
+Laser_control
+Public](https://github.com/Ildaron/Laser_control) [[laser]]
 * [The Insane Innovation of TI Calculator Hobbyists](https://www.thirtythreeforty.net/posts/2021/10/ti-calculator-innovation/)
 
 
