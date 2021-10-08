@@ -1,5 +1,6 @@
 worth checking:
 
+* [We set up an offshore company in a tax haven (Classic)](https://www.npr.org/2021/10/06/1043746410/we-set-up-an-offshore-company-in-a-tax-haven-classic)
 * [Hugo themes by star count ](https://hugoranked.com/)
 * [Ildaron
 /
