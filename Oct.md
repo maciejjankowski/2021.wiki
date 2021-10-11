@@ -1,5 +1,7 @@
 worth checking:
 
+* [Lucas F. Costa
+Human thoughts about exact sciences](https://lucasfcosta.com/2021/09/30/explaining-in-writing.html)
 * [Chip Player JS](https://mmontag.github.io/chip-player-js/browse)
 * [20 Things I’ve Learned in my 20 Years as a Software Engineer](https://www.simplethread.com/20-things-ive-learned-in-my-20-years-as-a-software-engineer/)
 * [We set up an offshore company in a tax haven (Classic)](https://www.npr.org/2021/10/06/1043746410/we-set-up-an-offshore-company-in-a-tax-haven-classic)
