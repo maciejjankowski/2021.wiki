@@ -1,5 +1,9 @@
 worth checking:
 
+* [Multi-purpose tool for sound design and music production implemented in TensorFlow. maxfrenzel
+/
+SampleVAE
+Public](https://github.com/maxfrenzel/SampleVAE) [[ai]] [[music]]
 * handtracking.io [[ai]]
 * [nebulab
 /
