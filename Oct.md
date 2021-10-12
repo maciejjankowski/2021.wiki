@@ -1,5 +1,6 @@
 worth checking:
 
+* [Improvement Dialogues](https://management30.com/practice/improvement-dialogues/) [[mgmt3.0]] [[management]]
 * [Corporate Huddles](https://management30.com/practice/corporate-huddles/) [[mgmt3.0]] [[management]]
 * [Lucas F. Costa
 Human thoughts about exact sciences](https://lucasfcosta.com/2021/09/30/explaining-in-writing.html)
