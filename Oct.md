@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [work-expo/](https://management30.com/practice/work-expo/)  [[mgmt3.0]] [[management]]
+* [Yay! Questions](https://management30.com/practice/yay-questions/) [[mgmt3.0]] [[management]]
 * [Improvement Dialogues](https://management30.com/practice/improvement-dialogues/) [[mgmt3.0]] [[management]]
 * [Corporate Huddles](https://management30.com/practice/corporate-huddles/) [[mgmt3.0]] [[management]]
 * [Lucas F. Costa
