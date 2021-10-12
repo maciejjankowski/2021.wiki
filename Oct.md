@@ -1,5 +1,9 @@
 worth checking:
 
+* [Turn a Raspberry Pi into an Airplay server to enable screen mirroring on tvs, monitors and projectors. rahul-thakoor
+/
+air-pi-play
+Public](https://github.com/rahul-thakoor/air-pi-play)
 
 
 * [work-expo/](https://management30.com/practice/work-expo/)  [[mgmt3.0]] [[management]]
