@@ -1,5 +1,9 @@
 worth checking:
 
+* [nebulab
+/
+playbook
+Public](https://github.com/nebulab/playbook) [[mgmt3.0]][[management]]
 * [Turn a Raspberry Pi into an Airplay server to enable screen mirroring on tvs, monitors and projectors. rahul-thakoor
 /
 air-pi-play
