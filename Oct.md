@@ -1,5 +1,6 @@
 worth checking:
 
+* handtracking.io [[ai]]
 * [nebulab
 /
 playbook
