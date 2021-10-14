@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Any Artists on HN? | Hacker News](https://news.ycombinator.com/item?id=28846126)
 * [Multi-purpose tool for sound design and music production implemented in TensorFlow. maxfrenzel
 /
 SampleVAE
