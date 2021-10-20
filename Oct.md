@@ -1,5 +1,6 @@
 worth checking:
 
+* [cognitive warfare An Attack on Truth and Thought](https://www.innovationhub-act.org/content/cw-documents)
 * [time off - the book](https://www.amazon.com/Time-Off-Practical-Building-Finding-ebook/dp/B088ZXQTN9/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)[[read]]
 * [Ask HN: Any Artists on HN? | Hacker News](https://news.ycombinator.com/item?id=28846126)
 * [Multi-purpose tool for sound design and music production implemented in TensorFlow. maxfrenzel
