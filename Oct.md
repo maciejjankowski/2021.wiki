@@ -1,5 +1,6 @@
 worth checking:
 
+* [136 facts every web dev should know before they burn out and turn to landscape painting or nude modelling](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/)
 * [cognitive warfare An Attack on Truth and Thought](https://www.innovationhub-act.org/content/cw-documents)
 * [time off - the book](https://www.amazon.com/Time-Off-Practical-Building-Finding-ebook/dp/B088ZXQTN9/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)[[read]]
 * [Ask HN: Any Artists on HN? | Hacker News](https://news.ycombinator.com/item?id=28846126)
