@@ -1,5 +1,6 @@
 worth checking:
 
+* [11.9inch Capacitive Touch Screen LCD, 320×1480, HDMI, IPS, Toughened Glass Cover](https://www.waveshare.com/11.9inch-HDMI-LCD.htm) [[buy]]
 * [Willingness to look stupid](https://danluu.com/look-stupid/)
 * [136 facts every web dev should know before they burn out and turn to landscape painting or nude modelling](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/)
 * [cognitive warfare An Attack on Truth and Thought](https://www.innovationhub-act.org/content/cw-documents)
