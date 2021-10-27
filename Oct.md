@@ -1,5 +1,6 @@
 worth checking:
 
+* [DIY Acoustic Camera using UMA-16](https://navat.substack.com/p/diy-acoustic-camera-using-uma-16)
 * [CALCULATING CURRENT LIMITING RESISTOR VALUES FOR LED CIRCUITS](https://www.nutsvolts.com/magazine/article/calculating_current)
 * [OUR DIGITAL WORKSHOP cool tiny tools to build the web](https://postlight.com/labs)[[worth checking]]
 * [luxe engine | A lovingly crafted game engine](https://luxeengine.com/about/)
