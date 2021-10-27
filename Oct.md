@@ -1,5 +1,6 @@
 worth checking:
 
+* https://www.netsuite.com/portal/business-benchmark-brainyard/industries/articles/cfo-central/in-demand-tech-skills.shtml
 * [Intro to Cassette Recorder Operation, Maintenance, and Repair](https://www.instructables.com/Intro-to-Cassette-Recorder-Operation-Maintenance-a/)
 * [DIY Acoustic Camera using UMA-16](https://navat.substack.com/p/diy-acoustic-camera-using-uma-16)
 * [CALCULATING CURRENT LIMITING RESISTOR VALUES FOR LED CIRCUITS](https://www.nutsvolts.com/magazine/article/calculating_current)
