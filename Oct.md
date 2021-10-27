@@ -1,5 +1,6 @@
 worth checking:
 
+* [Intro to Cassette Recorder Operation, Maintenance, and Repair](https://www.instructables.com/Intro-to-Cassette-Recorder-Operation-Maintenance-a/)
 * [DIY Acoustic Camera using UMA-16](https://navat.substack.com/p/diy-acoustic-camera-using-uma-16)
 * [CALCULATING CURRENT LIMITING RESISTOR VALUES FOR LED CIRCUITS](https://www.nutsvolts.com/magazine/article/calculating_current)
 * [OUR DIGITAL WORKSHOP cool tiny tools to build the web](https://postlight.com/labs)[[worth checking]]
