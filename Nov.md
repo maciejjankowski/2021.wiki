@@ -1,5 +1,6 @@
 worth checking:
 
+* [The boring technology behind a one-person Internet company](https://www.listennotes.com/blog/the-boring-technology-behind-a-one-person-23/)
 * [get teams status from logs EBOOZ
 /
 TeamsStatus
