@@ -1,5 +1,6 @@
 worth checking:
 
+* [Excalidraw](https://excalidraw.com/) [[tools]]
 * [How to finish things](https://jasont.co/finishing-games/)
 * [Beyond Whiteboarding: Creating Expert System Architecture Diagrams](https://blog.ilograph.com/posts/beyond-whiteboarding-creating-expert-system-architecture-diagrams/)
 * [The boring technology behind a one-person Internet company](https://www.listennotes.com/blog/the-boring-technology-behind-a-one-person-23/)
