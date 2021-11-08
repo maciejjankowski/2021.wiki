@@ -1,5 +1,6 @@
 worth checking:
 
+* [10.1inch HD Capacitive Touch Screen LCD (G), 1920×1200, HDMI, IPS, Fully Laminated Screen, Supports Raspberry Pi / Jetson Nano / PC...](https://www.waveshare.com/10.1inch-HDMI-LCD-G-with-case.htm) [[buy]]
 * [11.6inch Capacitive Touch Screen LCD with Case, 1920×1080, HDMI, IPS, Fully Laminated Screen, Various Systems Support](https://www.waveshare.com/11.6inch-HDMI-LCD-H-with-case.htm) [[buy]]
 * [11.9inch Capacitive Touch Screen LCD, 320×1480, HDMI, IPS, Toughened Glass Cover](https://www.waveshare.com/11.9inch-HDMI-LCD.htm) [[buy]]
 * [10.1inch QLED Quantum Dot Display, Capacitive Touch, 1280×720, G+G Toughened Glass Panel, Various Systems Support](https://www.waveshare.com/product/10.1hp-capqled.htm) [[buy]]
