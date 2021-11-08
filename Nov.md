@@ -1,5 +1,6 @@
 worth checking:
 
+* [GPT-3 is No Longer the Only Game in Town](https://lastweekin.ai/p/gpt-3-is-no-longer-the-only-game) [[AI]]
 * [Excalidraw](https://excalidraw.com/) [[tools]]
 * [How to finish things](https://jasont.co/finishing-games/)
 * [Beyond Whiteboarding: Creating Expert System Architecture Diagrams](https://blog.ilograph.com/posts/beyond-whiteboarding-creating-expert-system-architecture-diagrams/)
