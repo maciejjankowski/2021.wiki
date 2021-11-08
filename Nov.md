@@ -1,5 +1,6 @@
 worth checking:
 
+* [10.1inch QLED Quantum Dot Display, Capacitive Touch, 1280×720, G+G Toughened Glass Panel, Various Systems Support](https://www.waveshare.com/product/10.1hp-capqled.htm) [[buy]]
 * [8.8inch IPS Side Monitor, 480×1920, HDMI, HiFi Speaker, No Touch](https://www.waveshare.com/product/8.8inch-side-monitor.htm) [[buy]]
 * [denoflare clourflare vs deno](https://denoflare.dev/)
 * [GPT-3 is No Longer the Only Game in Town](https://lastweekin.ai/p/gpt-3-is-no-longer-the-only-game) [[AI]]
