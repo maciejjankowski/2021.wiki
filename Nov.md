@@ -1,5 +1,6 @@
 worth checking:
 
+* [Course Information](https://pjreddie.com/courses/computer-vision/)
 * [iPhone Apps Can Tell Many Things About You Through the Accelerometer](https://www.mysk.blog/2021/10/24/accelerometer-ios/)
 * [10.1inch HD Capacitive Touch Screen LCD (G), 1920×1200, HDMI, IPS, Fully Laminated Screen, Supports Raspberry Pi / Jetson Nano / PC...](https://www.waveshare.com/10.1inch-HDMI-LCD-G-with-case.htm) [[buy]]
 * [11.6inch Capacitive Touch Screen LCD with Case, 1920×1080, HDMI, IPS, Fully Laminated Screen, Various Systems Support](https://www.waveshare.com/11.6inch-HDMI-LCD-H-with-case.htm) [[buy]]
