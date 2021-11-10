@@ -1,5 +1,6 @@
 worth checking:
 
+* [ PyGaze eye tracking  ](https://www.pygaze.org/)
 * [Course Information](https://pjreddie.com/courses/computer-vision/)
 * [iPhone Apps Can Tell Many Things About You Through the Accelerometer](https://www.mysk.blog/2021/10/24/accelerometer-ios/)
 * [10.1inch HD Capacitive Touch Screen LCD (G), 1920×1200, HDMI, IPS, Fully Laminated Screen, Supports Raspberry Pi / Jetson Nano / PC...](https://www.waveshare.com/10.1inch-HDMI-LCD-G-with-case.htm) [[buy]]
