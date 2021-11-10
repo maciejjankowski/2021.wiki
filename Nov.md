@@ -1,5 +1,6 @@
 worth checking:
 
+* [The spreadsheet with superpowers](https://rows.com/)
 * [DCurrent
 /
 openbor
