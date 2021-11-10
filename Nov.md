@@ -1,5 +1,6 @@
 worth checking:
 
+* [THE INVISIBLE JAVASCRIPT BACKDOOR](https://certitude.consulting/blog/en/invisible-backdoor/)
 * [The spreadsheet with superpowers](https://rows.com/)
 * [DCurrent
 /
