@@ -1,5 +1,6 @@
 worth checking:
 
+* [The AI Research Assistant](https://elicit.org/)
 * [Code Championship](https://www.codechampionship.com/)
 * [JOY.JS - make happy little programs](https://ncase.me/joy/#examples)
 * [Hintjens - The Psychopath Code](https://hintjens.gitbooks.io/psychopathcode/content/preface.html)
