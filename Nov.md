@@ -1,5 +1,6 @@
 worth checking:
 
+* [JOY.JS - make happy little programs](https://ncase.me/joy/#examples)
 * [Hintjens - The Psychopath Code](https://hintjens.gitbooks.io/psychopathcode/content/preface.html)
 * [Yann LeCun’s Deep Learning Course at CDS](https://cds.nyu.edu/deep-learning/)
 * [10.3inch E-Paper E-Ink Display, HDMI Interface, 15Hz Refresh Rate, 1872×1404](https://www.waveshare.com/10.3inch-hdmi-e-paper.htm)
