@@ -1,5 +1,6 @@
 worth checking:
 
+* [Code Championship](https://www.codechampionship.com/)
 * [JOY.JS - make happy little programs](https://ncase.me/joy/#examples)
 * [Hintjens - The Psychopath Code](https://hintjens.gitbooks.io/psychopathcode/content/preface.html)
 * [Yann LeCun’s Deep Learning Course at CDS](https://cds.nyu.edu/deep-learning/)
