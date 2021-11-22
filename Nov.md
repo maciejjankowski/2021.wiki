@@ -1,5 +1,6 @@
 worth checking:
 
+* [How I got wealthy without working too hard [Extended]](https://amaca.substack.com/p/how-i-got-wealthy-without-working)
 * [Introducing TensorFlow Graph Neural Networks — The TensorFlow Blog](https://blog.tensorflow.org/2021/11/introducing-tensorflow-gnn.html)
 * [The AI Research Assistant](https://elicit.org/)
 * [Code Championship](https://www.codechampionship.com/)
