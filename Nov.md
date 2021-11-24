@@ -1,5 +1,6 @@
 worth checking:
 
+* [How Processing And P5 Got Newbies Into Coding](https://clivethompson.medium.com/how-processing-and-p5-got-newbies-into-coding-dd3853a7adb)
 * [Noise is good](https://ekin.substack.com/p/noise)
 * [How I got wealthy without working too hard [Extended]](https://amaca.substack.com/p/how-i-got-wealthy-without-working)
 * [Introducing TensorFlow Graph Neural Networks — The TensorFlow Blog](https://blog.tensorflow.org/2021/11/introducing-tensorflow-gnn.html)
