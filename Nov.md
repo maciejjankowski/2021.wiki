@@ -1,5 +1,6 @@
 worth checking:
 
+* [FarPlay](https://farplay.io/)
 * [Jamulus](https://jamulus.io/)
 * [Updated Pi Zero Gadgets](https://www.hardill.me.uk/wordpress/2017/02/12/updated-pi-zero-gadgets/)
 * [three.js editor](https://threejs.org/editor/)
