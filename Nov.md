@@ -1,5 +1,6 @@
 worth checking:
 
+* [Jamulus](https://jamulus.io/)
 * [Updated Pi Zero Gadgets](https://www.hardill.me.uk/wordpress/2017/02/12/updated-pi-zero-gadgets/)
 * [three.js editor](https://threejs.org/editor/)
 * [How Processing And P5 Got Newbies Into Coding](https://clivethompson.medium.com/how-processing-and-p5-got-newbies-into-coding-dd3853a7adb)
