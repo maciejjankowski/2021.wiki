@@ -1,5 +1,6 @@
 worth checking:
 
+* [Websites](https://wiki.nikitavoloboev.xyz/design/design-inspiration#websites)
 * [FarPlay](https://farplay.io/)
 * [Jamulus](https://jamulus.io/)
 * [Updated Pi Zero Gadgets](https://www.hardill.me.uk/wordpress/2017/02/12/updated-pi-zero-gadgets/)
