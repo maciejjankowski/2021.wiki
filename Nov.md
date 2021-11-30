@@ -1,5 +1,6 @@
 worth checking:
 
+* [Web Streams at the Edge](https://deno.com/blog/deploy-streams)
 * [learnbyexample
 /
 py_regular_expressions
