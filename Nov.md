@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Did you find something to use your Raspberry Pi 400 for? | Hacker News](https://news.ycombinator.com/item?id=29377783)
 * [BFree: Enabling Battery-free Sensor Prototyping with Python TUDSSL
 /
 BFree
