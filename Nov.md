@@ -1,5 +1,9 @@
 worth checking:
 
+* [BFree: Enabling Battery-free Sensor Prototyping with Python TUDSSL
+/
+BFree
+Public](https://github.com/TUDSSL/BFree)
 * [free public domain audiobooks Librivox](https://librivox.org/)
 * [Web Streams at the Edge](https://deno.com/blog/deploy-streams)
 * [learnbyexample
