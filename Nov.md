@@ -1,5 +1,9 @@
 worth checking:
 
+* [learnbyexample
+/
+py_regular_expressions
+Public](https://github.com/learnbyexample/py_regular_expressions/tree/master/interactive_exercises)
 * [Websites](https://wiki.nikitavoloboev.xyz/design/design-inspiration#websites)
 * [FarPlay](https://farplay.io/)
 * [Jamulus](https://jamulus.io/)
