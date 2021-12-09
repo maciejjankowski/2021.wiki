@@ -1,5 +1,6 @@
 worth checking:
-** [Ask HN: I'm looking for a good book on the fundamentals of CS. Any suggestions? | Hacker News](https://news.ycombinator.com/item?id=29498220)
+
+* [Ask HN: I'm looking for a good book on the fundamentals of CS. Any suggestions? | Hacker News](https://news.ycombinator.com/item?id=29498220)
 * [Microstudio](https://microstudio.dev/)
  [Controlled Indoor Cultivation of Black Morel (Morchella sp.) All-year-round](https://thedanishmorelproject.com/)
 * [Take a personality test - Open Source Psychometrics Project](https://openpsychometrics.org/)
