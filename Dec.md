@@ -1,5 +1,7 @@
 worth checking:
 
+* [Customizing GPT-3
+for Your Application](https://openai.com/blog/customized-gpt3/)
 * [How to handle difficult clients](https://zimtik.com/en/posts/how-to-handle-difficult-clients)
 * [music keyboards](https://ianthehenry.com/posts/binary-instrument/) [[music]]
 * [Ask HN: I'm looking for a good book on the fundamentals of CS. Any suggestions? | Hacker News](https://news.ycombinator.com/item?id=29498220)
