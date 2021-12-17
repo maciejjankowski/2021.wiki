@@ -1,5 +1,6 @@
 worth checking:
 
+* [Bitburner](https://danielyxie.github.io/bitburner/)
 * [Ask HN: What are some high quality coding tutorial sites? | Hacker News](https://news.ycombinator.com/item?id=29563684)
 * [Customizing GPT-3
 for Your Application](https://openai.com/blog/customized-gpt3/)
