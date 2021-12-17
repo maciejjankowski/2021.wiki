@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What are some high quality coding tutorial sites? | Hacker News](https://news.ycombinator.com/item?id=29563684)
 * [Customizing GPT-3
 for Your Application](https://openai.com/blog/customized-gpt3/)
 * [How to handle difficult clients](https://zimtik.com/en/posts/how-to-handle-difficult-clients)
