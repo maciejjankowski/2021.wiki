@@ -1,5 +1,9 @@
 worth checking:
 
+* [raspberry pi midi ble Mylab6
+/
+PiBluetoothMidSetup
+Public](https://github.com/Mylab6/PiBluetoothMidSetup)
 * [Using AI to Animate Children’s Drawings](https://about.fb.com/news/2021/12/using-ai-to-animate-childrens-drawings/)
 * [Bitburner](https://danielyxie.github.io/bitburner/)
 * [Ask HN: What are some high quality coding tutorial sites? | Hacker News](https://news.ycombinator.com/item?id=29563684)
