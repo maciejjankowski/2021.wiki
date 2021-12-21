@@ -1,5 +1,6 @@
 worth checking:
 
+* [European alternatives for digital products](https://european-alternatives.eu/)
 * [raspberry pi midi ble Mylab6
 /
 PiBluetoothMidSetup
