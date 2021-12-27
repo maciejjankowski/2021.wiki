@@ -1,5 +1,6 @@
 worth checking:
 
+* [Build Python Django apps with Microsoft Graph](https://docs.microsoft.com/en-us/graph/tutorials/python)
 * [European alternatives for digital products](https://european-alternatives.eu/)
 * [raspberry pi midi ble Mylab6
 /
