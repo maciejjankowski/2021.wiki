@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Good Python projects to read for modern Python? | Hacker News](https://news.ycombinator.com/item?id=29698198)
 
 * [grid goal](https://www.gridgoal.com/)
 * [Build Python Django apps with Microsoft Graph](https://docs.microsoft.com/en-us/graph/tutorials/python)
