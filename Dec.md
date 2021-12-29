@@ -1,5 +1,6 @@
 worth checking:
 
+* [Build powerful AI models in one click](https://mlconsole.com/)
 * [Ask HN: Good Python projects to read for modern Python? | Hacker News](https://news.ycombinator.com/item?id=29698198)
 
 * [grid goal](https://www.gridgoal.com/)
