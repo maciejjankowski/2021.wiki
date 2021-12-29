@@ -1,5 +1,6 @@
 worth checking:
 
+* [Wargames learn security](https://overthewire.org/wargames/) [[security]]
 * [Making sounds using SDL and visualizing them on a simulated oscilloscope.](http://nicktasios.nl/posts/making-sounds-using-sdl-and-visualizing-them-on-a-simulated-oscilloscope.html)
 * [Ask HN: Has remote work made you move to a new location or consider it? | Hacker News](https://news.ycombinator.com/item?id=29724108)
 * [Build powerful AI models in one click](https://mlconsole.com/)
