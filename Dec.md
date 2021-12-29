@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Has remote work made you move to a new location or consider it? | Hacker News](https://news.ycombinator.com/item?id=29724108)
 * [Build powerful AI models in one click](https://mlconsole.com/)
 * [Ask HN: Good Python projects to read for modern Python? | Hacker News](https://news.ycombinator.com/item?id=29698198)
 
