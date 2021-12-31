@@ -1,5 +1,9 @@
 worth checking:
 
+* [List of startups/companies that had successful pivots fikrikarim
+/
+companies-with-successful-pivot
+Public](https://github.com/fikrikarim/companies-with-successful-pivot)
 * [My Setup for Self-Hosting Dozens of Web Applications + Services on a Single Server](https://cprimozic.net/blog/my-selfhosted-websites-architecture/)
 * [Wargames learn security](https://overthewire.org/wargames/) [[security]]
 * [Making sounds using SDL and visualizing them on a simulated oscilloscope.](http://nicktasios.nl/posts/making-sounds-using-sdl-and-visualizing-them-on-a-simulated-oscilloscope.html)
