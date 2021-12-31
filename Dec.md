@@ -1,5 +1,9 @@
 worth checking:
 
+* [A CPU implemented in an analog modular synthesizer katef
+/
+eurorack-cpu
+Public](https://github.com/katef/eurorack-cpu)
 * [electron alternative Sciter uses JavaScript from now and on](https://terrainformatica.com/2021/04/25/sciter-uses-javascript-from-now-and-on/)
 * [List of startups/companies that had successful pivots fikrikarim
 /
