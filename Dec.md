@@ -1,5 +1,6 @@
 worth checking:
 
+* [My Setup for Self-Hosting Dozens of Web Applications + Services on a Single Server](https://cprimozic.net/blog/my-selfhosted-websites-architecture/)
 * [Wargames learn security](https://overthewire.org/wargames/) [[security]]
 * [Making sounds using SDL and visualizing them on a simulated oscilloscope.](http://nicktasios.nl/posts/making-sounds-using-sdl-and-visualizing-them-on-a-simulated-oscilloscope.html)
 * [Ask HN: Has remote work made you move to a new location or consider it? | Hacker News](https://news.ycombinator.com/item?id=29724108)
