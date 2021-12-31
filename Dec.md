@@ -1,5 +1,6 @@
 worth checking:
 
+* [electron alternative Sciter uses JavaScript from now and on](https://terrainformatica.com/2021/04/25/sciter-uses-javascript-from-now-and-on/)
 * [List of startups/companies that had successful pivots fikrikarim
 /
 companies-with-successful-pivot
