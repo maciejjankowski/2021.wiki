@@ -1507,7 +1507,7 @@
 
 * **B** [Denoflare – Develop & Deploy Cloudflare Workers](https://denoflare.dev/) - Framework for building serverless functions with Deno and Cloudflare; developer tooling for edge computing.
 * **B** [Cloudflare Pages is Now Generally Available](https://blog.cloudflare.com/cloudflare-pages-ga/) - Announcement of Cloudflare Pages production release for deploying static sites and serverless functions.
-* **D** [Cloudflare Disrupted Three Industries in One Week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20251024121029/https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5)
+* **D** [Cloudflare Disrupted Three Industries in One Week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5) - (unverified - page not reachable)
 
 <a name="computer-science"></a>
 ## #computer-science  (3)
@@ -2686,7 +2686,7 @@
 <a name="business-analysis"></a>
 ## #business-analysis  (1)
 
-* **D** [Cloudflare Disrupted Three Industries in One Week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20251024121029/https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5)
+* **D** [Cloudflare Disrupted Three Industries in One Week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5) - (unverified - page not reachable)
 
 <a name="business-philosophy"></a>
 ## #business-philosophy  (1)

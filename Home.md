@@ -1,6 +1,6 @@
 # 2021
 
-693 links curated - 682 kept, 11 quarantined as [noise](Noise). 58 unreachable (45 readable via [archive](Dead-Links)).
+693 links curated - 682 kept, 11 quarantined as [noise](Noise). 57 unreachable (44 readable via [archive](Dead-Links)).
 
 ## Start here
 
