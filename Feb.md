@@ -1,83 +1,103 @@
-worth checking:
+# Feb 2021
 
-* https://chartscss.org/
-* [phone interview  super forecasters ](https://blog.interviewing.io/technical-phone-screen-superforecasters/)
-* [Double-checked locking with Django ORM](https://lukeplant.me.uk/blog/posts/double-checked-locking-with-django-orm/) [[django]] [[concurrency]]
-* [How to Manage Concurrency in Django Models](https://hakibenita.com/how-to-manage-concurrency-in-django-models) [[django]] [[concurrency]]
-* [invalid patent](https://invalidpatent.wordpress.com/2016/08/03/two-approaches-to-concurrent-write-safety-in-django/) [[django]] [[concurrency]]
-* [Create a Paid Webinar](https://help.webinarninja.com/en/articles/569756-create-a-paid-webinar) [[webinar]]
-* [Create income with paid webinars](https://www.webinargeek.com/learn/how-to-organize-paid-webinars) [[webinar]]
-* [Plany i cennik](https://clickmeeting.com/pl/pricing) [[webinar]]
-* [Why Hosting Successful Paid Webinars is a Lot Harder Than You Think](https://medium.com/@BigMarker/why-hosting-successful-paid-webinars-is-harder-than-you-think-536485cdd8e0) [[webinar]]
-* [6 Tips for Running Paid Webinars](https://livestorm.co/blog/6-tips-for-running-paid-webinars/) [[webinar]]
-* [THE ULTIMATE GUIDE TO CREATING AND RUNNING A KICK ASS WEBINAR](https://suitcaseentrepreneur.com/ultimate-guide-creating-running-kick-ass-webinar/) [[webinar]]
-* [4 Tips For Creating A Successful Paid Webinar-100k Subscribers #48](https://dottotech.com/4-key-tips-for-creating-a-successful-paid-webinar-100k-subscribers-48/) [[webinar]]
-* [How to Pick the Right Webinar Software](https://blog.bigmarker.com/the-keys-to-picking-the-right-webinar-software/) [[webinar]]
-* [building a dark theme A solo journey to 100k](https://draculatheme.com/pro/journey)
-* [Alert yourself after a long-running task in terminal petethepig/README.md Secret](https://gist.github.com/petethepig/2d29e8b7e2ebc808bfe760b632608966)
-* [A Simple Way to Reduce Cognitive Bias](https://nautil.us/blog/a-simple-way-to-reduce-cognitive-bias)
-* [Deploying Websites to AWS on Easy Mode  JakePartusch/serverlessui](https://github.com/JakePartusch/serverlessui)
-* [Common Nginx misconfigurations that leave your web server open to attack](https://blog.detectify.com/2020/11/10/common-nginx-misconfigurations/)
-* [Automation Tool toExtract Data From Any Website](https://automatio.co/)
-* [HACKADAY laser galvos asteroids ](https://hackaday.com/2017/03/08/light-replaces-electrons-for-giant-vector-graphics-asteroids-game/)
-* [Laser Projected Asteroids on the ESP32](https://hackaday.io/project/177729-laser-projected-asteroids-on-the-esp32)
-* [metahuman - human creator unreal engine](https://www.youtube.com/watch?time_continue=74&v=S3F1vZYpH8c&feature=emb_logo)
-* [Blogs » Use Vim as a Python IDE](https://spacevim.org/use-vim-as-a-python-ide/)
-* [vuepress static site generator #Getting Started](https://vuepress.vuejs.org/guide/getting-started.html#quick-start)
-* [Ray.so - Create beautiful code](https://ray.so/) [[code screenshots]]
-* [Flutter Calendar Libraries Comparison](https://medium.com/flutter-community/flutter-calendar-library-comparison-c08d5ba3cc9e) [[flutter]]
-* [Write Pythonic Code Like a Seasoned Developer](https://training.talkpython.fm/courses/details/write-pythonic-code-like-a-seasoned-developer) [[education]]
-* [free My Books java, lisp, haskell](https://markwatson.com/books/)
-* [Want to Reduce Brain Fog And Improve Clear Thinking? Give up These Things Immediately](https://thriveglobal.in/stories/want-to-reduce-brain-fog-and-improve-clear-thinking-give-up-these-things-immediately/)
-* [Tell HN: A case of negative SEO I caught on my service and how I dealt with it | Hacker News](https://news.ycombinator.com/item?id=26105890)
-* [pip cache](https://pip.pypa.io/en/stable/reference/pip_cache/) [[python]]
-* [Critical Security Flaw Found in WhatsApp Desktop Platform Allowing Cybercriminals Read From The File System Access](https://www.perimeterx.com/tech-blog/2020/whatsapp-fs-read-vuln-disclosure/)
-* [3d custom keyboard JesusFreke/lalboard](https://github.com/JesusFreke/lalboard)
-* [Do You Write Code With Your Mouse?](https://themouseless.dev/)
-* [Web Scraping 101 with Python](https://www.scrapingbee.com/blog/web-scraping-101-with-python/)
-* [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/)
-* [code combat coding game Kithgard Dungeon8/42](https://codecombat.com/play/dungeon)
-* [rot.js Homepage](http://ondras.github.io/rot.js/hp/) [[game engine]]
-* [relentlessly optimized: Mini Blog Post 22: The world is full of wasted motion](https://www.neelnanda.io/blog/mini-blog-post-22-the-8020-rule) [[read]]
-* [EmbeddedStories Platform](https://alvin5.com/) [[consulting]]
-* [Strona główna - SZKOŁA SECURITY](https://szkolasecurity.pl/)
-* [szurek](https://www.youtube.com/channel/UCP16m86ciUUlU8UZvlpw0TQ) [[security]]
-* [Darmowe szkolenia security (i nie tylko).](https://opensecurity.pl/darmowe-szkolenia-z-bezpieczenstwa/)[[security]]
-* [100 Page Python Intro](https://learnbyexample.github.io/100_page_python_intro/introduction.html)
-* [How To Create Views for Django Web Development](https://www.digitalocean.com/community/tutorials/how-to-create-views-for-django-web-development)
-* [Digitakt modified with internal battery](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600)
-* [fastapi - flask alternative for building APIs tiangolo/full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql)
-* [Presentation trickery: Online glassboard (like Lightboard) but using just free software](http://blogs.lobsterpot.com.au/2021/01/30/presentation-trickery-online-glassboard-like-lightboard-but-using-just-free-software/)
-* [Directory of Pragmatic Programmer Books on Medium](https://medium.com/pragmatic-programmers)
-* [you dont really need virtualenv Frost's Blog](https://frostming.com/2021/01-22/introducing-pdm/)
-* [DVD scanning microscope Welcome to](https://www.gaudi.ch/GaudiLabs/?page_id=652)
-* [Computer Graphics from Scratch](https://gabrielgambetta.com/computer-graphics-from-scratch/)
-* [free music AUDIAK](https://www.audiak.com/)
-* [GNSS Jamming and Spoofing, aka Galileo's Authentication Algorithm Part 3](https://berthub.eu/articles/posts/galileos-authentication-algorithm-part-3/)
-* [A tool to create slides easily for you  hiroppy/fusuma](https://github.com/hiroppy/fusuma)
-* [AIRPLAY  PI FD-/RPiPlay](https://github.com/FD-/RPiPlay) [[pi]]
-* [Collection of Human Interface and Software Design Guides  About / Blog /](http://www.geofcrowl.com/blog/articles/2020/2/17/collection-higs/)
-* [Prezentacja](https://www.facebook.com/groups/1778129425801951/user/100014945400849/)[[konkurencja]]
-* [devmentor.pl](https://www.facebook.com/devmentorpl/)[[konkurencja]]
-* [Korepetycje z programowania w JavaScript](https://devmentor.pl/js-korepetycje/) [[konkurencja]]
-* [Launch HN: Zaraz (YC W20) – Use third-party tools without slowing your website | Hacker News](https://news.ycombinator.com/item?id=26002657)
-* [Aplikacja do szybkiego wystawiania produktów na allegro](https://zleca.pl/zlecenie/aplikacja-do-szybkiego-wystawiania-produktow-na-allegro-1617209808)
-* [Wykonawca](https://zleca.pl/konto/wykonawca)
-* [The documentation system](https://documentation.divio.com/)
-* [APPLE SILICON M1AS-A-SERVICE](https://www.scaleway.com/en/hello-m1/)
-* [Design Freedom for Teams](https://penpot.app/)
-* [Kubernetes vs. Docker](https://azure.microsoft.com/en-us/topic/kubernetes-vs-docker/)
-* [Quick Start¶](https://argoproj.github.io/argo/quick-start/)
-* [Argo Workflows v3.0](https://blog.argoproj.io/argo-workflows-v3-0-4d0b69f15a6e)
-* [Software Development Outsourcing: Our Story](https://ascendixtech.com/software-development-outsourcing-our-story/)
-* [instant audio conferencing Mornin](https://mornin.fm/)
-* [7 bite-sized tips for reliable web automation and scraping selectors](https://medium.com/brick-by-brick/7-bite-sized-tips-for-reliable-web-automation-and-scraping-selectors-2612bc4de2a1)
-* [Ask HN: Is the dev community too toxic toward aspiring developers? | Hacker News](https://news.ycombinator.com/item?id=26003259)
-* [7 behaviours to avoid as asoftware architect](https://www.danielwatts.info/post/7-behaviours-to-avoid-software-architect/)
-* [The Focus to Say No](https://fs.blog/2011/09/steve-jobs-saying-no/)
-* [Designing the Ideal Bootstrapped Business – Jason Cohen, Founder, WP Engine – MicroConf 2013](https://www.youtube.com/watch?v=otbnC2zE2rw)
-* [My Second Year as a Solo Developer](https://mtlynch.io/solo-developer-year-2/#pursuing-the-right-idea-means-rejecting-the-wrong-ones)
+72 links - Work 61 · Music 1 · Fun 7 · Life 3
 
-* [HOW TO BE A SORT OF SUCCESSFUL SOFTWARE BLOGGER](https://decks.mtlynch.io/show-and-tell-2020-05/#/)
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Full-Stack FastAPI Template with React and PostgreSQL](https://github.com/tiangolo/full-stack-fastapi-postgresql) - Production-ready project template combining FastAPI backend, React frontend, PostgreSQL, Docker for rapid development.  · [#fastapi](Index-by-Tag#fastapi) [#full-stack-web](Index-by-Tag#full-stack-web)
+* **A** [Divio Documentation System](https://documentation.divio.com/) - Framework organizing software documentation into tutorials, guides, reference, and explanation for clarity.  · [#documentation](Index-by-Tag#documentation) [#knowledge-management](Index-by-Tag#knowledge-management)
+* **A** [Online Glassboard Presentation Technique](http://blogs.lobsterpot.com.au/2021/01/30/presentation-trickery-online-glassboard-like-lightboard-but-using-just-free-software/) - Guide to creating lightboard-style online presentations using free software for remote teaching.  · [#presentation](Index-by-Tag#presentation) [#teaching-tools](Index-by-Tag#teaching-tools)
+* **A** [The Focus to Say No](https://fs.blog/2011/09/steve-jobs-saying-no/) - Essay on strategic decision-making through declining good opportunities to focus on great ones.  · [#productivity](Index-by-Tag#productivity) [#decision-making](Index-by-Tag#decision-making)
+* **A** [Fusuma: Markdown to Slides](https://github.com/hiroppy/fusuma) - Tool for rapidly creating presentations from Markdown with minimal friction and clean output.  · [#presentation](Index-by-Tag#presentation) [#markdown](Index-by-Tag#markdown)
+* **A** [Designing the Ideal Bootstrapped Business (Jason Cohen, WP Engine)](https://www.youtube.com/watch?v=otbnC2zE2rw) - MicroConf 2013 talk from WP Engine founder on building sustainable independent businesses.  · [#business-strategy](Index-by-Tag#business-strategy) [#bootstrapping](Index-by-Tag#bootstrapping)
+* **A** [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/) - Comprehensive authoritative guide to socket programming, network protocols, and systems  · [#networking](Index-by-Tag#networking) [#systems-programming](Index-by-Tag#systems-programming) · [M](For-Maciek)
+* **A** [Dracula Pro: Our Journey to $439,930.77](https://draculatheme.com/pro/journey) - Solo developer indie business case study growing dark theme to eight thousand sales  · [#indie-hacking](Index-by-Tag#indie-hacking) [#business-model](Index-by-Tag#business-model)
+* **B** [Zaraz (YC W20): Third-Party Tools Without Performance Cost](https://news.ycombinator.com/item?id=26002657) - YC-backed tool enabling safe loading of third-party services and scripts without degrading website performance.  · [#web-performance](Index-by-Tag#web-performance) [#third-party-tools](Index-by-Tag#third-party-tools)
+* **B** [Computer Graphics from Scratch](https://gabrielgambetta.com/computer-graphics-from-scratch/) - Comprehensive guide building graphics rendering algorithms and 3D concepts from mathematical first principles.  · [#graphics-programming](Index-by-Tag#graphics-programming) [#algorithms](Index-by-Tag#algorithms) · [M](For-Maciek)
+* **B** [The 80/20 Rule: World Full of Wasted Motion](https://www.neelnanda.io/blog/mini-blog-post-22-the-8020-rule) - Explores inefficiency patterns and identifies high-leverage actions for maximizing output with minimal effort.  · [#productivity](Index-by-Tag#productivity) [#optimization](Index-by-Tag#optimization)
+* **B** [CodeCombat: Learn to Code by Playing a Game](https://codecombat.com/play/dungeon) - Interactive programming game teaching Python, JavaScript, HTML through puzzle-solving and game creation.  · [#coding-education](Index-by-Tag#coding-education) [#game-based-learning](Index-by-Tag#game-based-learning)
+* **B** [Collection of Human Interface and Software Design Guides](http://www.geofcrowl.com/blog/articles/2020/2/17/collection-higs/) - Curated reference collection of official UI guidelines from Apple, Microsoft, and other major platforms.  · [#ui-design](Index-by-Tag#ui-design) [#design-systems](Index-by-Tag#design-systems)
+* **B** [Kubernetes vs. Docker: Understanding the Difference](https://azure.microsoft.com/en-us/topic/kubernetes-vs-docker/) - Azure guide comparing Docker container technology with Kubernetes orchestration and when to use each.  · [#devops](Index-by-Tag#devops) [#containerization](Index-by-Tag#containerization)
+* **B** [Software Development Outsourcing: Country Comparison](https://ascendixtech.com/software-development-outsourcing-our-story/) - Case study comparing outsourcing experiences across China, India, Mexico, Argentina, Ukraine, Poland.  · [#outsourcing](Index-by-Tag#outsourcing) [#business-strategy](Index-by-Tag#business-strategy)
+* **B** [Introducing PDM: Modern Python Dependency Manager](https://frostming.com/2021/01-22/introducing-pdm/) - Blog post introducing PDM as lightweight alternative to virtualenv for Python project management.  · [#python-tools](Index-by-Tag#python-tools) [#dependency-management](Index-by-Tag#dependency-management)
+* **B** [Penpot: Open-Source Collaborative Design Platform](https://penpot.app/) - Web-based design tool for UI/UX work with open-source foundation and team collaboration features.  · [#design-tool](Index-by-Tag#design-tool) [#ui-design](Index-by-Tag#ui-design)
+* **B** [My Second Year as a Solo Developer: Rejecting Wrong Ideas](https://mtlynch.io/solo-developer-year-2/#pursuing-the-right-idea-means-rejecting-the-wrong-ones) - Personal essay on focus and decision-making for independent software developers about saying no.  · [#indie-dev](Index-by-Tag#indie-dev) [#business-strategy](Index-by-Tag#business-strategy)
+* **B** [GNSS Jamming and Spoofing: Galileo Authentication](https://berthub.eu/articles/posts/galileos-authentication-algorithm-part-3/) - Technical analysis of GPS vulnerabilities and Galileo's OSNMA authentication protocol defenses.  · [#security](Index-by-Tag#security) [#cryptography](Index-by-Tag#cryptography)
+* **B** [How to Be a Sort of Successful Software Blogger](https://decks.mtlynch.io/show-and-tell-2020-05/#/) - Presentation on growing technical audience and impact through blogging and professional review.  · [#blogging](Index-by-Tag#blogging) [#technical-writing](Index-by-Tag#technical-writing)
+* **B** [7 Behaviours to Avoid as a Software Architect](https://www.danielwatts.info/post/7-behaviours-to-avoid-software-architect/) - Analysis of anti-patterns and problematic leadership behaviors in software architecture roles.  · [#architecture](Index-by-Tag#architecture) [#leadership](Index-by-Tag#leadership)
+* **B** [Alert Yourself After Long-Running Terminal Tasks](https://gist.github.com/petethepig/2d29e8b7e2ebc808bfe760b632608966) - Terminal script technique to receive system notifications when long-running commands complete  · [#shell-scripting](Index-by-Tag#shell-scripting) [#productivity](Index-by-Tag#productivity) · [M](For-Maciek)
+* **B** [Charts.css: CSS Data Visualization Framework](https://chartscss.org/) - CSS-only framework for creating data visualizations and charts without JavaScript dependency.  · [#data-visualization](Index-by-Tag#data-visualization) [#css](Index-by-Tag#css)
+* **B** [How To Create Views for Django Web Development](https://www.digitalocean.com/community/tutorials/how-to-create-views-for-django-web-development) - DigitalOcean tutorial on building Django views to handle requests and generate web responses.  · [#django](Index-by-Tag#django) [#web-dev](Index-by-Tag#web-dev)
+* **B** [100 Page Python Intro](https://learnbyexample.github.io/100_page_python_intro/introduction.html) - Concise Python tutorial covering fundamentals and core concepts in approximately 100 pages.  · [#python](Index-by-Tag#python) [#coding-education](Index-by-Tag#coding-education)
+* **B** [7 Tips for Reliable Web Automation and Scraping](https://medium.com/brick-by-brick/7-bite-sized-tips-for-reliable-web-automation-and-scraping-selectors-2612bc4de2a1) - Practical guide to writing robust CSS selectors and strategies for reliable web automation.  · [#automation](Index-by-Tag#automation) [#web-scraping](Index-by-Tag#web-scraping)
+* **B** [Argo Workflows v3.0 Release](https://blog.argoproj.io/argo-workflows-v3-0-4d0b69f15a6e) - Announcement of major release for Argo Workflows Kubernetes workflow orchestration engine.  · [#ci-cd](Index-by-Tag#ci-cd) [#kubernetes](Index-by-Tag#kubernetes)
+* **B** [The Pragmatic Programmers on Medium](https://medium.com/pragmatic-programmers) - Medium publication sharing practical programming advice and professional development tips.  · [#programming-advice](Index-by-Tag#programming-advice) [#professional-development](Index-by-Tag#professional-development)
+* **B** [OpenSecurity.pl: Free Security Training & Certifications](https://opensecurity.pl/darmowe-szkolenia-z-bezpieczenstwa/) - Polish site offering free courses for CEH, CISSP, Security+, CCNA, MSP exam preparation.  · [#security-training](Index-by-Tag#security-training) [#certifications](Index-by-Tag#certifications)
+* **B** [Python Web Scraping Tutorial 2026: Examples and Best Practices](https://www.scrapingbee.com/blog/web-scraping-101-with-python/) - Step-by-step web scraping tutorial covering BeautifulSoup, Playwright, Scrapy, Selenium  · [#web-scraping](Index-by-Tag#web-scraping) [#python](Index-by-Tag#python)
+* **B** [Common Nginx Misconfigurations That Leave Web Servers Open to Attack](https://blog.detectify.com/2020/11/10/common-nginx-misconfigurations/) - Security audit guide identifying common Nginx configuration mistakes exposing servers  · [#security](Index-by-Tag#security) [#nginx](Index-by-Tag#nginx)
+* **B** [Double-Checked Locking with Django ORM](https://lukeplant.me.uk/blog/posts/double-checked-locking-with-django-orm/) - Implementation pattern for double-checked locking concurrent access in Django models  · [#django](Index-by-Tag#django) [#concurrency](Index-by-Tag#concurrency)
+* **B** [How to Manage Concurrency in Django Models](https://hakibenita.com/how-to-manage-concurrency-in-django-models) - Two practical approaches for managing concurrent database write operations in Django  · [#django](Index-by-Tag#django) [#concurrency](Index-by-Tag#concurrency)
+* **B** [Automatio AI: One Agent for Any Automation](https://automatio.co/) - AI-powered automation platform extracting web data, generating media, and workflows  · [#ai-agents](Index-by-Tag#ai-agents) [#automation](Index-by-Tag#automation)
+* **B** [Do You Write Code With Your Mouse?](https://themouseless.dev/) - Book teaching keyboard-centric coding workflows and building mouseless environments  · [#productivity](Index-by-Tag#productivity) [#dev-tools](Index-by-Tag#dev-tools) · [M](For-Maciek)
+* **B** [Ray.so - Create Beautiful Code Images](https://ray.so/) - Online tool transforming code snippets into beautiful shareable screenshot images  · [#code-tools](Index-by-Tag#code-tools) [#productivity](Index-by-Tag#productivity)
+* **B** [pip Cache Documentation](https://pip.pypa.io/en/stable/reference/pip_cache/) - Official documentation on pip package manager caching behavior and configuration  · [#python](Index-by-Tag#python) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [Two Approaches to Concurrent-Write Safety in Django](https://invalidpatent.wordpress.com/2016/08/03/two-approaches-to-concurrent-write-safety-in-django/) - Patterns and techniques for safely handling concurrent writes to Django database  · [#django](Index-by-Tag#django) [#concurrency](Index-by-Tag#concurrency)
+* **B** [Write Pythonic Code Like a Seasoned Developer](https://training.talkpython.fm/courses/details/write-pythonic-code-like-a-seasoned-developer) - Online course teaching fifty plus Pythonic code patterns and best practices  · [#python](Index-by-Tag#python) [#learning](Index-by-Tag#learning)
+* **B** [VuePress Getting Started Guide](https://vuepress.vuejs.org/guide/getting-started.html#quick-start) - Getting started guide for VuePress v2, Vue-powered static site generator  · [#static-site-generator](Index-by-Tag#static-site-generator) [#vue](Index-by-Tag#vue)
+* **B** [ServerlessUI: AWS Deployment CLI for Serverless Apps](https://github.com/JakePartusch/serverlessui) - CLI tool for deploying serverless apps to AWS with custom domains  · [#devops](Index-by-Tag#devops) [#serverless](Index-by-Tag#serverless)
+* **C** [Szkoła Security: Pentester vs Security Analyst Paths](https://szkolasecurity.pl/) - Polish security training offering practical workshops to explore penetesting versus security analyst careers.  · [#security-training](Index-by-Tag#security-training) [#career-development](Index-by-Tag#career-development)
+* **C** [Ask HN: Is Dev Community Too Toxic Toward Aspiring Developers?](https://news.ycombinator.com/item?id=26003259) - Hacker News discussion on inclusivity, gatekeeping, and culture issues in software development community.  · [#community](Index-by-Tag#community) [#professional-development](Index-by-Tag#professional-development)
+* **C** [devmentor.pl: JavaScript and React Tutoring](https://www.facebook.com/devmentorpl/) - Polish tutoring service offering individualized courses in JavaScript and React front-end development.  · [#coding-education](Index-by-Tag#coding-education) [#javascript](Index-by-Tag#javascript)
+* **C** [Scaleway Apple Silicon M1 Cloud Mac Service](https://www.scaleway.com/en/hello-m1/) - Cloud-hosted Apple silicon Mac mini for remote iOS and macOS app development and testing.  · [#cloud-hosting](Index-by-Tag#cloud-hosting) [#macos](Index-by-Tag#macos)
+* **C** [The Ultimate Guide to Creating and Running a Kick-Ass Webinar](https://suitcaseentrepreneur.com/ultimate-guide-creating-running-kick-ass-webinar/) - Comprehensive end-to-end guide to planning, running, and successfully monetizing webinars  · [#webinars](Index-by-Tag#webinars) [#business-model](Index-by-Tag#business-model)
+* **C** [Copo: Create Social Apps for Communities](https://alvin5.com/) - Platform for building branded social networks and community applications without coding.  · [#community-platform](Index-by-Tag#community-platform) [#social](Index-by-Tag#social)
+* **C** [JavaScript Korepetycje (Private Tutoring)](https://devmentor.pl/js-korepetycje/) - Polish private tutoring service for JavaScript learners seeking one-on-one instruction.  · [#coding-education](Index-by-Tag#coding-education) [#javascript](Index-by-Tag#javascript)
+* **C** [Mornin: Anonymous Audio Conferencing](https://mornin.fm/) - Simple anonymous audio conferencing service for quick calls without login requirements.  · [#communication](Index-by-Tag#communication) [#audio](Index-by-Tag#audio)
+* **C** [Flutter Calendar Libraries Comparison](https://medium.com/flutter-community/flutter-calendar-library-comparison-c08d5ba3cc9e) - Detailed feature comparison and performance benchmark of Flutter calendar options  · [#flutter](Index-by-Tag#flutter) [#mobile-dev](Index-by-Tag#mobile-dev)
+* **C** [6 Tips for Running Paid Webinars That Convert](https://livestorm.co/blog/6-tips-for-running-paid-webinars/) - Practical tactics for optimizing conversion rates and profitability of webinars  · [#webinars](Index-by-Tag#webinars) [#conversion](Index-by-Tag#conversion)
+* **C** [Why Maintenance Was Stopped for SpaceVim](https://spacevim.org/use-vim-as-a-python-ide/) - Post-mortem explaining why SpaceVim project stopped with plugin recommendations  · [#vim](Index-by-Tag#vim) [#dev-tools](Index-by-Tag#dev-tools) · [M](For-Maciek)
+* **C** [A Case of Negative SEO I Caught and How I Dealt With It](https://news.ycombinator.com/item?id=26105890) - Hacker News discussion of detecting and defending against negative SEO tactics  · [#seo](Index-by-Tag#seo) [#security](Index-by-Tag#security)
+* **C** [Why Hosting Successful Paid Webinars Is Harder Than You Think](https://medium.com/@BigMarker/why-hosting-successful-paid-webinars-is-harder-than-you-think-536485cdd8e0) - Analysis of challenges and barriers to profitably hosting and running webinars  · [#webinars](Index-by-Tag#webinars) [#business-model](Index-by-Tag#business-model)
+* **C** [ClickMeeting Pricing Plans](https://clickmeeting.com/pl/pricing) - Webinar platform pricing plans adjusted for various audience sizes and needs  · [#webinars](Index-by-Tag#webinars) [#saas-tools](Index-by-Tag#saas-tools)
+* **C** [Create Income With Paid Webinars](https://www.webinargeek.com/learn/how-to-organize-paid-webinars) - Guide to setting up paid webinar events and earning income from expertise  · [#webinars](Index-by-Tag#webinars) [#business-model](Index-by-Tag#business-model)
+* **C** [Launch a Successful Paid Webinar: 4 Key Tips](https://dottotech.com/4-key-tips-for-creating-a-successful-paid-webinar-100k-subscribers-48/) - Case study and tactics from 100k+ subscriber channel on paid webinar ROI  · [#webinars](Index-by-Tag#webinars) [#case-study](Index-by-Tag#case-study)
+* **D** [Argo Workflows Quick Start](https://argoproj.github.io/argo/quick-start/) - (unverified - page not reachable)  · [#ci-cd](Index-by-Tag#ci-cd) [#kubernetes](Index-by-Tag#kubernetes) · [archived](https://web.archive.org/web/20210125005044/https://argoproj.github.io/argo/quick-start/)
+* **D** [Create a Paid Webinar](https://help.webinarninja.com/en/articles/569756-create-a-paid-webinar) - (unverified - page not reachable)  · [#webinars](Index-by-Tag#webinars) [#paid-content](Index-by-Tag#paid-content) · [archived](https://web.archive.org/web/20231207011629/https://help.webinarninja.com/en/articles/569756-create-a-paid-webinar)
+* **D** [Free Books by Mark Watson](https://markwatson.com/books/) - (unverified - page not reachable)  · [#programming-books](Index-by-Tag#programming-books) [#learning-resources](Index-by-Tag#learning-resources) · [archived](https://web.archive.org/web/20220817062739/https://markwatson.com/books/)
+* **D** [How to Pick the Right Webinar Software](https://blog.bigmarker.com/the-keys-to-picking-the-right-webinar-software/) - (unverified - page not reachable)  · [#webinars](Index-by-Tag#webinars) [#saas-tools](Index-by-Tag#saas-tools)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **D** [AUDIAK](https://www.audiak.com/) - (unverified - page not reachable)  · [#music-app](Index-by-Tag#music-app) · [M](For-Maciek) · `dead`
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Laser-Projected Asteroids Game on ESP32](https://hackaday.io/project/177729-laser-projected-asteroids-on-the-esp32) - Custom Asteroids game running on ESP32 with laser galvo display and controls  · [#laser-galvos](Index-by-Tag#laser-galvos) [#esp32](Index-by-Tag#esp32) · [M](For-Maciek)
+* **B** [rot.js: Roguelike Toolkit for JavaScript](http://ondras.github.io/rot.js/hp/) - JavaScript library for building roguelike games with procedural generation, pathfinding, and dungeon mechanics.  · [#game-dev](Index-by-Tag#game-dev) [#javascript-lib](Index-by-Tag#javascript-lib) · [M](For-Maciek)
+* **B** [DVD Laser Scanner Microscope](https://www.gaudi.ch/GaudiLabs/?page_id=652) - DIY laser scanning microscope built from repurposed DVD components for high-magnification sample examination.  · [#hardware-hacking](Index-by-Tag#hardware-hacking) [#diy-electronics](Index-by-Tag#diy-electronics) · [M](For-Maciek)
+* **B** [RPiPlay: Open-Source AirPlay Server for Raspberry Pi](https://github.com/FD-/RPiPlay) - AirPlay mirroring server enabling iOS device streaming and screen sharing to Raspberry Pi.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#networking](Index-by-Tag#networking) · [M](For-Maciek)
+* **B** [LaLBoard: 3D-Printed DataHand-Inspired Keyboard](https://github.com/JesusFreke/lalboard) - DIY ergonomic keyboard inspired by DataHand with 3D-printed housing and firmware  · [#keyboards](Index-by-Tag#keyboards) [#3d-printing](Index-by-Tag#3d-printing) · [M](For-Maciek)
+* **B** [Light Replaces Electrons: Giant Vector-Graphics Asteroids Using Lasers](https://hackaday.com/2017/03/08/light-replaces-electrons-for-giant-vector-graphics-asteroids-game/) - Classic arcade game Asteroids recreated using laser galvanometers for display  · [#laser-galvos](Index-by-Tag#laser-galvos) [#retro-gaming](Index-by-Tag#retro-gaming) · [M](For-Maciek)
+* **D** [MetaHuman - Unreal Engine Human Creator](https://www.youtube.com/watch?time_continue=74&v=S3F1vZYpH8c&feature=emb_logo) - (unverified - page not reachable)  · [#3d-graphics](Index-by-Tag#3d-graphics) [#game-engines](Index-by-Tag#game-engines) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **C** [Reduce Brain Fog and Improve Clear Thinking](https://thriveglobal.in/stories/want-to-reduce-brain-fog-and-improve-clear-thinking-give-up-these-things-immediately/) - Lifestyle changes and cognitive strategies for eliminating mental fog and focus  · [#health](Index-by-Tag#health) [#productivity](Index-by-Tag#productivity)
+* **C** [Critical Security Flaw in WhatsApp Desktop: File System Vulnerability](https://www.perimeterx.com/tech-blog/2020/whatsapp-fs-read-vuln-disclosure/) - Security disclosure of critical file system access vulnerability in WhatsApp  · [#security](Index-by-Tag#security) [#disclosure](Index-by-Tag#disclosure)
+* **D** [A Simple Way to Reduce Cognitive Bias](https://nautil.us/blog/a-simple-way-to-reduce-cognitive-bias) - (unverified - page not reachable)  · [#cognitive-bias](Index-by-Tag#cognitive-bias) [#psychology](Index-by-Tag#psychology) · [archived](https://web.archive.org/web/20220120071037/https://nautil.us/blog/a-simple-way-to-reduce-cognitive-bias)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2021**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

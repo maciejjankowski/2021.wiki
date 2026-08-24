@@ -1,118 +1,104 @@
-worth checking:
+# Sep 2021
 
-* [PlayCover is a project that allows you to sideload iOS apps on macOS (currently arm, Intel support will be tested) iVoider
-/
-PlayCover
-Public](https://github.com/iVoider/PlayCover)
-* [A drum synthesis library in JavaScript with Elementary nick-thompson
-/
-drumsynth
-Public](https://github.com/nick-thompson/drumsynth)
-* [how-to-set-an-animated-background-in-microsoft-teams-without-third-party-software](https://ryansechrest.com/2021/07/how-to-set-an-animated-background-in-microsoft-teams-without-third-party-software/)
-* [Shader School - An introduction to GLSL shaders that runs in your web browser | Hacker News](https://news.ycombinator.com/item?id=28660024)
-* [How To Write A Killer Developer Remote Job Description (+ Checklist!)](https://arc.dev/blog/remote-developer-job-description-cxe1psag4y)
-* [Want To Have Better Conversations About Racism With Your Parents? Here's How](https://www.npr.org/2020/06/09/873054935/want-to-have-better-conversations-about-racism-with-your-parents-heres-how?t=1599212893087)
-* [The Backfire Effect: Why Facts Don’t Always Change Minds](https://effectiviology.com/backfire-effect-facts-dont-change-minds/)
-* [How to have better political conversations](https://www.ted.com/talks/robb_willer_how_to_have_better_political_conversations#t-0)
-* [Putting a blockchain on Google Sheets nalinbhardwaj
-/
-shiit-coin
-Public](https://github.com/nalinbhardwaj/shiit-coin)
-* [Shader School stackgl
-/
-shader-school
-Public](https://github.com/stackgl/shader-school)
-* [Template to quickstart a SAAS business 
-/
-utlimate-saas-js
-Public](https://github.com/gmpetrov/utlimate-saas-js)
-* [Spook.js](https://www.spookjs.com/)
-* [Graphic methods for presenting facts](https://archive.org/details/graphicmethodsfo00brinrich/page/2/mode/2up)
-* [programming puzzles](https://arxiv.org/abs/2106.05784)
-* [Android on Linux Like Never Before](https://waydro.id/)
-* [writing-shaders-with-signed-distance-functions](https://jvns.ca/blog/2020/03/15/writing-shaders-with-signed-distance-functions/)
-* [teaching-by-filling-in-knowledge-gaps Julia Evans](https://jvns.ca/blog/2021/09/20/teaching-by-filling-in-knowledge-gaps/)
-* [aubio is a library to label music and sounds.](https://github.com/aubio/aubio) [[sound]] [[music]]
-* [Brag Documents](https://jvns.ca/blog/brag-documents/)
-* [AriaMinaei
-/
-theatre
-Public](https://github.com/AriaMinaei/theatre)
-* [DEEPEN FRIENDSHIPS THROUGH AUTHENTIC SHARING. ](https://www.hmsklt.app/)
-* [I started SaaS companies in 2013 and 2021. Here's how things have changed](https://blog.airplane.dev/i-started-a-saas-company-in-2013-and-2021-heres-how-its-changed/)
-* [casio watch_mods N O D E](https://n-o-d-e.net/watch_mods.html)
-* [GavinMendelGleason
-/
-excel_as_code
-Public](https://github.com/GavinMendelGleason/excel_as_code)
-* [writing robots](https://twitter.com/aarondfrancis/status/1438888219471491074) [[plotter]]
-* [Patchbox OS - Raspberry Pi OS for Audio Projects](https://blokas.io/patchbox-os/)
-* [MODEP - MOD DUO Emulator for Raspberry Pi](https://blokas.io/modep/)
-* [Five Minute Journal - Daily Journal Techniques and Tips](https://briansunter.com/blog/five-minute-journal/)
-* [Ask HN: Neurological Effects of Computer Programming? | Hacker News](https://news.ycombinator.com/item?id=28550319)
-* [Glitch visuals from very short C programs | Flickr](https://www.flickr.com/photos/kylemcdonald/sets/72157627762378810/)
-* [Algorithmic symphonies from one line of code -- how and why?](https://countercomplex.blogspot.com/2011/10/algorithmic-symphonies-from-one-line-of.html) [[music]]
-* [ROVER CONTROL](https://www.thinkfun.com/learn-coding/rover/)[[games]] [[coding]]
-* [ON THE BRINK](https://www.thinkfun.com/learn-coding/brink/) [[games]] [[coding]]
-* [Hacker - ThinkFun](https://www.thinkfun.com/learn-coding/hacker/) [[games]] [[coding]]
-* [ON THE BRINK](https://www.thinkfun.com/learn-coding/) [[games]] [[coding]]
-* [Code Master™](https://www.thinkfun.com/products/code-master/) [[games]] [[coding]]
+73 links - Work 25 · Music 10 · Fun 24 · Life 14
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Graphic Methods for Presenting Facts](https://archive.org/details/graphicmethodsfo00brinrich/page/2/mode/2up) - Seminal 1914 treatise on graphic representation methods for presenting factual information.  · [#data-viz](Index-by-Tag#data-viz) [#design](Index-by-Tag#design) [#history](Index-by-Tag#history)
+* **A** [Teaching by Filling in Knowledge Gaps](https://jvns.ca/blog/2021/09/20/teaching-by-filling-in-knowledge-gaps/) - Julia Evans' framework for effective teaching through identifying and filling learner gaps.  · [#teaching](Index-by-Tag#teaching) [#learning](Index-by-Tag#learning) [#pedagogy](Index-by-Tag#pedagogy)
+* **A** [OWASP Top 10: 2021/2025](https://owasp.org/Top10/) - Essential security framework listing top ten web application vulnerabilities and risks.  · [#security](Index-by-Tag#security) [#owasp](Index-by-Tag#owasp) [#web-security](Index-by-Tag#web-security)
+* **B** [Trzeci Obóz Ego: CEO-Refleksje](https://michalguzowski.pl/3ego/) - Polish essay presenting third perspective on ego beyond binary good/bad from entrepreneur view.  · [#business-philosophy](Index-by-Tag#business-philosophy) [#polish](Index-by-Tag#polish) [#entrepreneurship](Index-by-Tag#entrepreneurship)
+* **B** [A Gentle Introduction to Graph Neural Networks](https://distill.pub/2021/gnn-intro/) - Educational article explaining graph neural networks, architectures, and learning algorithms.  · [#ai](Index-by-Tag#ai) [#machine-learning](Index-by-Tag#machine-learning) [#neural-networks](Index-by-Tag#neural-networks)
+* **B** [A Founder's Exponential Toolset: Wright's Law & Moore's Law](https://www.nfx.com/post/exponential-age/) - Framework for understanding exponential scaling through multiple growth laws for founders.  · [#business-strategy](Index-by-Tag#business-strategy) [#growth](Index-by-Tag#growth) [#entrepreneurship](Index-by-Tag#entrepreneurship)
+* **B** [Master VSCode: Complete Course](https://keycombiner.com/courses/master-vscode/) - Comprehensive course teaching advanced VSCode editor features and productivity workflows.  · [#vscode](Index-by-Tag#vscode) [#education](Index-by-Tag#education) [#developer-tools](Index-by-Tag#developer-tools)
+* **B** [How To Write A Killer Developer Remote Job Description](https://arc.dev/blog/remote-developer-job-description-cxe1psag4y) - Template and checklist for writing effective remote software developer job descriptions.  · [#hiring](Index-by-Tag#hiring) [#remote-work](Index-by-Tag#remote-work) [#recruiting](Index-by-Tag#recruiting)
+* **B** [picoCTF / CyLab Security Academy](https://picoctf.org/) - CMU's free cybersecurity learning platform with CTF challenges and foundational content.  · [#security](Index-by-Tag#security) [#ctf](Index-by-Tag#ctf) [#education](Index-by-Tag#education) [#learning](Index-by-Tag#learning)
+* **B** [Ask HN: Best React Learning Resource for Backend Developers](https://news.ycombinator.com/item?id=28389125) - Hacker News discussion on recommended resources for backend engineers learning React.  · [#react](Index-by-Tag#react) [#learning](Index-by-Tag#learning) [#frontend-dev](Index-by-Tag#frontend-dev)
+* **B** [DeepFaceLive: Real-time Face Swap for Streaming](https://github.com/iperov/DeepFaceLive) - Real-time facial replacement tool for video calls and streaming using deep learning.  · [#ai](Index-by-Tag#ai) [#video](Index-by-Tag#video) [#deepfake](Index-by-Tag#deepfake) [#streaming](Index-by-Tag#streaming)
+* **B** [htmlq: jq for HTML](https://github.com/mgdm/htmlq) - Command-line tool for querying HTML documents using jq-like syntax for extraction.  · [#developer-tools](Index-by-Tag#developer-tools) [#cli](Index-by-Tag#cli) [#parsing](Index-by-Tag#parsing)
+* **B** [Excel as Code](https://github.com/GavinMendelGleason/excel_as_code) - In-depth exploration of Excel as a programming language and computation platform.  · [#excel](Index-by-Tag#excel) [#programming](Index-by-Tag#programming) [#spreadsheets](Index-by-Tag#spreadsheets)
+* **B** [web2img: Bundle Web Files into Single Image](https://github.com/etherdream/web2img) - Tool to package entire web applications and dependencies into single-file images.  · [#developer-tools](Index-by-Tag#developer-tools) [#bundling](Index-by-Tag#bundling) [#github](Index-by-Tag#github)
+* **B** [Ultimate SaaS Template](https://github.com/gmpetrov/utlimate-saas-js) - Typescript SaaS boilerplate for rapid startup development and business launch.  · [#saas](Index-by-Tag#saas) [#template](Index-by-Tag#template) [#starter](Index-by-Tag#starter)
+* **C** [Ask HN: Neurological Effects of Programming](https://news.ycombinator.com/item?id=28550319) - Discussion on cognitive and neurological impacts of long-term computer programming work.  · [#cognitive-science](Index-by-Tag#cognitive-science) [#psychology](Index-by-Tag#psychology) [#programming](Index-by-Tag#programming)
+* **C** [Higher: Modern ATS and Hiring Platform](https://gethigher.io/) - Lightweight applicant tracking system for hiring that emphasizes efficiency and values.  · [#hiring](Index-by-Tag#hiring) [#ats](Index-by-Tag#ats) [#hr](Index-by-Tag#hr)
+* **C** [Exciting New Ways to Be Told Your Python Code is Bad](https://nickdrozd.github.io/2021/09/02/new-pylint-checks.html) - Overview of new Pylint checks for identifying code quality issues in Python codebases.  · [#python](Index-by-Tag#python) [#linting](Index-by-Tag#linting) [#code-quality](Index-by-Tag#code-quality)
+* **C** [Spook.js - Chrome Side-Channel Attack](https://www.spookjs.com/) - Technical analysis of transient execution side-channel attack targeting Google Chrome.  · [#security](Index-by-Tag#security) [#browser](Index-by-Tag#browser) [#speculative-execution](Index-by-Tag#speculative-execution)
+* **C** [Programming Puzzles - Program Synthesis Dataset](https://arxiv.org/abs/2106.05784) - ArXiv research dataset P3 for evaluating program synthesis models with challenges.  · [#program-synthesis](Index-by-Tag#program-synthesis) [#ai](Index-by-Tag#ai) [#research](Index-by-Tag#research)
+* **C** [Show HN: Symbolica – Symbolic Code Executor](https://news.ycombinator.com/item?id=28443587) - Browser-based symbolic code executor running programs through symbolic analysis.  · [#developer-tools](Index-by-Tag#developer-tools) [#programming](Index-by-Tag#programming) [#browser-tools](Index-by-Tag#browser-tools)
+* **C** [Czy można zacząć pracę w IT po 30, 40 lub 50 lat?](https://www.youtube.com/watch?v=Bv_Yhpb-EFM) - Polish video about career transitions to information technology at mid-life.  · [#career](Index-by-Tag#career) [#polish](Index-by-Tag#polish) [#age-transition](Index-by-Tag#age-transition) [#it](Index-by-Tag#it)
+* **C** [Animated Background in Microsoft Teams](https://ryansechrest.com/2021/07/how-to-set-an-animated-background-in-microsoft-teams-without-third-party-software/) - Guide to adding animated backgrounds to Teams calls without external tools.  · [#microsoft-teams](Index-by-Tag#microsoft-teams) [#tips](Index-by-Tag#tips)
+* **D** [I Started SaaS Companies in 2013 and 2021](https://blog.airplane.dev/i-started-a-saas-company-in-2013-and-2021-heres-how-its-changed/) - (unverified - page not reachable)  · [#saas](Index-by-Tag#saas) [#business](Index-by-Tag#business)
+* **D** [Ozzillate: Transfer Files via Sound](https://www.ozzillate.com/) - (unverified - page not reachable)  · [#networking](Index-by-Tag#networking) [#audio](Index-by-Tag#audio) [#file-transfer](Index-by-Tag#file-transfer)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [MODEP: Virtual Pedalboard for Raspberry Pi](https://blokas.io/modep/) - Audio plugin pedalboard for Raspberry Pi supporting hundreds of LV2 plugins for synthesis and effects.  · [#audio-dsp](Index-by-Tag#audio-dsp) [#synth](Index-by-Tag#synth) [#raspberry-pi](Index-by-Tag#raspberry-pi) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **A** [Bespoke Synth: Modular Software Synthesizer](https://www.bespokesynth.com/) - Modular synthesizer software with interconnectable modules for custom sound design.  · [#synth](Index-by-Tag#synth) [#modular](Index-by-Tag#modular) [#daw](Index-by-Tag#daw) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+* **A** [Pedalboard: Spotify's Audio Effects Library for Python](https://engineering.atspotify.com/2021/09/07/introducing-pedalboard-spotifys-audio-effects-library-for-python/) - Python library for building and applying audio effects, open-source from Spotify.  · [#audio-dsp](Index-by-Tag#audio-dsp) [#python](Index-by-Tag#python) [#audio-effects](Index-by-Tag#audio-effects) · [M](For-Maciek)
+* **B** [Web Assembly Music Synthesis and Math](https://hackaday.com/2021/05/28/web-assembly-music-synthesis-and-the-beauty-of-math/#more-480172) - Exploration of music synthesis in WebAssembly with mathematical foundations and examples.  · [#wasm](Index-by-Tag#wasm) [#synth](Index-by-Tag#synth) [#audio-dsp](Index-by-Tag#audio-dsp) [#web-audio](Index-by-Tag#web-audio) · [M](For-Maciek)
+* **B** [MIT's Knitted Keyboard: Flexible MIDI Controller](https://hackaday.com/2021/06/30/mits-knitted-keyboard-is-quite-a-flexible-midi-controller/) - Novel textile-based MIDI controller using knitted keyboard fabric for music expression.  · [#midi](Index-by-Tag#midi) [#hardware](Index-by-Tag#hardware) [#music-tech](Index-by-Tag#music-tech) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [drumsynth - Drum Synthesis in JavaScript](https://github.com/nick-thompson/drumsynth) - Open-source JavaScript library for drum synthesis using Elementary audio framework.  · [#synthesis](Index-by-Tag#synthesis) [#drum-synthesis](Index-by-Tag#drum-synthesis) [#javascript](Index-by-Tag#javascript) [#audio](Index-by-Tag#audio) · [M](For-Maciek)
+* **B** [ASETNIOP: Chorded Typing on Piano Keyboard](https://hackaday.com/2013/03/15/asetniop-chorded-typing-with-a-piano-keyboard/) - Novel input method using piano keyboard for text input through chord combinations.  · [#keyboard](Index-by-Tag#keyboard) [#input-device](Index-by-Tag#input-device) [#music-hardware](Index-by-Tag#music-hardware) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [Aubio - Audio and Music Analysis Library](https://github.com/aubio/aubio) - Aubio library for music audio feature extraction, onset detection, and analysis.  · [#audio-analysis](Index-by-Tag#audio-analysis) [#music](Index-by-Tag#music) [#dsp](Index-by-Tag#dsp) [#library](Index-by-Tag#library) · [M](For-Maciek)
+* **B** [Algorithmic Symphonies from One Line of Code](https://countercomplex.blogspot.com/2011/10/algorithmic-symphonies-from-one-line-of.html) - Methods and examples for generating complex audio from tiny code snippets.  · [#generative-music](Index-by-Tag#generative-music) [#algorithm](Index-by-Tag#algorithm) [#audio-dsp](Index-by-Tag#audio-dsp) · [M](For-Maciek)
+* **D** [Archive.org Serendipity: 78rpm Collection](https://www.locserendipity.com/PushPlay.html) - (unverified - page not reachable)  · [#music](Index-by-Tag#music) [#archive](Index-by-Tag#archive) [#history](Index-by-Tag#history) · [M](For-Maciek) · `dead`
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Getting Started with Shaders: Signed Distance Functions](https://jvns.ca/blog/2020/03/15/writing-shaders-with-signed-distance-functions/) - Complete introduction to signed distance functions for graphics and shader programming.  · [#glsl](Index-by-Tag#glsl) [#shader](Index-by-Tag#shader) [#sdf](Index-by-Tag#sdf) [#graphics](Index-by-Tag#graphics) · [M](For-Maciek)
+* **B** [Eight-Foot Handwriting Robots for Direct Mail](https://twitter.com/aarondfrancis/status/1438888219471491074) - Project: building automated eight-foot handwriting robots for high-volume personalized mail.  · [#robotics](Index-by-Tag#robotics) [#maker](Index-by-Tag#maker) [#automation](Index-by-Tag#automation) · [M](For-Maciek)
+* **B** [Code Master by ThinkFun](https://www.thinkfun.com/products/code-master/) - Screen-free logic puzzle game teaching programming concepts through interactive challenges.  · [#logic-game](Index-by-Tag#logic-game) [#puzzle](Index-by-Tag#puzzle) [#education](Index-by-Tag#education)
+* **B** [KoboWriter: E-Ink Typewriter for Kobo Readers](https://github.com/olup/kobowriter) - Simple typewriter application in Go for Kobo e-readers enabling distraction-free writing.  · [#e-ink](Index-by-Tag#e-ink) [#hardware](Index-by-Tag#hardware) [#writing](Index-by-Tag#writing) [#retro](Index-by-Tag#retro) · [M](For-Maciek)
+* **B** [ThinkFun Hacker: Logic Game for Adults](https://www.thinkfun.com/learn-coding/hacker/) - Logic puzzle game for adults teaching coding and problem-solving concepts interactively.  · [#logic-game](Index-by-Tag#logic-game) [#education](Index-by-Tag#education) [#puzzle](Index-by-Tag#puzzle)
+* **B** [Printing Ceramics Made Easier – 3D Printing Ceramics](https://hackaday.com/2021/08/30/printing-ceramics-made-easier/) - Guide to 3D printing wet ceramics with subsequent firing for accessible manufacturing.  · [#3d-printing](Index-by-Tag#3d-printing) [#ceramics](Index-by-Tag#ceramics) [#maker-projects](Index-by-Tag#maker-projects) · [M](For-Maciek)
+* **B** [PostSnap – Premium UK Photo Printing and Wall Art](https://www.postsnap.com/postcards) - UK printing service for professional photo prints, framed art, canvas, and postcards.  · [#photo-printing](Index-by-Tag#photo-printing) [#postcards](Index-by-Tag#postcards) [#wall-art](Index-by-Tag#wall-art)
+* **B** [Shader School - GLSL Graphics Programming](https://github.com/stackgl/shader-school) - Interactive workshopper teaching GLSL shaders and graphics programming fundamentals.  · [#glsl](Index-by-Tag#glsl) [#shader](Index-by-Tag#shader) [#graphics](Index-by-Tag#graphics) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [Fluffbug: Four-Legged Insect Robot](https://hackaday.io/project/180025-fluffbug) - Inexpensive four-legged robot project inspired by insects for hardware enthusiasts.  · [#robotics](Index-by-Tag#robotics) [#electronics](Index-by-Tag#electronics) [#hardware](Index-by-Tag#hardware) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Glitch Visuals from One-Line C Programs](https://www.flickr.com/photos/kylemcdonald/sets/72157627762378810/) - Visual art generated from minimal C code snippets exploring algorithmic aesthetics.  · [#generative-art](Index-by-Tag#generative-art) [#algorithm](Index-by-Tag#algorithm) [#retro](Index-by-Tag#retro) · [M](For-Maciek)
+* **B** [Casio Watch Modifications Guide](https://n-o-d-e.net/watch_mods.html) - Step-by-step guide to Casio watch modifications: LCD colors, displays, microSD.  · [#watch-mod](Index-by-Tag#watch-mod) [#electronics](Index-by-Tag#electronics) [#retro-computing](Index-by-Tag#retro-computing) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **B** [Shader School - GLSL Introduction](https://news.ycombinator.com/item?id=28660024) - Browser-based interactive introduction to GLSL shader programming fundamentals.  · [#glsl](Index-by-Tag#glsl) [#graphics](Index-by-Tag#graphics) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [Theatre.js - Motion Design Editor](https://github.com/AriaMinaei/theatre) - Theatre.js: web-based motion design editor for creating animations and visuals.  · [#motion-graphics](Index-by-Tag#motion-graphics) [#web-tool](Index-by-Tag#web-tool) [#animation](Index-by-Tag#animation) · [M](For-Maciek)
+* **B** [MyPostcard – Send Personalized Photo Postcards](https://www.mypostcard.com/en/send-postcards-online) - App and website to design, print, and mail photo postcards internationally.  · [#postcards](Index-by-Tag#postcards) [#print-mail](Index-by-Tag#print-mail) [#service](Index-by-Tag#service)
+* **B** [Waydroid - Android in a Linux Container](https://waydro.id/) - Container-based approach to run full Android on Linux Wayland desktops.  · [#android](Index-by-Tag#android) [#linux](Index-by-Tag#linux) [#containerization](Index-by-Tag#containerization) · [M](For-Maciek)
+* **C** [E-Ink Typewriter (Hacker News Discussion)](https://news.ycombinator.com/item?id=28426741) - HN discussion on DIY e-ink typewriter devices and minimalist distraction-free writing.  · [#e-ink](Index-by-Tag#e-ink) [#hardware](Index-by-Tag#hardware) [#writing](Index-by-Tag#writing) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **C** [ThinkFun Logic Games & Educational Products](https://www.thinkfun.com/learn-coding/) - Collection of educational games using logic and puzzles to teach coding fundamentals.  · [#logic-game](Index-by-Tag#logic-game) [#education](Index-by-Tag#education) [#puzzle](Index-by-Tag#puzzle)
+* **C** [SHIIT Coin - Blockchain on Google Sheets](https://github.com/nalinbhardwaj/shiit-coin) - Humorous project implementing blockchain concepts using Google Sheets as ledger.  · [#blockchain](Index-by-Tag#blockchain) [#google-sheets](Index-by-Tag#google-sheets) [#satire](Index-by-Tag#satire)
+* **D** [Cards in the Post – Print and Mail Postcards Online](https://www.cardsinthepost.com/postcard#makepostcard) - Service to create, print, and mail photo postcards from any device worldwide.  · [#postcards](Index-by-Tag#postcards) [#print-mail](Index-by-Tag#print-mail) [#service](Index-by-Tag#service) · [archived](https://web.archive.org/web/20240222035057/https://www.cardsinthepost.com/postcard)
+* **D** [CODE: On The Brink by ThinkFun](https://www.thinkfun.com/learn-coding/brink/) - (unverified - page not reachable)  · [#logic-game](Index-by-Tag#logic-game) [#education](Index-by-Tag#education) [#puzzle](Index-by-Tag#puzzle) · [archived](https://web.archive.org/web/20240529093226/https://www.thinkfun.com/learn-coding/brink/)
+* **D** [CODE: Rover Control (Leisure Games)](https://leisuregames.com/products/code-rover-control?variant=29206619521103&currency=GBP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic) - (unverified - page not reachable)  · [#logic-game](Index-by-Tag#logic-game) [#puzzle](Index-by-Tag#puzzle) · `dead`
+* **D** [CODE: Rover Control by ThinkFun](https://www.thinkfun.com/learn-coding/rover/) - (unverified - page not reachable)  · [#logic-game](Index-by-Tag#logic-game) [#education](Index-by-Tag#education) [#puzzle](Index-by-Tag#puzzle) · [archived](https://web.archive.org/web/20240530190913/https://www.thinkfun.com/learn-coding/rover/)
+* **D** [PaperTerm: E-Paper Remote Terminal Laptop](http://www.paperterm.org/notes.html) - (unverified - page not reachable)  · [#e-ink](Index-by-Tag#e-ink) [#hardware](Index-by-Tag#hardware) [#retro](Index-by-Tag#retro) [#terminal](Index-by-Tag#terminal) · [M](For-Maciek) · [archived](https://web.archive.org/web/20220826223308/http://www.paperterm.org/notes.html)
+* **D** [PlayCover - iOS App Sideloader for macOS](https://github.com/iVoider/PlayCover) - (unverified - page not reachable)  · [#macos](Index-by-Tag#macos) [#ios-sideload](Index-by-Tag#ios-sideload) · [archived](https://web.archive.org/web/20220628030845/https://github.com/iVoider/PlayCover)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [What is Solution-Focused Therapy: 3 Essential Techniques](https://positivepsychology.com/solution-focused-therapy/) - Explanation of solution-focused therapy approach with three core therapeutic techniques.  · [#therapy](Index-by-Tag#therapy) [#coaching](Index-by-Tag#coaching) [#psychology](Index-by-Tag#psychology)
+* **B** [Solution-Focused Therapy Techniques & Worksheets](https://positivepsychology.com/solution-focused-therapy-techniques-worksheets/) - Seven solution-focused techniques with downloadable worksheets and PDF therapy guides.  · [#therapy](Index-by-Tag#therapy) [#coaching](Index-by-Tag#coaching) [#worksheet](Index-by-Tag#worksheet)
+* **B** [The Backfire Effect: Why Facts Don't Change Minds](https://effectiviology.com/backfire-effect-facts-dont-change-minds/) - Psychological analysis of why facts fail to change minds and persuasion strategies.  · [#psychology](Index-by-Tag#psychology) [#persuasion](Index-by-Tag#persuasion) [#cognitive-bias](Index-by-Tag#cognitive-bias)
+* **C** [SMART Goals Worksheet](https://positivepsychology.com/wp-content/uploads/SMART-Goals-Worksheet.pdf) - Downloadable worksheet for setting specific, measurable, achievable, relevant, time-bound goals.  · [#goals](Index-by-Tag#goals) [#worksheet](Index-by-Tag#worksheet) [#productivity](Index-by-Tag#productivity) · [archived](https://web.archive.org/web/20240305001343/https://positivepsychology.com/wp-content/uploads/SMART-Goals-Worksheet.pdf)
+* **C** [What Slime Knows: Orion Magazine](https://orionmagazine.org/article/what-slime-knows/) - Essay exploring non-hierarchical nature of life and interconnection through slime organisms.  · [#nature](Index-by-Tag#nature) [#philosophy](Index-by-Tag#philosophy) [#biology](Index-by-Tag#biology)
+* **C** [Problem vs. Solution-Focused Thinking](http://www.planetofsuccess.com/blog/2011/problem-vs-solution-focused-thinking/) - Explanation of how solution-focused thinking improves motivation and problem resolution.  · [#coaching](Index-by-Tag#coaching) [#psychology](Index-by-Tag#psychology) [#productivity](Index-by-Tag#productivity)
+* **C** [Five Minute Journal: Daily Reflection Technique](https://briansunter.com/blog/five-minute-journal/) - Simple five-minute daily journaling method for gratitude and self-reflection practice.  · [#journaling](Index-by-Tag#journaling) [#productivity](Index-by-Tag#productivity) [#mental-health](Index-by-Tag#mental-health)
+* **C** [Your Miracle Worksheet](https://positivepsychology.com/wp-content/uploads/Your-Miracle-Worksheet.pdf) - Solution-focused therapy tool for envisioning ideal future outcomes and possibilities.  · [#worksheet](Index-by-Tag#worksheet) [#therapy](Index-by-Tag#therapy) [#coaching](Index-by-Tag#coaching) · [archived](https://web.archive.org/web/20260411233148/https://positivepsychology.com/wp-content/uploads/Your-Miracle-Worksheet.pdf)
+* **C** [17 Positive Psychology Exercises](https://tools.positivepsychology.com/17-exercises) - Science-based exercises for improving psychological wellbeing and life satisfaction.  · [#psychology](Index-by-Tag#psychology) [#coaching](Index-by-Tag#coaching) [#exercises](Index-by-Tag#exercises)
+* **C** [Conversations About Racism with Family](https://www.npr.org/2020/06/09/873054935/want-to-have-better-conversations-about-racism-with-your-parents-heres-how?t=1599212893087) - Practical frameworks for constructive conversations about race with family members.  · [#communication](Index-by-Tag#communication) [#difficult-conversations](Index-by-Tag#difficult-conversations)
+* **C** [Solution-Focused Approach to Life Problems](http://mindboosts.com/a-solution-focused-approach-to-solving-life-problems/) - Practical methodology for solving personal problems and achieving specific goals.  · [#coaching](Index-by-Tag#coaching) [#problem-solving](Index-by-Tag#problem-solving) [#psychology](Index-by-Tag#psychology)
+* **C** [Scaling Questions Worksheet](https://positivepsychology.com/wp-content/uploads/Scaling-Questions-Worksheet.pdf) - Solution-focused therapy worksheet for assessing progress on numerical scales.  · [#worksheet](Index-by-Tag#worksheet) [#coaching](Index-by-Tag#coaching) [#therapy](Index-by-Tag#therapy) · `dead`
+* **C** [Exceptions to the Problem Questionnaire](https://positivepsychology.com/wp-content/uploads/Exceptions-to-the-Problem-Questionnaire.pdf) - Therapy worksheet identifying times when a problem does not occur.  · [#worksheet](Index-by-Tag#worksheet) [#therapy](Index-by-Tag#therapy) [#coaching](Index-by-Tag#coaching) · [archived](https://web.archive.org/web/20240513200847/https://positivepsychology.com/wp-content/uploads/Exceptions-to-the-Problem-Questionnaire.pdf)
+* **D** [Hmsklt - Deepen Friendships App](https://www.hmsklt.app/) - (unverified - page not reachable)  · [#social](Index-by-Tag#social) [#community](Index-by-Tag#community) · [archived](https://web.archive.org/web/20210922215628/https://www.hmsklt.app/)
 
 
-* [CODE: ROVER CONTROL](https://leisuregames.com/products/code-rover-control?variant=29206619521103&currency=GBP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic) [[games]] [[coding]]
+<!-- curator-nav -->
 
-* [BESPOKE synth](https://www.bespokesynth.com/)
-* [mits-knitted-keyboard-is-quite-a-flexible-midi-controller](https://hackaday.com/2021/06/30/mits-knitted-keyboard-is-quite-a-flexible-midi-controller/)
-* [Webassembly music synth](https://hackaday.com/2021/05/28/web-assembly-music-synthesis-and-the-beauty-of-math/#more-480172)
-* [
-      Czy w wieku 30, 40 lub 50 lat można zacząć pracę w IT?
-    ](https://www.youtube.com/watch?v=Bv_Yhpb-EFM)
-* [Robot Fluffbug](https://hackaday.io/project/180025-fluffbug)
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
-* [a-solution-focused-approach-to-solving-life-problems](http://mindboosts.com/a-solution-focused-approach-to-solving-life-problems/)
-* [Problem vs. Solution Focused Thinking](http://www.planetofsuccess.com/blog/2011/problem-vs-solution-focused-thinking/)
-* [SMART-Goals-Worksheet](https://positivepsychology.com/wp-content/uploads/SMART-Goals-Worksheet.pdf)
-* [Scaling-Questions-Worksheet](https://positivepsychology.com/wp-content/uploads/Scaling-Questions-Worksheet.pdf)
-* [Exceptions-to-the-Problem-Questionnaire](https://positivepsychology.com/wp-content/uploads/Exceptions-to-the-Problem-Questionnaire.pdf)
-* [Your-Miracle-Worksheet](https://positivepsychology.com/wp-content/uploads/Your-Miracle-Worksheet.pdf)
-* [Download a Science-Based Swipe File for Impacting Lives With Positive Psychology ](https://tools.positivepsychology.com/17-exercises)
-* [What is Solution-Focused Therapy: 3 Essential Techniques](https://positivepsychology.com/solution-focused-therapy/)
-* [7 Best Solution-Focused Therapy Techniques and Worksheets (+PDF)](https://positivepsychology.com/solution-focused-therapy-techniques-worksheets/)
-* [Transfer Files via Sound](https://www.ozzillate.com/)
-* [Introduction to OWASP Top 10 2021](https://owasp.org/Top10/) [[security]]
-* [Hiring Evolved](https://gethigher.io/) [[recruiting]]
-* [Show HN: Symbolica – Try our symbolic code executor in the browser | Hacker News](https://news.ycombinator.com/item?id=28443587)
-* [Introducing Pedalboard: Spotify’s Audio Effects Library for Python](https://engineering.atspotify.com/2021/09/07/introducing-pedalboard-spotifys-audio-effects-library-for-python/) [[audio]]
-* [picoCTF](https://picoctf.org/)
- [[hacking]]
-* [Archive.org Serendipity: Search and Stream Selections from the 78rpm Collection](https://www.locserendipity.com/PushPlay.html)
-* [bundle web files into a single image 
-/
-web2img](https://github.com/etherdream/web2img)
-* [chording keyboard](https://hackaday.com/2013/03/15/asetniop-chorded-typing-with-a-piano-keyboard/)
-* [iperov
-/
-DeepFaceLive](https://github.com/iperov/DeepFaceLive)
-* [PaperTerm Concept](http://www.paperterm.org/notes.html) [[buy]]
-* [jq for html mgdm
-/
-htmlq](https://github.com/mgdm/htmlq) [[coding]]
-* [Course: Master VSCode](https://keycombiner.com/courses/master-vscode/)
-* [E-Ink Typewriter | Hacker News](https://news.ycombinator.com/item?id=28426741)
-* [Kobo eink typewriter olup
-/
-kobowriter](https://github.com/olup/kobowriter)
-* [A Founder’s Exponential Toolset: Wright’s Law, Moore’s Law, & More](https://www.nfx.com/post/exponential-age/)
-* [Exciting New Ways To Be Told That Your Python Code is Bad](https://nickdrozd.github.io/2021/09/02/new-pylint-checks.html)
-* [A Gentle Introduction to Graph Neural Networks](https://distill.pub/2021/gnn-intro/)
-* [Trzeci obóz ego](https://michalguzowski.pl/3ego/)
-* [Orion Magazine](https://orionmagazine.org/article/what-slime-knows/)
-* [Cards in the Post](https://www.cardsinthepost.com/postcard#makepostcard)
-* [The best Postcard App](https://www.mypostcard.com/en/send-postcards-online)
-* [Send photo postcards online](https://www.postsnap.com/postcards)
-* [Ask HN: What is the best resource to learn React for a Backend Developer? | Hacker News](https://news.ycombinator.com/item?id=28389125)
-* [printing-ceramics-made-easier](https://hackaday.com/2021/08/30/printing-ceramics-made-easier/)
+**2021**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
-
-[[useful tools]]
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

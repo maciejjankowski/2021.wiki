@@ -1,78 +1,102 @@
-worth checking:
+# Apr 2021
 
-* [Python – od czego zacząć naukę? Materiały na start!](https://www.nettecode.com/python-czego-zaczac-nauke/)
-* [Konsultacje](https://zanetajazdzyk.pl/oferta/konsultacje/)
-* [Platforma subskrypcyjna a’la Klub](https://zanetajazdzyk.pl/platforma-subskrypcyjna-klub/)
-* [Mentoring](https://zanetajazdzyk.pl/mentoring/)
-* [FL STUDIO | Making Hip hop & Trap Music (Getting started tutorial)](https://forum.image-line.com/viewtopic.php?p=1599192#p1599192)
-* [pitching to investors](https://stripe.com/en-gb-be/atlas/guides/pitching) [[startups]]
-* [Interfaces and Protocols](https://glyph.twistedmatrix.com/2021/03/interfaces-and-protocols.html)
-* [Feynman's Nobel Ambition](https://www.asc.ohio-state.edu/kilcup.1/262/feynman.html?repostindays=413)
-* [Ask HN: How do you organize your knowledge? | Hacker News](https://news.ycombinator.com/item?id=26935838)
-* [Use Google like a pro](https://markodenic.com/use-google-like-a-pro/)
-* [Ask HN: What diagrams do you use in software development? | Hacker News](https://news.ycombinator.com/item?id=26940593)
-* [Jupyter Audio Basics](https://musicinformationretrieval.com/ipython_audio.html)
-* [scipy.signal.spectrogram](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.spectrogram.html)
-* [How to Extract Spectrograms from Audio with Python](https://www.youtube.com/watch?v=3gzI4Z2OFgY)
-* [Play Audio, Read the Files, Create a Spectrogram | Kaggle](https://www.kaggle.com/vbookshelf/play-audio-read-the-files-create-a-spectrogram)
-* [olilarkin/awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp)
-* [AI cam](https://vizycam.com/)
-* [Ask HN: Maybe I'm just not smart enough? | Hacker News](https://news.ycombinator.com/item?id=26902219)
-* [Put macOS on the iPad, you cowards](https://www.theverge.com/2021/4/22/22396449/apple-ipad-pro-macbook-air-macos-2021)
-* [Outsource what you can't automate](https://www.humanlambdas.com/)
-* [The anti-pattern of responsive design](http://john.ankarstrom.se/responsive/)
-* [ankane/pgvector](https://github.com/ankane/pgvector)
-* [Challenges Building an Open-Source E Ink Laptop](https://alexsoto.dev/challenges-building-an-open-source-eink-laptop.html)
-* [Green Vs. Brown Programming Languages](https://earthly.dev/blog/brown-green-language/)
-* [Noise in Creative Coding](https://varun.ca/noise/)
-* [50+ Unique Productized Service Examples (Plus How to Pick Your Best Idea)](https://productizeandscale.com/productized-service-examples-and-ideas/)
-* [How To Crack Your Next Software Developer Job Interview: An Actionable Guide](https://dev.to/sunilc_/how-to-crack-your-next-software-developer-job-interview-an-actionable-guide-4jn2)
-* [Photopea: advanced image editor](https://www.photopea.com/)
-* [octatrack mind map](https://www.mindmeister.com/de/548891002/octatrack-trigs-411-by-mark-mosher-p-79-of-manual)
-* [hacker news undocumented](https://github.com/minimaxir/hacker-news-undocumented)
-* [Discover The Best Books 📚](https://shepherd.com/)
-* [split flap display](https://scottbez1.github.io/splitflap/) [[hardware]] [[hackaday]]
-* [pi-webcam](https://github.com/geerlingguy/pi-webcam) [[raspberry pi]]
-* [this is how alphabets are created Monster (fun fact about me is that when i was a kid id...)](https://idlnmclean.tumblr.com/post/644363337362292736/fun-fact-about-me-is-that-when-i-was-a-kid-id)
-* [TRANSMIT 5 FTP](https://panic.com/transmit/)
-* [record to gif | LICEcap](https://www.cockos.com/licecap/)
-* [Mac config - geerlingguy/dotfiles](https://github.com/geerlingguy/dotfiles/blob/master/.osx) [[mac]] [[osx]]
-* [How I made $10k in one month from an online vim course](https://www.slip.so/blog/how-I-made-10k-teaching-vim) [[course]] [[must read]]
-* [How I made a profitable Vim course | Hacker News](https://news.ycombinator.com/item?id=26825566) [[course]] [[coding]] [[must read]]
-* [How To Write A Song in 6 Simple Steps](https://blog.landr.com/write-song/)
-* [High quality audio makes you sound smarter](https://tips.ariyh.com/p/good-sound-quality-smarter)
-* [The open sourceCalendly alternative.](https://calendso.com/)
-* [Clone Wars - Open source clones of popular sites](https://gourav.io/clone-wars) [[learn to code]]
-* [kaboom game library Integrated Environment](https://replit.com/kaboom)
-* [Perell - cooll writing - My Favorite Links](https://perell.com/recommendations/)
-* [Coolest Things I Learned in 2019](https://perell.com/essay/2019-12-11-coolest-things-i-learned-in-2019/)
-* [Cloudflare Pages is now Generally Available](https://blog.cloudflare.com/cloudflare-pages-ga/)
-* [The Architecture Behind A One-Person Tech Startup](https://anthonynsimon.com/blog/one-man-saas-architecture/)
-* [Mozzi arduino audio](https://sensorium.github.io/Mozzi/)
-* [IMAGECOLORPICKER.com](https://imagecolorpicker.com/en)
-* [Creates diagrams from textual descriptions!](https://kroki.io/) [[ useful tools]]
-* [🚀Roadmaps, the easy way](https://rmap.io/)
-* [React + D3.js](https://wattenberger.com/blog/react-and-d3)
-* [An open-source, hassle-free, self-hostableHeroku & Netlify alternative](https://coollabs.io/coolify)
-* [The Music Notation Project](http://musicnotation.org/)
-* [ANIMATION OF ELECTRIC MACHINES:](http://people.ece.umn.edu/users/riaz/animations/listanimations.html)
-* [Ask HN: Freelancer? Seeking freelancer? (April 2021) | Hacker News](https://news.ycombinator.com/item?id=26661442)
-* [AV artifacts atlas glitches](http://www.avartifactatlas.com/) [[glitch]]
-* [Turning a Small App Into a $20,000/mo Business](https://www.reddit.com/r/Entrepreneur/comments/mhvryf/turning_a_small_app_into_a_20000mo_business/)
-* [Ask HN: Best low-/no-code solution for simple web-based database frontends | Hacker News](https://news.ycombinator.com/item?id=26657803)
-* [denolib/awesome-deno](https://github.com/denolib/awesome-deno)[[deno]]
-* [midi all the things](https://hackaday.com/2021/03/22/midi-all-the-things-hack-chat/) [[midi]] [[music]]
-* [grain synth](https://hackaday.com/2021/03/19/homebrew-grain-synth-has-a-rad-step-sequencer/)[[synthesizer]][[synth]]
-* [hi-fi speakers](https://hackaday.com/2021/03/22/a-hi-fi-speaker-from-some-foil-and-magnets/)[[speakers]]
-* [bluetooth sniffing](https://hackaday.com/2021/03/23/a-crash-course-on-sniffing-bluetooth-low-energy/)[[hacking]]
-* [coil winding](https://hackaday.com/2021/03/24/coil-winding-machine-makes-it-easy/)
-* [pctg](https://hackaday.com/2021/03/24/pctg-filament-has-interesting-properties/) [[3dprint]]
-* [3d prnited speakers ](https://hackaday.com/2021/03/25/speaker-is-fully-3d-printed/) [[speakers]]
-* [ESP32 usb software host](https://hackaday.io/project/178213-esp32-usb-software-host)[[esp]]
-* [Hacking eink price tags](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags) [[eink]]
-* [Every Noise at Once](https://everynoise.com/)
-* [Querybook is a Big Data IDE that allows you to discover, create, and share data analyses, queries, and tables. pinterest/querybook](https://github.com/pinterest/querybook)
-* [tiny venture capital](https://www.tinycapital.com/) [[vc]] [[investor]]
+71 links - Work 40 · Music 10 · Fun 13 · Life 8
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [50+ Productized Service Examples & How to Pick Yours](https://productizeandscale.com/productized-service-examples-and-ideas/) - Comprehensive guide with real examples of productized services and framework for designing your own offering.  · [#productized-services](Index-by-Tag#productized-services) [#business-model](Index-by-Tag#business-model) [#solopreneur](Index-by-Tag#solopreneur)
+* **A** [pgvector: Vector Similarity Search for PostgreSQL](https://github.com/ankane/pgvector) - Open-source Postgres extension enabling vector search for LLM embeddings and semantic retrieval applications.  · [#postgres](Index-by-Tag#postgres) [#vector-db](Index-by-Tag#vector-db) [#llm](Index-by-Tag#llm) [#embeddings](Index-by-Tag#embeddings)
+* **A** [The Architecture Behind a One-Person Tech Startup](https://anthonynsimon.com/blog/one-man-saas-architecture/) - Technical and business architecture guide for running profitable solo SaaS with infrastructure optimization.  · [#saas](Index-by-Tag#saas) [#solopreneur](Index-by-Tag#solopreneur) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#architecture](Index-by-Tag#architecture)
+* **A** [Clone Wars: 100+ Open-Source App Clones](https://gourav.io/clone-wars) - Comprehensive collection of open-source clones of popular apps with code, tutorials, and tech stacks.  · [#open-source](Index-by-Tag#open-source) [#learning](Index-by-Tag#learning) [#github](Index-by-Tag#github) [#full-stack](Index-by-Tag#full-stack)
+* **B** [How High-Quality Audio Makes You Sound Smarter](https://tips.ariyh.com/p/good-sound-quality-smarter) - Research showing audio quality significantly improves audience perception of speaker intelligence and credibility.  · [#audio](Index-by-Tag#audio) [#public-speaking](Index-by-Tag#public-speaking) [#psychology](Index-by-Tag#psychology)
+* **B** [Transmit 5: Premium macOS File Transfer Client](https://panic.com/transmit/) - Professional FTP/SFTP/cloud storage client for macOS combining powerful features with modern interface design.  · [#macos](Index-by-Tag#macos) [#ftp](Index-by-Tag#ftp) [#file-transfer](Index-by-Tag#file-transfer) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [How to Crack Your Next Software Developer Job Interview](https://dev.to/sunilc_/how-to-crack-your-next-software-developer-job-interview-an-actionable-guide-4jn2) - Practical guide based on 50+ interview experiences with preparation strategies and offer negotiation tactics.  · [#interviews](Index-by-Tag#interviews) [#career](Index-by-Tag#career) [#job-hunting](Index-by-Tag#job-hunting)
+* **B** [Kroki: Create Diagrams from Text](https://kroki.io/) - Unified API generating diagrams from plain text (PlantUML, Mermaid, GraphViz) for documentation automation.  · [#diagrams](Index-by-Tag#diagrams) [#documentation](Index-by-Tag#documentation) [#open-source](Index-by-Tag#open-source) [#api](Index-by-Tag#api)
+* **B** [geerlingguy's macOS Dotfiles & Configuration](https://github.com/geerlingguy/dotfiles/blob/master/.osx) - Open-source macOS configuration scripts and dotfiles from Jeff Geerling for streamlined development setup.  · [#dotfiles](Index-by-Tag#dotfiles) [#macos](Index-by-Tag#macos) [#devops](Index-by-Tag#devops) [#automation](Index-by-Tag#automation)
+* **B** [How to Extract Spectrograms from Audio with Python](https://www.youtube.com/watch?v=3gzI4Z2OFgY) - YouTube tutorial demonstrating practical spectrogram generation and audio analysis using Python libraries.  · [#audio](Index-by-Tag#audio) [#python](Index-by-Tag#python) [#dsp](Index-by-Tag#dsp) [#tutorial](Index-by-Tag#tutorial) · [M](For-Maciek)
+* **B** [Cloudflare Pages is Now Generally Available](https://blog.cloudflare.com/cloudflare-pages-ga/) - Announcement of Cloudflare Pages production release for deploying static sites and serverless functions.  · [#cloudflare](Index-by-Tag#cloudflare) [#deployment](Index-by-Tag#deployment) [#hosting](Index-by-Tag#hosting) [#jamstack](Index-by-Tag#jamstack)
+* **B** [A Crash Course On Sniffing Bluetooth Low Energy](https://hackaday.com/2021/03/23/a-crash-course-on-sniffing-bluetooth-low-energy/) - Technical guide to capturing and analyzing BLE packets; useful for debugging wireless device protocols.  · [#bluetooth](Index-by-Tag#bluetooth) [#embedded](Index-by-Tag#embedded) [#wireless](Index-by-Tag#wireless) · [M](For-Maciek)
+* **B** [Querybook: Big Data Querying UI](https://github.com/pinterest/querybook) - Notebook IDE for data analysis combining table metadata discovery and SQL query interface; open-source.  · [#database](Index-by-Tag#database) [#analytics](Index-by-Tag#analytics) [#tools](Index-by-Tag#tools)
+* **B** [Photopea: Advanced Browser-Based Photo Editor](https://www.photopea.com/) - Free online image editor with Photoshop-compatible interface and features for non-destructive editing.  · [#photo-editor](Index-by-Tag#photo-editor) [#browser-tool](Index-by-Tag#browser-tool) [#graphics](Index-by-Tag#graphics)
+* **B** [Play Audio, Read the Files, Create a Spectrogram](https://www.kaggle.com/vbookshelf/play-audio-read-the-files-create-a-spectrogram) - Kaggle notebook demonstrating audio file I/O and spectrogram visualization with working code examples.  · [#kaggle](Index-by-Tag#kaggle) [#audio](Index-by-Tag#audio) [#python](Index-by-Tag#python) [#spectrogram](Index-by-Tag#spectrogram) · [M](For-Maciek)
+* **B** [Calendso: Open-Source Calendly Alternative](https://calendso.com/) - Open-source scheduling and calendar management tool for self-hosted meeting booking and availability.  · [#open-source](Index-by-Tag#open-source) [#scheduling](Index-by-Tag#scheduling) [#productivity](Index-by-Tag#productivity) [#self-hosted](Index-by-Tag#self-hosted)
+* **B** [SciPy spectrogram — Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.spectrogram.html) - API reference for generating spectrograms from audio signals using scipy.signal.spectrogram function.  · [#dsp](Index-by-Tag#dsp) [#python](Index-by-Tag#python) [#audio](Index-by-Tag#audio) · [M](For-Maciek)
+* **B** [LICEcap: Screen Recording to GIF](https://www.cockos.com/licecap/) - Lightweight macOS tool for recording screen areas directly to animated GIFs without heavy software.  · [#screen-recording](Index-by-Tag#screen-recording) [#gif](Index-by-Tag#gif) [#documentation](Index-by-Tag#documentation) [#macos](Index-by-Tag#macos)
+* **B** [How I Made a Profitable Vim Course](https://news.ycombinator.com/item?id=26825566) - Hacker News discussion of Vim course monetization strategy, UX design, and customer acquisition.  · [#business](Index-by-Tag#business) [#course](Index-by-Tag#course) [#entrepreneurship](Index-by-Tag#entrepreneurship)
+* **B** [Pitching Your Early-Stage Startup – Stripe Atlas](https://stripe.com/en-gb-be/atlas/guides/pitching) - Guide to effective startup pitches; storytelling techniques and investor-focused details matter.  · [#pitching](Index-by-Tag#pitching) [#fundraising](Index-by-Tag#fundraising) [#startup](Index-by-Tag#startup)
+* **B** [Coolify: Self-Hosted Heroku Alternative](https://coollabs.io/coolify) - Open-source self-hosted deployment platform replacing Heroku/Netlify with focus on ease-of-use.  · [#self-hosted](Index-by-Tag#self-hosted) [#deployment](Index-by-Tag#deployment) [#open-source](Index-by-Tag#open-source) [#docker](Index-by-Tag#docker)
+* **B** [Turning a Small App Into a $20,000/mo Business](https://www.reddit.com/r/Entrepreneur/comments/mhvryf/turning_a_small_app_into_a_20000mo_business/) - Case study of scaling an app to $20k monthly revenue; business model insights for indie makers.  · [#startup](Index-by-Tag#startup) [#revenue](Index-by-Tag#revenue) [#business](Index-by-Tag#business)
+* **B** [Ask HN: Best Low-/No-Code Database Frontends](https://news.ycombinator.com/item?id=26657803) - Community discussion of no-code tools for building database UIs; compares tools and use cases.  · [#no-code](Index-by-Tag#no-code) [#database](Index-by-Tag#database) [#tools](Index-by-Tag#tools)
+* **B** [awesome-deno: Curated List of Deno Resources](https://github.com/denolib/awesome-deno) - Curated collection of Deno ecosystem libraries, tools, and learning resources for the runtime.  · [#javascript](Index-by-Tag#javascript) [#tools](Index-by-Tag#tools) [#runtime](Index-by-Tag#runtime)
+* **B** [Use Google Like a Pro – Search operator guide](https://markodenic.com/use-google-like-a-pro/) - Developer guide to advanced Google search operators; maximize search effectiveness for coding.  · [#search-skills](Index-by-Tag#search-skills) [#google](Index-by-Tag#google) [#productivity](Index-by-Tag#productivity)
+* **B** [Ask HN: What diagrams do you use in software development?](https://news.ycombinator.com/item?id=26940593) - HN discussion on diagramming practices in software design; tools and methodologies shared.  · [#diagramming](Index-by-Tag#diagramming) [#architecture](Index-by-Tag#architecture) [#software-design](Index-by-Tag#software-design)
+* **B** [Ask HN: How do you organize your knowledge?](https://news.ycombinator.com/item?id=26935838) - HN discussion on personal knowledge management systems; methods and tools from community.  · [#knowledge-management](Index-by-Tag#knowledge-management) [#productivity](Index-by-Tag#productivity) [#learning](Index-by-Tag#learning)
+* **C** [Green vs. Brown Programming Languages](https://earthly.dev/blog/brown-green-language/) - Article classifying programming languages by ecosystem maturity and adoption patterns from developer survey data.  · [#programming](Index-by-Tag#programming) [#languages](Index-by-Tag#languages) [#dev-culture](Index-by-Tag#dev-culture)
+* **C** [Ask HN: Freelancer? Seeking Freelancer? (April 2021)](https://news.ycombinator.com/item?id=26661442) - Hacker News monthly hiring thread for freelancers to post availability and companies to find contractors.  · [#freelance](Index-by-Tag#freelance) [#hiring](Index-by-Tag#hiring) [#community](Index-by-Tag#community) [#hacker-news](Index-by-Tag#hacker-news)
+* **C** [rmap: Roadmap Planning Tool](https://rmap.io/) - Tool for creating and managing project roadmaps and timelines visually with collaboration features.  · [#roadmap](Index-by-Tag#roadmap) [#project-management](Index-by-Tag#project-management) [#planning](Index-by-Tag#planning)
+* **C** [Interfaces and Protocols – Comparing interface patterns](https://glyph.twistedmatrix.com/2021/03/interfaces-and-protocols.html) - Technical article comparing Python interface patterns: zope.interface vs typing.Protocol design.  · [#python](Index-by-Tag#python) [#software-architecture](Index-by-Tag#software-architecture) [#interfaces](Index-by-Tag#interfaces)
+* **C** [Image Color Picker: Extract Colors from Photos](https://imagecolorpicker.com/en) - Free browser tool for extracting hex and RGB color codes from images without login.  · [#design-tools](Index-by-Tag#design-tools) [#color](Index-by-Tag#color) [#browser-tool](Index-by-Tag#browser-tool)
+* **D** [How I Made $10k Teaching Vim Online](https://www.slip.so/blog/how-I-made-10k-teaching-vim) - (unverified - page not reachable)  · [#business](Index-by-Tag#business) [#course](Index-by-Tag#course) [#entrepreneurship](Index-by-Tag#entrepreneurship) · [archived](https://web.archive.org/web/20210917191151/https://www.slip.so/blog/how-I-made-10k-teaching-vim)
+* **D** [Human Lambdas](https://www.humanlambdas.com/) - (unverified - page not reachable)  · [#outsourcing](Index-by-Tag#outsourcing) [#automation](Index-by-Tag#automation) [#services](Index-by-Tag#services)
+* **D** [Mentoring – zanetajazdzyk.pl](https://zanetajazdzyk.pl/mentoring/) - (unverified - page not reachable)  · [#coaching](Index-by-Tag#coaching) [#mentoring](Index-by-Tag#mentoring) [#polish](Index-by-Tag#polish)
+* **D** [Platforma subskrypcyjna a'la Klub – zanetajazdzyk](https://zanetajazdzyk.pl/platforma-subskrypcyjna-klub/) - (unverified - page not reachable)  · [#saas](Index-by-Tag#saas) [#subscription](Index-by-Tag#subscription) [#polish](Index-by-Tag#polish)
+* **D** [Python – od czego zacząć naukę? (Polish guide)](https://www.nettecode.com/python-czego-zaczac-nauke/) - (unverified - page not reachable)  · [#python](Index-by-Tag#python) [#learning-resources](Index-by-Tag#learning-resources) [#polish](Index-by-Tag#polish) · [archived](https://web.archive.org/web/20250804212357/https://www.nettecode.com/python-czego-zaczac-nauke/)
+* **D** [React + D3.js: Integration Guide](https://wattenberger.com/blog/react-and-d3) - (unverified - page not reachable)  · [#react](Index-by-Tag#react) [#d3](Index-by-Tag#d3) [#visualization](Index-by-Tag#visualization) [#frontend](Index-by-Tag#frontend) · [archived](https://web.archive.org/web/20230315052354/https://wattenberger.com/blog/react-and-d3)
+* **D** [The Anti-Pattern of Responsive Design](http://john.ankarstrom.se/responsive/) - (unverified - page not reachable)  · [#responsive-design](Index-by-Tag#responsive-design) [#web-design](Index-by-Tag#web-design) · [archived](https://web.archive.org/web/20210513142817/http://john.ankarstrom.se/responsive/)
+* **D** [Tiny Capital](https://www.tinycapital.com/) - (unverified - page not reachable)  · [#startup](Index-by-Tag#startup) [#business](Index-by-Tag#business) [#venture](Index-by-Tag#venture) · [archived](https://web.archive.org/web/20220323200110/https://www.tinycapital.com/)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Mozzi: Arduino Audio Synthesis Library](https://sensorium.github.io/Mozzi/) - Arduino library enabling sound synthesis and audio effects directly on microcontrollers for music projects.  · [#arduino](Index-by-Tag#arduino) [#audio-synthesis](Index-by-Tag#audio-synthesis) [#music-tech](Index-by-Tag#music-tech) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **A** [awesome-musicdsp: A Curated List of Music DSP Resources](https://github.com/olilarkin/awesome-musicdsp) - GitHub curated list of music DSP libraries, algorithms, and audio programming resources for developers.  · [#music-dsp](Index-by-Tag#music-dsp) [#audio](Index-by-Tag#audio) [#synthesis](Index-by-Tag#synthesis) [#github-list](Index-by-Tag#github-list) · [M](For-Maciek)
+* **A** [Homebrew Grain Synth Has A Rad Step Sequencer](https://hackaday.com/2021/03/19/homebrew-grain-synth-has-a-rad-step-sequencer/) - DIY synthesizer build using grain synthesis with a custom step sequencer for sequencing sounds.  · [#synth](Index-by-Tag#synth) [#music](Index-by-Tag#music) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [The Music Notation Project: Alternative Notation Systems](http://musicnotation.org/) - Educational resource exploring alternative music notation systems that improve on traditional staff notation.  · [#music-theory](Index-by-Tag#music-theory) [#notation](Index-by-Tag#notation) [#music-education](Index-by-Tag#music-education) · [M](For-Maciek)
+* **B** [MIDI All The Things Hack Chat](https://hackaday.com/2021/03/22/midi-all-the-things-hack-chat/) - Live discussion on MIDI standards, protocol usage, and creative applications across music and hardware.  · [#midi](Index-by-Tag#midi) [#music](Index-by-Tag#music) [#standards](Index-by-Tag#standards) · [M](For-Maciek)
+* **B** [Every Noise at Once](https://everynoise.com/) - Interactive map of Spotify genre relationships; explore music taxonomy and discover adjacent genres.  · [#music](Index-by-Tag#music) [#discovery](Index-by-Tag#discovery) [#genres](Index-by-Tag#genres) · [M](For-Maciek)
+* **B** [Octatrack Trigs Mind Map](https://www.mindmeister.com/de/548891002/octatrack-trigs-411-by-mark-mosher-p-79-of-manual) - Community mind map documenting Octatrack MIDI sequencer trigger functions from the official manual.  · [#octatrack](Index-by-Tag#octatrack) [#midi](Index-by-Tag#midi) [#sequencer](Index-by-Tag#sequencer) [#music-gear](Index-by-Tag#music-gear) · [M](For-Maciek)
+* **B** [How to Write a Song in 6 Simple Steps](https://blog.landr.com/write-song/) - LANDR's practical songwriting guide covering fundamentals from initial concept through production.  · [#songwriting](Index-by-Tag#songwriting) [#music-production](Index-by-Tag#music-production) [#tutorial](Index-by-Tag#tutorial) · [M](For-Maciek)
+* **B** [FL STUDIO – Making Hip Hop & Trap Music Tutorial](https://forum.image-line.com/viewtopic.php?p=1599192#p1599192) - Forum tutorial for getting started with hip-hop and trap music production in FL Studio.  · [#fl-studio](Index-by-Tag#fl-studio) [#music-production](Index-by-Tag#music-production) [#hip-hop](Index-by-Tag#hip-hop) · [M](For-Maciek)
+* **D** [Jupyter Audio Basics – Music Information Retrieval](https://musicinformationretrieval.com/ipython_audio.html) - (unverified - page not reachable)  · [#mir](Index-by-Tag#mir) [#audio-processing](Index-by-Tag#audio-processing) [#jupyter](Index-by-Tag#jupyter) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Splitflap Display Web Demo](https://scottbez1.github.io/splitflap/) - Interactive browser demo controlling split-flap displays (airport board style) via Web Serial API.  · [#hardware](Index-by-Tag#hardware) [#web-serial](Index-by-Tag#web-serial) [#electronics](Index-by-Tag#electronics) [#retro](Index-by-Tag#retro) · [M](For-Maciek)
+* **B** [Noise in Creative Coding](https://varun.ca/noise/) - Tutorial on using noise functions to generate organic visual effects in generative art and procedural graphics.  · [#generative-art](Index-by-Tag#generative-art) [#creative-coding](Index-by-Tag#creative-coding) [#graphics](Index-by-Tag#graphics) · [M](For-Maciek)
+* **B** [Challenges Building an Open-Source E Ink Laptop](https://alexsoto.dev/challenges-building-an-open-source-eink-laptop.html) - Technical deep-dive on hardware and software obstacles when developing an open-source e-ink computing device.  · [#e-ink](Index-by-Tag#e-ink) [#hardware](Index-by-Tag#hardware) [#open-source](Index-by-Tag#open-source) [#laptop](Index-by-Tag#laptop) · [M](For-Maciek)
+* **B** [AV Artifact Atlas: Digital Preservation Reference](http://www.avartifactatlas.com/) - Comprehensive guide documenting audio/video glitches, artifacts, and errors for digital preservation work.  · [#video](Index-by-Tag#video) [#audio](Index-by-Tag#audio) [#digital-preservation](Index-by-Tag#digital-preservation) [#glitch-art](Index-by-Tag#glitch-art) · [M](For-Maciek)
+* **B** [Electric Machines Animations: Educational Resource](http://people.ece.umn.edu/users/riaz/animations/listanimations.html) - University of Minnesota animations explaining DC motors, brushless motors, and electromagnetic principles.  · [#electronics](Index-by-Tag#electronics) [#education](Index-by-Tag#education) [#visualization](Index-by-Tag#visualization) [#motors](Index-by-Tag#motors) · [M](For-Maciek)
+* **B** [Hacking eInk Price Tags](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags) - Repurpose electronic shelf labels into wireless photo frames; battery-powered displays for maker projects.  · [#hacking](Index-by-Tag#hacking) [#diy](Index-by-Tag#diy) [#eink](Index-by-Tag#eink) · [M](For-Maciek)
+* **B** [ESP32 USB Software Host](https://hackaday.io/project/178213-esp32-usb-software-host) - Implement USB host via GPIO pins on ESP32; connect USB keyboards, mice, joysticks without hardware USB.  · [#embedded](Index-by-Tag#embedded) [#hardware](Index-by-Tag#hardware) [#usb](Index-by-Tag#usb) · [M](For-Maciek)
+* **B** [Kaboom: Game Development Library for Replit](https://replit.com/kaboom) - Browser-based game development library integrated into Replit for learning JavaScript game programming.  · [#game-dev](Index-by-Tag#game-dev) [#javascript](Index-by-Tag#javascript) [#learning](Index-by-Tag#learning) [#replit](Index-by-Tag#replit) · [M](For-Maciek)
+* **C** [Coil Winding Machine Makes It Easy](https://hackaday.com/2021/03/24/coil-winding-machine-makes-it-easy/) - DIY automated coil winding machine for electromagnetic projects; eliminates tedious manual repetition.  · [#diy](Index-by-Tag#diy) [#electronics](Index-by-Tag#electronics) [#automation](Index-by-Tag#automation) · [M](For-Maciek)
+* **C** [Speaker Is Fully 3D Printed](https://hackaday.com/2021/03/25/speaker-is-fully-3d-printed/) - Open-source speaker design using 3D printed components and materials; combines audio and fabrication.  · [#audio](Index-by-Tag#audio) [#3d-printing](Index-by-Tag#3d-printing) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **C** [A Hi-Fi Speaker From Some Foil And Magnets](https://hackaday.com/2021/03/22/a-hi-fi-speaker-from-some-foil-and-magnets/) - Audio construction technique using thin ribbon materials and magnets for high-frequency response.  · [#audio](Index-by-Tag#audio) [#electronics](Index-by-Tag#electronics) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **C** [PCTG Filament Has Interesting Properties](https://hackaday.com/2021/03/24/pctg-filament-has-interesting-properties/) - Material science breakdown of PCTG 3D printer filament; compares durability and ease vs ABS/PLA.  · [#3d-printing](Index-by-Tag#3d-printing) [#materials](Index-by-Tag#materials) [#filament](Index-by-Tag#filament) · [M](For-Maciek)
+* **D** [Vizy AI Camera](https://vizycam.com/) - (unverified - page not reachable)  · [#ai](Index-by-Tag#ai) [#hardware](Index-by-Tag#hardware) [#camera](Index-by-Tag#camera) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Feynman's Nobel Ambition – excerpt from autobiography](https://www.asc.ohio-state.edu/kilcup.1/262/feynman.html?repostindays=413) - Anecdote from Feynman's autobiography; insights into ambitious scientific pursuits and motivation.  · [#biography](Index-by-Tag#biography) [#physics](Index-by-Tag#physics) [#inspiration](Index-by-Tag#inspiration)
+* **B** [Friday Finds: David Perell's Curated Links](https://perell.com/recommendations/) - Curated collection of Perell's best weekly newsletter links from 2019-2023 across diverse topics.  · [#curation](Index-by-Tag#curation) [#newsletter](Index-by-Tag#newsletter) [#reading](Index-by-Tag#reading) [#discovery](Index-by-Tag#discovery)
+* **C** [Coolest Things I Learned in 2019](https://perell.com/essay/2019-12-11-coolest-things-i-learned-in-2019/) - David Perell's annual summary of surprising insights and ideas collected from his reading and thinking.  · [#learning](Index-by-Tag#learning) [#ideas](Index-by-Tag#ideas) [#essays](Index-by-Tag#essays) [#discovery](Index-by-Tag#discovery)
+* **C** [How Alphabets Are Created](https://idlnmclean.tumblr.com/post/644363337362292736/fun-fact-about-me-is-that-when-i-was-a-kid-id) - Tumblr post exploring how new writing systems and alphabets emerge through creative experimentation.  · [#typography](Index-by-Tag#typography) [#writing](Index-by-Tag#writing) [#creativity](Index-by-Tag#creativity)
+* **C** [Ask HN: Maybe I'm just not smart enough?](https://news.ycombinator.com/item?id=26902219) - Hacker News discussion of imposter syndrome and self-doubt in data science and programming careers.  · [#career](Index-by-Tag#career) [#mental-health](Index-by-Tag#mental-health) [#community](Index-by-Tag#community)
+* **C** [Hacker News Undocumented: Hidden Norms & Guidelines](https://github.com/minimaxir/hacker-news-undocumented) - GitHub documentation of Hacker News unwritten community rules, submission strategies, and culture.  · [#hacker-news](Index-by-Tag#hacker-news) [#community](Index-by-Tag#community) [#culture](Index-by-Tag#culture)
+* **C** [Put macOS on the iPad, You Cowards](https://www.theverge.com/2021/4/22/22396449/apple-ipad-pro-macbook-air-macos-2021) - The Verge opinion piece arguing iPad Pro's power justifies running macOS instead of iPadOS.  · [#apple](Index-by-Tag#apple) [#hardware](Index-by-Tag#hardware) [#ipad](Index-by-Tag#ipad)
+* **D** [Konsultacje – zanetajazdzyk.pl](https://zanetajazdzyk.pl/oferta/konsultacje/) - (unverified - page not reachable)  · [#consulting](Index-by-Tag#consulting) [#services](Index-by-Tag#services) [#polish](Index-by-Tag#polish)
 
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2021**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

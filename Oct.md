@@ -1,98 +1,87 @@
-worth checking:
+# Oct 2021
 
-* https://www.netsuite.com/portal/business-benchmark-brainyard/industries/articles/cfo-central/in-demand-tech-skills.shtml
-* [Intro to Cassette Recorder Operation, Maintenance, and Repair](https://www.instructables.com/Intro-to-Cassette-Recorder-Operation-Maintenance-a/)
-* [DIY Acoustic Camera using UMA-16](https://navat.substack.com/p/diy-acoustic-camera-using-uma-16)
-* [CALCULATING CURRENT LIMITING RESISTOR VALUES FOR LED CIRCUITS](https://www.nutsvolts.com/magazine/article/calculating_current)
-* [OUR DIGITAL WORKSHOP cool tiny tools to build the web](https://postlight.com/labs)[[worth checking]]
-* [luxe engine | A lovingly crafted game engine](https://luxeengine.com/about/)
-* [11.9inch Capacitive Touch Screen LCD, 320×1480, HDMI, IPS, Toughened Glass Cover](https://www.waveshare.com/11.9inch-HDMI-LCD.htm) [[buy]]
-* [Willingness to look stupid](https://danluu.com/look-stupid/)
-* [136 facts every web dev should know before they burn out and turn to landscape painting or nude modelling](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/)
-* [cognitive warfare An Attack on Truth and Thought](https://www.innovationhub-act.org/content/cw-documents)
-* [time off - the book](https://www.amazon.com/Time-Off-Practical-Building-Finding-ebook/dp/B088ZXQTN9/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)[[read]]
-* [Ask HN: Any Artists on HN? | Hacker News](https://news.ycombinator.com/item?id=28846126)
-* [Multi-purpose tool for sound design and music production implemented in TensorFlow. maxfrenzel
-/
-SampleVAE
-Public](https://github.com/maxfrenzel/SampleVAE) [[ai]] [[music]]
-* handtracking.io [[ai]]
-* [nebulab
-/
-playbook
-Public](https://github.com/nebulab/playbook) [[mgmt3.0]][[management]]
-* [Turn a Raspberry Pi into an Airplay server to enable screen mirroring on tvs, monitors and projectors. rahul-thakoor
-/
-air-pi-play
-Public](https://github.com/rahul-thakoor/air-pi-play)
+56 links - Work 28 · Music 4 · Fun 17 · Life 7
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Improvement Dialogues – Performance Coaching](https://management30.com/practice/improvement-dialogues/) - Alternative to business coaching using structured dialogue; one-on-one development and performance management.  · [#coaching](Index-by-Tag#coaching) [#performance-management](Index-by-Tag#performance-management)
+* **A** [Most Counterintuitive Facts in Math, CS & Physics](https://axisofordinary.substack.com/p/the-most-counterintuitive-facts-in) - Fascinating discoveries: homomorphic encryption, quantum mechanics, complexity theory; conceptual learning.  · [#computer-science](Index-by-Tag#computer-science) [#mathematics](Index-by-Tag#mathematics)
+* **A** [Explaining Explaining: A Guide to Explanatory Writing](https://lucasfcosta.com/2021/09/30/explaining-in-writing.html) - Guide to clear technical writing for complex topics; communication fundamentals for consultants.  · [#writing](Index-by-Tag#writing) [#communication](Index-by-Tag#communication)
+* **B** [20 Things I've Learned in 20 Years as a Software Engineer](https://www.simplethread.com/20-things-ive-learned-in-my-20-years-as-a-software-engineer/) - Senior engineer career reflections; contextual wisdom about software development and professional growth.  · [#career](Index-by-Tag#career) [#mentorship](Index-by-Tag#mentorship)
+* **B** [Yay! Questions – Retrospective Learning Practice](https://management30.com/practice/yay-questions/) - Learning-focused retrospective format emphasizing what worked and what was discovered; agile technique.  · [#agile](Index-by-Tag#agile) [#retrospectives](Index-by-Tag#retrospectives)
+* **B** [Corporate Huddles for Team Collaboration](https://management30.com/practice/corporate-huddles/) - Replace traditional meetings with structured huddles; meeting format for better team coordination.  · [#team-process](Index-by-Tag#team-process) [#meetings](Index-by-Tag#meetings)
+* **B** [Work Expo – Team Values Visualization](https://management30.com/practice/work-expo/) - Creative exercise for visualizing company culture and purpose; team engagement and alignment tool.  · [#team-building](Index-by-Tag#team-building) [#culture](Index-by-Tag#culture)
+* **B** [Postlight Labs – Digital Workshop Tools](https://postlight.com/labs) - Collection of small web development utilities and experiments; practical tooling for builders.  · [#web-dev](Index-by-Tag#web-dev) [#tools](Index-by-Tag#tools) · [archived](https://web.archive.org/web/20231001014442/https://postlight.com/labs)
+* **B** [Nebulab Playbook – How We Work](https://github.com/nebulab/playbook) - Team operations and culture documentation from development agency; organizational reference.  · [#team-operations](Index-by-Tag#team-operations) [#documentation](Index-by-Tag#documentation)
+* **B** [The Tech Worker Handbook – Labor Rights Resource](https://techworkerhandbook.org/) - Resources for tech workers on workplace rights and informed decision-making; advocacy guide.  · [#labor-rights](Index-by-Tag#labor-rights) [#career](Index-by-Tag#career)
+* **B** [Replace Estimations with Monte Carlo Simulations](https://lucasfcosta.com/2021/09/20/monte-carlo-forecasts.html) - Use probabilistic methods instead of guesses for project forecasting; estimation technique.  · [#estimation](Index-by-Tag#estimation) [#project-management](Index-by-Tag#project-management)
+* **B** [136 Facts Every Web Developer Should Know](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/) - Comprehensive web development checklist; burnout-aware career guidance for developers.  · [#web-dev](Index-by-Tag#web-dev) [#career](Index-by-Tag#career) [#learning](Index-by-Tag#learning)
+* **B** [Cloudflare Real-Time Communications Platform](https://blog.cloudflare.com/announcing-our-real-time-communications-platform/) - WebRTC-based platform for building real-time communications applications at scale.  · [#webrtc](Index-by-Tag#webrtc) [#realtime-comms](Index-by-Tag#realtime-comms)
+* **B** [In-Demand Tech Skills Are the LAST Thing To Look for in IT Hires](https://www.netsuite.com/portal/business-benchmark-brainyard/industries/articles/cfo-central/in-demand-tech-skills.shtml) - Soft skills are more important than technical credentials when hiring developers.  · [#hiring](Index-by-Tag#hiring) [#soft-skills](Index-by-Tag#soft-skills)
+* **B** [Cloudflare R2 Object Storage](https://blog.cloudflare.com/introducing-r2-object-storage/) - S3-compatible object storage with zero egress fees and automatic S3 migration.  · [#cloud-storage](Index-by-Tag#cloud-storage) [#infrastructure](Index-by-Tag#infrastructure)
+* **B** [Training Custom Object Detector - TensorFlow 2 Tutorial](https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/training.html) - Official TensorFlow documentation for training custom object detection models.  · [#tensorflow](Index-by-Tag#tensorflow) [#object-detection](Index-by-Tag#object-detection) [#documentation](Index-by-Tag#documentation)
+* **C** [Rowy - Airtable-like CMS for Firestore](https://www.rowy.io/) - Airtable-like CMS for Firestore with low-code Firebase admin panel and Cloud Functions.  · [#firebase](Index-by-Tag#firebase) [#no-code-platform](Index-by-Tag#no-code-platform)
+* **C** [Real-Time Object Detection Using TensorFlow](https://www.mygreatlearning.com/blog/object-detection-using-tensorflow/) - TensorFlow object detection without requiring custom model training from scratch.  · [#tensorflow](Index-by-Tag#tensorflow) [#object-detection](Index-by-Tag#object-detection) [#ml](Index-by-Tag#ml)
+* **C** [IBM Fabric for Deep Learning (FfDL)](https://github.com/IBM/FfDL) - IBM's deep learning platform abstracts TensorFlow, Caffe, PyTorch on Kubernetes.  · [#kubernetes](Index-by-Tag#kubernetes) [#deep-learning](Index-by-Tag#deep-learning) [#platform](Index-by-Tag#platform)
+* **C** [futurecoder: Learn Python from Scratch](https://futurecoder.io/) - Free interactive Python course for beginners, fully open-source and self-paced.  · [#python](Index-by-Tag#python) [#learning](Index-by-Tag#learning)
+* **C** [How to Train a TensorFlow 2 Object Detection Model](https://blog.roboflow.com/train-a-tensorflow2-object-detection-model/) - Tutorial on training custom TensorFlow 2 object detection models on datasets.  · [#tensorflow](Index-by-Tag#tensorflow) [#object-detection](Index-by-Tag#object-detection) [#ml](Index-by-Tag#ml)
+* **C** [Real-Time Object Detection using TensorFlow](https://data-flair.training/blogs/object-detection-tensorflow/) - Guide to TensorFlow Object Detection API for real-time object identification.  · [#tensorflow](Index-by-Tag#tensorflow) [#object-detection](Index-by-Tag#object-detection) [#ml](Index-by-Tag#ml)
+* **D** [Cloudflare Disrupted Three Industries in One Week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5) - (unverified - page not reachable)  · [#cloudflare](Index-by-Tag#cloudflare) [#business-analysis](Index-by-Tag#business-analysis) · [archived](https://web.archive.org/web/20251024121029/https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5)
+* **D** [Effective Code Browsing – Part 1](https://noahan.me/posts/effective-code-browsing-part1/) - (unverified - page not reachable)  · [#code-reading](Index-by-Tag#code-reading)
+* **D** [How to Create a TensorFlow 2 Model from Scratch](https://towardsdatascience.com/creating-a-trashy-model-from-scratch-with-tensorflow-2-an-example-with-an-anomaly-detection-27f0d1d7bd00) - (unverified - page not reachable)  · [#tensorflow](Index-by-Tag#tensorflow) [#anomaly-detection](Index-by-Tag#anomaly-detection) [#ml](Index-by-Tag#ml) · [archived](https://web.archive.org/web/20230107232110/https://towardsdatascience.com/creating-a-trashy-model-from-scratch-with-tensorflow-2-an-example-with-an-anomaly-detection-27f0d1d7bd00)
+* **D** [hugoranked.com – Hugo Themes by Popularity](https://hugoranked.com/) - (unverified - page not reachable)  · [#hugo](Index-by-Tag#hugo) [#static-sites](Index-by-Tag#static-sites)
+* **D** [Urban Object Detection with PyTorch](https://github.com/maartensukel/urban-object-detection) - (unverified - page not reachable)  · [#pytorch](Index-by-Tag#pytorch) [#object-detection](Index-by-Tag#object-detection) [#computer-vision](Index-by-Tag#computer-vision) · [archived](https://web.archive.org/web/20250711103117/https://github.com/maartensukel/urban-object-detection)
+* **D** [Why Senior Developers Are Leading the Great Resignation](https://tipsnguts.medium.com/why-senior-developers-are-leading-the-great-resignation-movement-37b93ab9a634) - (unverified - page not reachable)  · [#career](Index-by-Tag#career) [#hiring](Index-by-Tag#hiring)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [DIY Acoustic Camera Using miniDSP UMA-16](https://navat.substack.com/p/diy-acoustic-camera-using-uma-16) - Build acoustic camera for audio visualization; practical DSP and hardware integration project.  · [#dsp](Index-by-Tag#dsp) [#audio](Index-by-Tag#audio) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **A** [SampleVAE – Sound Design with TensorFlow](https://github.com/maxfrenzel/SampleVAE) - TensorFlow-based tool for generative sound design; ML-powered music production exploration.  · [#ml-audio](Index-by-Tag#ml-audio) [#dsp](Index-by-Tag#dsp) [#sound-design](Index-by-Tag#sound-design) · [M](For-Maciek)
+* **B** [Cassette Recorder Operation, Maintenance & Repair](https://www.instructables.com/Intro-to-Cassette-Recorder-Operation-Maintenance-a/) - Guide to tape machine repair and maintenance; practical skills for cassette revival enthusiasts.  · [#cassette](Index-by-Tag#cassette) [#audio-gear](Index-by-Tag#audio-gear) [#repair](Index-by-Tag#repair) · [M](For-Maciek)
+* **D** [Chip Player JS – Browser Chiptune Player](https://mmontag.github.io/chip-player-js/browse) - (unverified - page not reachable)  · [#chiptune](Index-by-Tag#chiptune) [#audio](Index-by-Tag#audio) · [M](For-Maciek) · `dead`
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [MagInkCal - E-Ink Google Calendar](https://github.com/speedyg0nz/MagInkCal) - Battery-powered Raspberry Pi Zero project with e-ink display syncing to Google Calendar.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#e-ink](Index-by-Tag#e-ink) [#calendar](Index-by-Tag#calendar) [#home-automation](Index-by-Tag#home-automation) · [M](For-Maciek)
+* **B** [Gentle Introduction to Realtime Fluid Simulation](https://shahriyarshahrabi.medium.com/gentle-introduction-to-fluid-simulation-for-programmers-and-technical-artists-7c0045c40bac) - Intuitive breakdown of fluid dynamics for programmers; applicable to graphics and audio visualization.  · [#graphics](Index-by-Tag#graphics) [#simulation](Index-by-Tag#simulation) [#physics](Index-by-Tag#physics) · [M](For-Maciek)
+* **B** [Raspberry Pi as Airplay Server](https://github.com/rahul-thakoor/air-pi-play) - Turn Pi into Airplay receiver for screen mirroring; networking and home automation project.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#networking](Index-by-Tag#networking) · [M](For-Maciek)
+* **B** [NekoCal - STM32 E-Ink Calendar](https://github.com/zephray/NekoCal) - Open-source STM32-powered e-ink calendar display, minimal and reusable reference code.  · [#stm32](Index-by-Tag#stm32) [#e-ink](Index-by-Tag#e-ink) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **B** [The Insane Innovation of TI Calculator Hobbyists](https://www.thirtythreeforty.net/posts/2021/10/ti-calculator-innovation/) - History of graphing calculator hacking and game modding; retro computing subculture.  · [#retro-computing](Index-by-Tag#retro-computing) [#hacking](Index-by-Tag#hacking) · [M](For-Maciek)
+* **B** [Inky Impression - Seven-Color E-Ink Display](https://shop.pimoroni.com/products/inky-impression) - Seven-color E-ink display module for Raspberry Pi with beautiful minimalist design.  · [#e-ink](Index-by-Tag#e-ink) [#raspberry-pi](Index-by-Tag#raspberry-pi) [#display](Index-by-Tag#display) · [M](For-Maciek)
+* **B** [Updated NYT Front Page as Daily Wall Art](https://news.ycombinator.com/item?id=25063726) - Display updated New York Times front pages as daily digital wall art installations.  · [#display-art](Index-by-Tag#display-art) [#generative-art](Index-by-Tag#generative-art) · [M](For-Maciek)
+* **B** [Calculating Current Limiting Resistor Values for LEDs](https://www.nutsvolts.com/magazine/article/calculating_current) - Tutorial on LED circuit design using Ohm's law; fundamental electronics reference.  · [#electronics](Index-by-Tag#electronics) [#circuits](Index-by-Tag#circuits) · [M](For-Maciek) · [archived](https://web.archive.org/web/20231225010439/https://www.nutsvolts.com/magazine/article/calculating_current)
+* **B** [DietPi – Lightweight OS for Single-Board Computers](https://dietpi.com/) - Optimized minimal Linux distro for Raspberry Pi and ARM boards; SBC optimization.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#linux](Index-by-Tag#linux) · [M](For-Maciek)
+* **B** [LVGL – Embedded UI Library for Microcontrollers](https://github.com/lvgl/lvgl) - Free embedded GUI library for MCUs; full-featured UI framework for small devices.  · [#embedded](Index-by-Tag#embedded) [#ui](Index-by-Tag#ui) [#firmware](Index-by-Tag#firmware) · [M](For-Maciek)
+* **B** [Kindle Weather Display](https://github.com/Neelakurinji123/kindle-weather-display) - Hack Kindle 3 e-reader to display real-time weather information continuously.  · [#kindle-hack](Index-by-Tag#kindle-hack) [#e-ink](Index-by-Tag#e-ink) [#weather](Index-by-Tag#weather) · [M](For-Maciek)
+* **C** [Ask HN: Any Artists on Hacker News?](https://news.ycombinator.com/item?id=28846126) - Discussion of Blender, Unity, Unreal among creative technologists; community insights on creative tools.  · [#creative-tools](Index-by-Tag#creative-tools) [#community](Index-by-Tag#community) · [M](For-Maciek)
+* **C** [Laser Control – Pest and Weed Management](https://github.com/Ildaron/Laser_control) - GitHub project for laser-based agricultural automation; hardware project for outdoor robotics.  · [#laser](Index-by-Tag#laser) [#robotics](Index-by-Tag#robotics) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **C** [Luxe Engine – Indie Game Engine](https://luxeengine.com/about/) - Lovingly crafted game development framework; alternative to mainstream game engines.  · [#game-engine](Index-by-Tag#game-engine) [#game-dev](Index-by-Tag#game-dev) · [M](For-Maciek)
+* **C** [M5Paper ESP32 Development Kit (EOL)](https://shop.m5stack.com/products/m5paper-esp32-development-kit-960x540-4-7-eink-display-235-ppi?variant=37595977908396) - ESP32 dev kit with 4.7" touch-enabled e-ink display, now end-of-life.  · [#esp32](Index-by-Tag#esp32) [#e-ink](Index-by-Tag#e-ink) [#microcontroller](Index-by-Tag#microcontroller) · [M](For-Maciek)
+* **D** [PineNote - Open-Source E-Ink Tablet](https://www.pine64.org/pinenote/) - (unverified - page not reachable)  · [#open-hardware](Index-by-Tag#open-hardware) [#e-ink](Index-by-Tag#e-ink) [#tablet](Index-by-Tag#tablet) · [M](For-Maciek) · [archived](https://web.archive.org/web/20231212144106/https://www.pine64.org/pinenote/)
+* **D** [Teach Me PCB](https://teachmepcb.com/) - (unverified - page not reachable)  · [#pcb-design](Index-by-Tag#pcb-design) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **A** [Willingness to Look Stupid](https://danluu.com/look-stupid/) - Essay on intellectual courage and learning from failure; foundational mindset for effective consulting.  · [#learning](Index-by-Tag#learning) [#mindset](Index-by-Tag#mindset)
+* **B** [An Ex-FBI Agent's Guide to Winning People Over](https://memod.com/WorkingOnWellness/an-ex-fbi-agent-s-guide-to-winning-people-over-2644) - Persuasion and negotiation techniques from law enforcement background; interpersonal communication.  · [#persuasion](Index-by-Tag#persuasion) [#communication](Index-by-Tag#communication)
+* **C** [Ways to Increase Dopamine for Productivity](https://helloendless.com/10-ways-to-increase-dopamine-to-boost-your-productivity/) - Wellness practices for boosting dopamine and focus; neuroscience-informed productivity techniques.  · [#dopamine](Index-by-Tag#dopamine) [#wellness](Index-by-Tag#wellness)
+* **C** [We Set Up an Offshore Company in a Tax Haven](https://www.npr.org/2021/10/06/1043746410/we-set-up-an-offshore-company-in-a-tax-haven-classic) - NPR investigation into shell companies and tax structures; financial education through journalism.  · [#finance](Index-by-Tag#finance) [#business-structure](Index-by-Tag#business-structure)
+* **D** [5 Fun Activities That Release Dopamine](https://realholisticdoc.com/5-fun-activities-that-release-dopamine/) - (unverified - page not reachable)  · [#dopamine](Index-by-Tag#dopamine) [#wellness](Index-by-Tag#wellness) · [archived](https://web.archive.org/web/20251031190757/https://realholisticdoc.com/5-fun-activities-that-release-dopamine/)
+* **D** [Cognitive Warfare: An Attack on Truth and Thought](https://www.innovationhub-act.org/content/cw-documents) - (unverified - page not reachable)  · [#geopolitics](Index-by-Tag#geopolitics) [#information-security](Index-by-Tag#information-security)
+* **D** [Time Off: The Upside of Downtime](https://www.amazon.com/Time-Off-Practical-Building-Finding-ebook/dp/B088ZXQTN9/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=) - (unverified - page not reachable)  · [#wellness](Index-by-Tag#wellness) [#productivity](Index-by-Tag#productivity)
 
 
-* [work-expo/](https://management30.com/practice/work-expo/)  [[mgmt3.0]] [[management]]
-* [Yay! Questions](https://management30.com/practice/yay-questions/) [[mgmt3.0]] [[management]]
-* [Improvement Dialogues](https://management30.com/practice/improvement-dialogues/) [[mgmt3.0]] [[management]]
-* [Corporate Huddles](https://management30.com/practice/corporate-huddles/) [[mgmt3.0]] [[management]]
-* [Lucas F. Costa
-Human thoughts about exact sciences](https://lucasfcosta.com/2021/09/30/explaining-in-writing.html)
-* [Chip Player JS](https://mmontag.github.io/chip-player-js/browse)
-* [20 Things I’ve Learned in my 20 Years as a Software Engineer](https://www.simplethread.com/20-things-ive-learned-in-my-20-years-as-a-software-engineer/)
-* [We set up an offshore company in a tax haven (Classic)](https://www.npr.org/2021/10/06/1043746410/we-set-up-an-offshore-company-in-a-tax-haven-classic)
-* [Hugo themes by star count ](https://hugoranked.com/)
-* [Ildaron
-/
-Laser_control
-Public](https://github.com/Ildaron/Laser_control) [[laser]]
-* [The Insane Innovation of TI Calculator Hobbyists](https://www.thirtythreeforty.net/posts/2021/10/ti-calculator-innovation/)
+<!-- curator-nav -->
 
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
-* [An ex-FBI agent's guide to winning people over](https://memod.com/WorkingOnWellness/an-ex-fbi-agent-s-guide-to-winning-people-over-2644)
+**2021**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-* [Powerful and easy-to-use embedded GUI library with many widgets, advanced visual effects (opacity, antialiasing, animations) and low memory requirements (16K RAM, 64K Flash).
-/
-lvgl
-Public](https://github.com/lvgl/lvgl)
-* [Effective Code Browsing - Part 1](https://noahan.me/posts/effective-code-browsing-part1/)
-* [Preparedness is Power](https://techworkerhandbook.org/)
-* [Gentle Introduction to Realtime Fluid Simulation for Programmers and Technical Artists](https://shahriyarshahrabi.medium.com/gentle-introduction-to-fluid-simulation-for-programmers-and-technical-artists-7c0045c40bac)
-* [Lucas F. Costa
-Human thoughts about exact sciences](https://lucasfcosta.com/2021/09/20/monte-carlo-forecasts.html)
-* [The most counterintuitive facts in all of mathematics, computer science, and physics](https://axisofordinary.substack.com/p/the-most-counterintuitive-facts-in)
-* [DietPi - features overview](https://dietpi.com/)
-* [33 Ways to Increase Dopamine to Boost Your Productivity](https://helloendless.com/10-ways-to-increase-dopamine-to-boost-your-productivity/) [[dopamine]] [[wellbeing]]
-* [5 FUN ACTIVITIES THAT RELEASE DOPAMINE](https://realholisticdoc.com/5-fun-activities-that-release-dopamine/) [[dopamine]] [[wellbeing]]
-* [Teach Me Printed Circuit Board x](https://teachmepcb.com/)
-* [GCP as easy as ABC](https://www.rowy.io/)
-* [futurecoder](https://futurecoder.io/)
-* [An updated daily front page of The New York Times as artwork on your wall | Hacker News](https://news.ycombinator.com/item?id=25063726) [[e-ink]] expert
-* [Real-Time Communications at Scale](https://blog.cloudflare.com/announcing-our-real-time-communications-platform/)
-* [Announcing Cloudflare R2 Storage: Rapid and Reliable Object Storage, minus the egress fees](https://blog.cloudflare.com/introducing-r2-object-storage/)
-* [Cloudflare just disrupted 3 industries in 1 week](https://www.indiehackers.com/post/cloudflare-just-disrupted-3-industries-in-1-week-907e44a8f5)
-* [Inky Impression (7 colour ePaper/eInk/EPD)](https://shop.pimoroni.com/products/inky-impression) [[buy]]
-* [Description](https://shop.m5stack.com/products/m5paper-esp32-development-kit-960x540-4-7-eink-display-235-ppi?variant=37595977908396) [[buy]]
-* [A simple calendar using EPD (E-ink) as display based on STM32 microcontroller zephray
-/
-NekoCal
-Public](https://github.com/zephray/NekoCal)
-* [Neelakurinji123
-/
-kindle-weather-display
-Public](https://github.com/Neelakurinji123/kindle-weather-display) [[e-ink]]
-* [PineNote](https://www.pine64.org/pinenote/) [[buy]]
-* [speedyg0nz
-/
-MagInkCal
-Public](https://github.com/speedyg0nz/MagInkCal)
-* [How to Train a TensorFlow 2 Object Detection Model](https://blog.roboflow.com/train-a-tensorflow2-object-detection-model/)
-* [Real-Time Object Detection using TensorFlow](https://data-flair.training/blogs/object-detection-tensorflow/) [[AI]]
-* ! [Real-Time Object Detection Using TensorFlow](https://www.mygreatlearning.com/blog/object-detection-using-tensorflow/) [[AI]]
-* ! [Training Custom Object Detector](https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/training.html) [[AI]]
-* [How to create a TensorFlow 2 model from scratch — A “trashy” example.](https://towardsdatascience.com/creating-a-trashy-model-from-scratch-with-tensorflow-2-an-example-with-an-anomaly-detection-27f0d1d7bd00)
-* [IBM
-/
-FfDL
-Public](https://github.com/IBM/FfDL)
-* [urban-object-detection maartensukel
-/
-urban-object-detection
-Public](https://github.com/maartensukel/urban-object-detection) [[AI]]
-* [Why Senior Developers Are Leading the Great Resignation Movement](https://tipsnguts.medium.com/why-senior-developers-are-leading-the-great-resignation-movement-37b93ab9a634) [[discuss]]
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

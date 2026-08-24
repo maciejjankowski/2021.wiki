@@ -1,86 +1,92 @@
-worth checking:
+# Aug 2021
 
-* [jashandeep-sohi
-/
-webcam-filters](https://github.com/jashandeep-sohi/webcam-filters)
-* [Laugh all you like, says Oliver Burkeman, index cards are pretty cool](https://www.theguardian.com/lifeandstyle%2F2009%2Fmay%2F09%2Fhealth-and-wellbeing)
-* [Tools for thinking](https://www.juliendesrosiers.com/2021/08/21/tools-for-thinking.php)
-* [My Rust Powered linux.conf.au e-Paper Badge](https://www.wezm.net/technical/2019/01/linux-conf-au-rust-epaper-badge/)
-* [Tungsten cube](https://thume.ca/2019/03/03/my-tungsten-cube/) [[buy]]
+61 links - Work 41 · Music 3 · Fun 12 · Life 5
 
-* [Alan Kay's answer to How does one get as close as possible to mastering software engineering? - Quora](https://www.quora.com/How-does-one-get-as-close-as-possible-to-mastering-software-engineering/answer/Alan-Kay-11?share=1)
-* [my-journey-as-a-self-taught-programmer](https://blog.octachart.com/my-journey-as-a-self-taught-programmer)
-* [Cognitive Distortions: The Faulty Glasses We All Wear](https://www.theschoolofmomentum.com/post/cognitive-distortions)
-* [Jeff Varasano's NY Pizza Recipe](http://www.varasanos.com/pizzarecipe.htm)
-* [LIQUIDSOAP
-Audio & Video Streaming Language](https://www.liquidsoap.info/)
-* [Open, high-quality products for your life](https://ploopy.co/)
-* [The ultimate cloud cat feeder - overview](https://piotr.westfalewicz.com/blog/2020/04/the-ultimate-cloud-cat-feeder-overview/)
-* [Do not do in code what can be done in infrastructure](https://rogerjohansson.blog/2017/05/19/do-not-do-in-code-what-can-be-done-in-infrastructure/)
-* [caption call phone hack](https://hackaday.com/2021/08/13/doom-on-a-desk-phone-is-just-the-tip-of-the-iceburg/)
-* [HOW TO MAKE RESIN PRINTS CRYSTAL CLEAR](https://hackaday.com/2021/08/12/how-to-make-resin-prints-crystal-clear/)
-* [All my little guides in one place. Linux, Programming, Embedded, Electronics, Aeronautics and Guitar. joaocarvalhoopen
-/
-Guides_Linux-Programming-Electronics-Aeronautics](https://github.com/joaocarvalhoopen/Guides_Linux-Programming-Electronics-Aeronautics)
-* [WHAT’S THE BEST WAY TO LEARN ELECTRONICS?](https://hackaday.com/2017/09/14/whats-the-best-way-to-learn-electronics/)
-* [materials for self learners](https://hackaday.com/2021/08/11/materials-for-self-learners/)
-* [A DIY E-bike Conversion on the Cheap ](https://spectrum.ieee.org/a-diy-e-bike-conversion-on-the-cheap)
-* [HOW TO DELIVER CONSTRUCTIVE FEEDBACK IN DIFFICULT SITUATIONS](https://productivityhub.org/2019/04/19/how-to-deliver-constructive-feedback-in-difficult-situations/) [[management]]
-* [Letscoder
-/
-PlayCover](https://github.com/Letscoder/PlayCover)
-* [ Build Native App Experiences With  No Code
-             ](https://www.judo.app/)
-* [Tiny tools and the ephemeral nature of digital art…](http://www.nathalielawhead.com/candybox/tiny-tools-and-the-ephemeral-nature-of-digital-art) [[art]]
-* [The Evolution of Trust](https://ncase.me/trust/) [[teambuilding]]
-* [6 red flags I saw while doing 60+ technical interviews in 30 days](https://blog.interviewing.io/6-red-flags-i-saw-while-doing-60-technical-interviews-in-30-days/)
-* [Technical phone screen superforecasters](https://blog.interviewing.io/technical-phone-screen-superforecasters/)
-* [TidalCycles](https://en.wikipedia.org/wiki/TidalCycles)
-* [DaveJarvis
-/
-kmcaster](https://github.com/DaveJarvis/kmcaster) [[vlog]]
-* [Blazing fast cloud developer environments](https://github.com/features/codespaces)
-* [NodeJS security cheat sheet¶](https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html)
-* [Rummy](https://en.wikipedia.org/wiki/Rummy)[[teambuilding]]
-* [Party game](https://en.wikipedia.org/wiki/Party_game)[[teambuilding]]
-* [Forem Is the New Community Web](https://www.forem.com/)
-* [7 interesting deprecated JavaScript features](https://dev.to/stojakovic99/7-interesting-deprecated-javascript-features-38op)
-* [russian math learning](https://www.wbur.org/news/2017/04/13/russian-math-school)
-* [How to Hack APIs in 2021](https://labs.detectify.com/2021/08/10/how-to-hack-apis-in-2021/) [[hack]]
-* [Akademia Zespołu](https://mindlab.pl/akademia-zespolu)[[teambuilding]]
-* [Gry i symulacje stacjonarne](https://pracowniagier.com/czym-sie-zajmujemy/gry-i-symulacje/gry-stacjonarne/)[[teambuilding]]
-* [FIVE MINUTE COMPETITIVE EXERCISES](https://blog.trainerswarehouse.com/five-minute-competive-games)[[teambuilding]]
-* [Training Games](https://thiagi.net/archive/www/games.html)[[teambuilding]]
-* [Spela Beer Game med MA-system](https://www.masystem.se/Ma-system-consulting/Spela-Beer-Game)[[teambuilding]]
-* [The Team Building Directory](https://www.innovativeteambuilding.co.uk/free-team-building-activities/)[[teambuilding]]
-* [Icebreakers, Warm-up, Review, and Motivator Activities](http://www.nwlink.com/~donclark/leader/icebreak.html)[[teambuilding]]
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
-* [10 Quick and Easy Team Building Activities [Part 1]](https://www.huddle.com/blog/team-building-activities/)[[teambuilding]]
-* [Team Building Activities for the Workplace](https://www.thebalancecareers.com/team-building-workplace-activities-1919238) [[teambuilding]]
-* [A modular embodied agent architecture and platform for building embodied agents facebookresearch
-/
-droidlet](https://github.com/facebookresearch/droidlet)
-* [embed this into my picture EURion constellation](https://en.wikipedia.org/wiki/EURion_constellation)[[todo]]
-* [AI search Features](https://horasearch.com/)
-* [EURion constellation](https://en.wikipedia.org/wiki/EURion_constellation)
-* [The Unknown Features of Python's Operator Module](https://martinheinz.dev/blog/54)
-* [How I take notes in meetings](https://blog.witful.com/how-i-take-notes-in-meetings/)
-* [Want to be a leader? 9 tips, from a young and “unapologetically ambitious” CEO](https://ideas.ted.com/want-to-be-a-leader-someday-leadership-advice-from-vimeo-ceo-anjali-sud/)
-* [3 ways to create a work culture that brings out the best in people](https://ideas.ted.com/3-ways-to-create-work-company-culture-brings-out-best-in-people/)
-* [4 ways to make people feel valued at work, even when you’re not all together](https://ideas.ted.com/4-ways-to-make-people-feel-valued-at-work-hybrid-remote-team/)
-* [korg nts-1](https://www.korg.com/us/products/dj/nts_1/custom_effects.php)
-* [How To Build Resilient JavaScript UIs](https://www.smashingmagazine.com/2021/08/build-resilient-javascript-ui/)
-* [keycastr
-/
-keycastr](https://github.com/keycastr/keycastr) [[video]] [[video production]]
-* [CORS CSRF hacking](https://blog.azuki.vip/csrf/)
-[[security]]
-* [2,725,730 Video effects and stock footage](https://videohive.net/) [[video]]
-* [The internet’s source of freely-usable images.](https://unsplash.com/) [[video]]
-* [The best free stock photos & videos shared by talented creators.](https://www.pexels.com/) [[video]]
-* [You should turn off autofill in your password manager](https://marektoth.com/blog/password-managers-autofill/) [[security]]
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [How to Deliver Constructive Feedback in Difficult Situations](https://productivityhub.org/2019/04/19/how-to-deliver-constructive-feedback-in-difficult-situations/) - Communication framework for giving feedback; grounded in Marshall Rosenberg's nonviolent communication principles.  · [#feedback](Index-by-Tag#feedback) [#communication](Index-by-Tag#communication) [#management](Index-by-Tag#management)
+* **A** [Akademia Zespołu — MindLab](https://mindlab.pl/akademia-zespolu) - Polish team training academy offering workshops and simulations for group collaboration.  · [#team-training](Index-by-Tag#team-training) [#workshops](Index-by-Tag#workshops)
+* **A** [Pracownia Gier Szkoleniowych](https://pracowniagier.com/czym-sie-zajmujemy/gry-i-symulacje/gry-stacjonarne/) - Polish company offering training games and simulations for teamwork and communication.  · [#team-training](Index-by-Tag#team-training) [#gamification](Index-by-Tag#gamification)
+* **A** [Training Games — Thiagi](https://thiagi.net/archive/www/games.html) - Archive of 400+ ready-to-use training games and activities for workshops.  · [#team-training](Index-by-Tag#team-training) [#games](Index-by-Tag#games)
+* **B** [Do Not Do In Code What Can Be Done In Infrastructure](https://rogerjohansson.blog/2017/05/19/do-not-do-in-code-what-can-be-done-in-infrastructure/) - Architectural philosophy on pushing business logic to infrastructure layer; reduces application code complexity.  · [#architecture](Index-by-Tag#architecture) [#coding](Index-by-Tag#coding) [#infrastructure](Index-by-Tag#infrastructure)
+* **B** [Technical Phone Screen Superforecasters](https://blog.interviewing.io/technical-phone-screen-superforecasters/) - Optimization strategy for hiring process; reduces interviewer burnout and hiring time while maintaining rigor.  · [#hiring](Index-by-Tag#hiring) [#management](Index-by-Tag#management) [#interviews](Index-by-Tag#interviews)
+* **B** [NodeJS Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html) - Security best practices and vulnerability prevention for Node.js applications; OAuth, error handling, crypto.  · [#security](Index-by-Tag#security) [#nodejs](Index-by-Tag#nodejs) [#devops](Index-by-Tag#devops)
+* **B** [Materials For Self Learners](https://hackaday.com/2021/08/11/materials-for-self-learners/) - Curated study resources across science and engineering disciplines; comprehensive learning materials list.  · [#learning](Index-by-Tag#learning) [#resources](Index-by-Tag#resources) [#education](Index-by-Tag#education) · [M](For-Maciek)
+* **B** [Tools for Thinking](https://www.juliendesrosiers.com/2021/08/21/tools-for-thinking.php) - Personal collection of tech tools and hacks for processing complex information; includes Kinopio and more.  · [#productivity](Index-by-Tag#productivity) [#tools](Index-by-Tag#tools) [#learning](Index-by-Tag#learning)
+* **B** [Guides: Linux, Programming, Electronics, Aeronautics, Guitar](https://github.com/joaocarvalhoopen/Guides_Linux-Programming-Electronics-Aeronautics) - Comprehensive collection of technical guides spanning Linux, embedded systems, electronics, and aviation.  · [#embedded](Index-by-Tag#embedded) [#linux](Index-by-Tag#linux) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [How to Master Software Engineering (Alan Kay)](https://www.quora.com/How-does-one-get-as-close-as-possible-to-mastering-software-engineering/answer/Alan-Kay-11?share=1) - Alan Kay's perspective on becoming an expert software engineer; foundational CS thinking and principles.  · [#coding](Index-by-Tag#coding) [#learning](Index-by-Tag#learning) [#fundamentals](Index-by-Tag#fundamentals) · `dead`
+* **B** [6 Red Flags I Saw While Doing 60+ Technical Interviews](https://blog.interviewing.io/6-red-flags-i-saw-while-doing-60-technical-interviews-in-30-days/) - Hiring insights from high-volume interviewer; red flags indicating problematic companies or practices.  · [#hiring](Index-by-Tag#hiring) [#career](Index-by-Tag#career) [#interviews](Index-by-Tag#interviews)
+* **B** [Webcam Filters for Linux](https://github.com/jashandeep-sohi/webcam-filters) - Add real-time effects like background blur to webcam stream on Linux; useful for video conferencing.  · [#video](Index-by-Tag#video) [#linux](Index-by-Tag#linux) [#tools](Index-by-Tag#tools)
+* **B** [GitHub Codespaces](https://github.com/features/codespaces) - Cloud-based IDE integrated with GitHub; spin up preconfigured dev environments from any browser.  · [#dev-tools](Index-by-Tag#dev-tools) [#productivity](Index-by-Tag#productivity) [#cloud](Index-by-Tag#cloud)
+* **B** [You should disable autofill in your password manager](https://marektoth.com/blog/password-managers-autofill/) - Security article explaining why password manager autofill poses phishing and credential risks.  · [#security](Index-by-Tag#security) [#password-management](Index-by-Tag#password-management) · [M](For-Maciek)
+* **B** [KeyCastr — Keystroke Visualizer](https://github.com/keycastr/keycastr) - Open-source keystroke visualizer for screen recordings and live presentation demonstrations.  · [#developer-tools](Index-by-Tag#developer-tools) [#presentation](Index-by-Tag#presentation) · [M](For-Maciek)
+* **B** [Pexels — Free Stock Photos](https://www.pexels.com/) - Millions of free stock photos and videos from independent creators, no attribution required.  · [#stock-photos](Index-by-Tag#stock-photos) [#media](Index-by-Tag#media) · [M](For-Maciek)
+* **B** [Spela Beer Game — MA-system](https://www.masystem.se/Ma-system-consulting/Spela-Beer-Game) - Online simulation of MIT's Beer Game, a classic supply-chain and logistics learning tool.  · [#supply-chain](Index-by-Tag#supply-chain) [#games](Index-by-Tag#games)
+* **B** [How To Build Resilient JavaScript UIs](https://www.smashingmagazine.com/2021/08/build-resilient-javascript-ui/) - Smashing Magazine guide to writing JavaScript UI code that handles failures gracefully.  · [#javascript](Index-by-Tag#javascript) [#ui-design](Index-by-Tag#ui-design) · [M](For-Maciek)
+* **B** [How to Hack APIs in 2021](https://labs.detectify.com/2021/08/10/how-to-hack-apis-in-2021/) - Guide to common techniques and vulnerabilities for compromising REST and GraphQL APIs.  · [#api-security](Index-by-Tag#api-security) [#security](Index-by-Tag#security) · [M](For-Maciek)
+* **B** [Want to be a leader? Leadership advice from Vimeo CEO Anjali Sud](https://ideas.ted.com/want-to-be-a-leader-someday-leadership-advice-from-vimeo-ceo-anjali-sud/) - TED Ideas article with nine leadership tips from CEO who reached corner office at 34.  · [#leadership](Index-by-Tag#leadership) [#career](Index-by-Tag#career)
+* **B** [4 ways to make people feel valued at work, even when not all together](https://ideas.ted.com/4-ways-to-make-people-feel-valued-at-work-hybrid-remote-team/) - TED Ideas on meaningful employee appreciation methods in hybrid and remote settings.  · [#management](Index-by-Tag#management) [#workplace-culture](Index-by-Tag#workplace-culture)
+* **B** [fairo — Embodied Agent Architecture](https://github.com/facebookresearch/droidlet) - Facebook Research platform for building modular embodied agents with sensor systems.  · [#ai-agents](Index-by-Tag#ai-agents) [#machine-learning](Index-by-Tag#machine-learning) · [M](For-Maciek)
+* **B** [7 interesting deprecated JavaScript features](https://dev.to/stojakovic99/7-interesting-deprecated-javascript-features-38op) - Technical article exploring JavaScript language features now removed or deprecated.  · [#javascript](Index-by-Tag#javascript) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [Icebreakers, Warm-up, Review, and Motivator Activities](http://www.nwlink.com/~donclark/leader/icebreak.html) - Compendium of icebreaker and motivator activities for training and team engagement.  · [#team-training](Index-by-Tag#team-training) [#icebreakers](Index-by-Tag#icebreakers)
+* **B** [The Unknown Features of Python's Operator Module](https://martinheinz.dev/blog/54) - Blog post exploring lesser-known and advanced features of Python's operator module.  · [#python](Index-by-Tag#python) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [CORS CSRF hacking](https://blog.azuki.vip/csrf/) - Blog post detailing CSRF vulnerability exploited to automate profile interactions.  · [#security](Index-by-Tag#security) [#csrf](Index-by-Tag#csrf) · [M](For-Maciek)
+* **B** [3 ways to create a work culture that brings out the best in people](https://ideas.ted.com/3-ways-to-create-work-company-culture-brings-out-best-in-people/) - TED Ideas on organizational culture principles to prevent employee disengagement.  · [#leadership](Index-by-Tag#leadership) [#management](Index-by-Tag#management)
+* **B** [DEV Community — Forem](https://www.forem.com/) - Community platform for software developers to discuss topics and manage careers.  · [#developer-community](Index-by-Tag#developer-community) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [Free Team Building Activities](https://www.innovativeteambuilding.co.uk/free-team-building-activities/) - Directory of free team building activities and exercises for corporate training.  · [#team-training](Index-by-Tag#team-training) [#icebreakers](Index-by-Tag#icebreakers)
+* **B** [Huddle — Team Collaboration](https://www.huddle.com/blog/team-building-activities/) - Document collaboration platform enabling real-time teamwork and online editing.  · [#collaboration](Index-by-Tag#collaboration) [#productivity](Index-by-Tag#productivity)
+* **B** [Five Minute Competitive Exercises](https://blog.trainerswarehouse.com/five-minute-competive-games) - Blog post featuring five-minute competitive exercises for rapid team building.  · [#team-training](Index-by-Tag#team-training) [#icebreakers](Index-by-Tag#icebreakers)
+* **B** [Growing Object-Oriented Software, Guided by Tests](https://www.amazon.com/gp/product/0321503627/ref=as_li_tl?ie=UTF8&tag=endoflineblog-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0321503627&linkId=ddfb1e4d66ed48d7afdb4063de0e7b32) - Classic book on test-driven development and object-oriented design principles.  · [#tdd](Index-by-Tag#tdd) [#testing](Index-by-Tag#testing) · [M](For-Maciek)
+* **C** [My Journey As A Self-Taught Programmer](https://blog.octachart.com/my-journey-as-a-self-taught-programmer) - Career narrative of learning programming without formal CS degree; practical path and lessons learned.  · [#learning](Index-by-Tag#learning) [#career](Index-by-Tag#career) [#coding](Index-by-Tag#coding) · [archived](https://web.archive.org/web/20250823080714/https://blog.octachart.com/my-journey-as-a-self-taught-programmer)
+* **C** [VideoHive — Stock Footage & Video Effects](https://videohive.net/) - Marketplace with millions of stock video clips, effects, and templates for projects.  · [#stock-video](Index-by-Tag#stock-video) [#media](Index-by-Tag#media) · [M](For-Maciek)
+* **C** [Hora — Portable Search Library](https://horasearch.com/) - Full-text search library with WebAssembly support and no heavy dependencies.  · [#search](Index-by-Tag#search) [#wasm](Index-by-Tag#wasm) · [M](For-Maciek)
+* **D** [Judo: Build Native App Experiences With No Code](https://www.judo.app/) - (unverified - page not reachable)  · [#tools](Index-by-Tag#tools) [#app-development](Index-by-Tag#app-development) [#no-code](Index-by-Tag#no-code)
+* **D** [kmcaster](https://github.com/DaveJarvis/kmcaster) - (unverified - page not reachable)  · [#tools](Index-by-Tag#tools) [#misc](Index-by-Tag#misc) · [archived](https://web.archive.org/web/20230712042212/https://github.com/DaveJarvis/kmcaster)
+* **D** [PlayCover: Sideload iOS Apps on macOS](https://github.com/Letscoder/PlayCover) - (unverified - page not reachable)  · [#ios](Index-by-Tag#ios) [#tools](Index-by-Tag#tools) [#macos](Index-by-Tag#macos) · [archived](https://web.archive.org/web/20210826152808/https://github.com/Letscoder/PlayCover)
+* **D** [Team Building Activities for the Workplace](https://www.thebalancecareers.com/team-building-workplace-activities-1919238) - (unverified - page not reachable)  · [#team-training](Index-by-Tag#team-training) [#icebreakers](Index-by-Tag#icebreakers) · `dead`
+* **D** [Unsplash](https://unsplash.com/) - (unverified - page not reachable)  · [#stock-photos](Index-by-Tag#stock-photos) [#media](Index-by-Tag#media) · [M](For-Maciek) · `dead`
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Liquidsoap: Audio & Video Streaming Language](https://www.liquidsoap.info/) - DSL for building audio/video streaming systems; Unix-style composability for radio and live streaming.  · [#audio](Index-by-Tag#audio) [#music](Index-by-Tag#music) [#streaming](Index-by-Tag#streaming) · [M](For-Maciek)
+* **A** [TidalCycles](https://en.wikipedia.org/wiki/TidalCycles) - Live coding environment for music written in Haskell; perform algorithmic music through code.  · [#live-coding](Index-by-Tag#live-coding) [#music](Index-by-Tag#music) [#dsl](Index-by-Tag#dsl) · [M](For-Maciek)
+* **A** [Making Custom Effects — NTS-1](https://www.korg.com/us/products/dj/nts_1/custom_effects.php) - Korg NTS-1 documentation for synthesizer effects programming and sound synthesis.  · [#synthesis](Index-by-Tag#synthesis) [#korg](Index-by-Tag#korg) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Ploopy: Open-source Hardware Products](https://ploopy.co/) - Maker company designing high-quality open-source input devices (mice, keyboards); hardware FOSS philosophy.  · [#hardware](Index-by-Tag#hardware) [#open-source](Index-by-Tag#open-source) [#tools](Index-by-Tag#tools) · [M](For-Maciek)
+* **B** [What's The Best Way To Learn Electronics?](https://hackaday.com/2017/09/14/whats-the-best-way-to-learn-electronics/) - Meta-discussion on pedagogical approaches to electronics education; pathways and learning strategies.  · [#learning](Index-by-Tag#learning) [#electronics](Index-by-Tag#electronics) [#education](Index-by-Tag#education) · [M](For-Maciek)
+* **B** [My Rust Powered linux.conf.au e-Paper Badge](https://www.wezm.net/technical/2019/01/linux-conf-au-rust-epaper-badge/) - Build a conference badge using Raspberry Pi Zero, tri-color e-paper display, and Rust programming.  · [#embedded](Index-by-Tag#embedded) [#rust](Index-by-Tag#rust) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Tiny Tools and the Ephemeral Nature of Digital Art](http://www.nathalielawhead.com/candybox/tiny-tools-and-the-ephemeral-nature-of-digital-art) - Essay on small creative tools for art-making; explores digital impermanence and artistic agency.  · [#art](Index-by-Tag#art) [#tools](Index-by-Tag#tools) [#creative](Index-by-Tag#creative)
+* **C** [My Tungsten Cube](https://thume.ca/2019/03/03/my-tungsten-cube/) - Why someone bought a 1.5-inch tungsten cube for $130; explores material properties and tactile satisfaction.  · [#art](Index-by-Tag#art) [#materials](Index-by-Tag#materials) [#curiosity](Index-by-Tag#curiosity) · [M](For-Maciek)
+* **C** [A DIY E-bike Conversion on the Cheap](https://spectrum.ieee.org/a-diy-e-bike-conversion-on-the-cheap) - Budget-friendly guide to converting bicycles to electric; practical mechanical and electrical hacks.  · [#diy](Index-by-Tag#diy) [#electronics](Index-by-Tag#electronics) [#vehicles](Index-by-Tag#vehicles) · [M](For-Maciek)
+* **C** [How To Make Resin Prints Crystal Clear](https://hackaday.com/2021/08/12/how-to-make-resin-prints-crystal-clear/) - Technique for achieving transparent, glassy finish on resin 3D prints; aesthetic and practical tips.  · [#3d-printing](Index-by-Tag#3d-printing) [#materials](Index-by-Tag#materials) [#fabrication](Index-by-Tag#fabrication) · [M](For-Maciek)
+* **C** [The Ultimate Cloud Cat Feeder Overview](https://piotr.westfalewicz.com/blog/2020/04/the-ultimate-cloud-cat-feeder-overview/) - IoT project for automated cat feeding with cloud integration; hardware + software + home automation.  · [#iot](Index-by-Tag#iot) [#hardware](Index-by-Tag#hardware) [#automation](Index-by-Tag#automation) · [M](For-Maciek)
+* **C** [DOOM On A Desk Phone Is Just The Tip Of The Iceberg](https://hackaday.com/2021/08/13/doom-on-a-desk-phone-is-just-the-tip-of-the-iceburg/) - Running DOOM and complex software on retro/embedded devices; exploring old hardware capabilities.  · [#retro](Index-by-Tag#retro) [#gaming](Index-by-Tag#gaming) [#hacking](Index-by-Tag#hacking) · [M](For-Maciek)
+* **C** [Rummy](https://en.wikipedia.org/wiki/Rummy) - Matching-card game family played recreationally in households and competitions.  · [#games](Index-by-Tag#games) [#card-games](Index-by-Tag#card-games)
+* **C** [EURion constellation](https://en.wikipedia.org/wiki/EURion_constellation) - Wikipedia article on the EURion security pattern embedded in banknote designs.  · [#security](Index-by-Tag#security) [#design-patterns](Index-by-Tag#design-patterns) · [M](For-Maciek)
+* **C** [Party game](https://en.wikipedia.org/wiki/Party_game) - Encyclopedia overview of party games designed for social entertainment.  · [#games](Index-by-Tag#games) [#party-games](Index-by-Tag#party-games)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Jeff Varasano's NY Pizza Recipe](http://www.varasanos.com/pizzarecipe.htm) - Detailed Neapolitan pizza recipe with scientific approach to dough fermentation, hydration, and technique.  · [#cooking](Index-by-Tag#cooking) [#food](Index-by-Tag#food) [#recipe](Index-by-Tag#recipe)
+* **B** [The Evolution of Trust](https://ncase.me/trust/) - Interactive game theory guide exploring cooperation, trust, and reciprocity through playable scenarios.  · [#game-theory](Index-by-Tag#game-theory) [#interactive](Index-by-Tag#interactive) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **C** [Why Thousands Of American Parents Are Sending Their Kids To Russian Math](https://www.wbur.org/news/2017/04/13/russian-math-school) - Report on Russian math tutoring programs gaining popularity among American parents.  · [#education](Index-by-Tag#education) [#learning](Index-by-Tag#learning)
+* **D** [Cognitive Distortions: The Faulty Glasses We All Wear](https://www.theschoolofmomentum.com/post/cognitive-distortions) - (unverified - page not reachable)  · [#psychology](Index-by-Tag#psychology) [#learning](Index-by-Tag#learning) [#mindset](Index-by-Tag#mindset)
+* **D** [Index Cards Are Pretty Cool](https://www.theguardian.com/lifeandstyle%2F2009%2Fmay%2F09%2Fhealth-and-wellbeing) - (unverified - page not reachable)  · [#productivity](Index-by-Tag#productivity) [#analog](Index-by-Tag#analog) [#learning](Index-by-Tag#learning) · `dead`
 
 
-* [Growing Object-Oriented Software, Guided by Tests 1st Edition](https://www.amazon.com/gp/product/0321503627/ref=as_li_tl?ie=UTF8&tag=endoflineblog-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0321503627&linkId=ddfb1e4d66ed48d7afdb4063de0e7b32)
+<!-- curator-nav -->
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2021**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)
